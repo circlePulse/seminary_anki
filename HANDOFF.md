@@ -152,6 +152,12 @@ once, and both times was objecting to files that had no reason to exist.
 
 ## Pending
 
+- **Full redo of the Ṣarf and Tasheel decks: PAUSED (2026-11-26)** until the user finishes their next group of
+  notes (class recordings from 11/03 on aren't watched yet). The user accepts the review reset. Everything decided
+  so far is in `drafts/redo_arabic_plan.md`: the design (a location line on every card, learning-order ids, map
+  cards, a study guide), the outlines, the user's Notion requests, the cards to port, and how to retire the old
+  decks. Don't run the pending audit's sarf and nahw parts; the redo absorbs them.
+
 - **Ḥafṣ ijāzah (QRN-HAFS, deck `hafs`), new 2026-11-17.** The whole Notion page is carded
   (75 notes, to the al-jawf section). The user rejected the anatomical drawings (side view of
   the head, tongue from above) as "horrendous": **the only diagram is the teeth**, equal squares
