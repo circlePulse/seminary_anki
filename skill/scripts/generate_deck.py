@@ -298,6 +298,26 @@ def _ltr_arabic_line(field):
     return field.count("<bdi>") >= 2 or "{{c" in field or bool(re.search(r"[—–()\[\]]", bare))
 
 
+def _split_arabic_phrase(field):
+    """
+    One Arabic phrase cut into several cloze deletions on a line that also holds
+    Latin text, such as "The refined definition of فِقْه: {{c1::…}} {{c2::…}} {{c3::…}}".
+    Each deletion is laid out as its own run in the card's left-to-right flow, so the
+    pieces come out in reverse reading order (the user hit this on qud-014,
+    2026-11-27). The Arabic belongs in one <div class="arabic"> after the label.
+    Lists of separate items joined by Latin punctuation (",", "·", "→") are fine.
+    """
+    field = re.sub(r'<div class="arabic">.*?</div>|<table dir="rtl".*?</table>', " ", field, flags=re.S)
+    for line in re.split(r"<br\s*/?>|</?div[^>]*>|</?li>|</?t[dhr][^>]*>", field):
+        bare = re.sub(r"<[^>]+>|\{\{c\d+::|\}\}", "", line)
+        if not _LATIN.search(bare):
+            continue
+        clozes = r"\{\{c\d+::(?:(?!\}\}).)*[\u0600-\u06FF](?:(?!\}\}).)*\}\}"
+        if re.search(clozes + r"(?:\s|&nbsp;|[،؛])*" + clozes, line):
+            return True
+    return False
+
+
 def orphan_reference(front):
     """
     Test 2: a card has to be answerable when it surfaces shuffled, months later,
@@ -408,7 +428,7 @@ def build(data, outdir, deck_name, delta=False, dry_run=False, delivered_path=No
             return None
 
     deck = genanki.Deck(STAGING_DECK_ID, STAGING_DECK_NAME)
-    giveaways, orphans, bidi, ltr, counts = [], [], [], [], {"basic": 0, "bidir": 0, "cloze": 0, "tier2": 0}
+    giveaways, orphans, bidi, ltr, split, counts = [], [], [], [], [], {"basic": 0, "bidir": 0, "cloze": 0, "tier2": 0}
     for c, kind, fields, tags in selected:
         deck.add_note(genanki.Note(MODELS[kind], fields, tags=tags,
                                    guid=note_guid(data["course"], c, None)))
@@ -424,6 +444,8 @@ def build(data, outdir, deck_name, delta=False, dry_run=False, delivered_path=No
             bidi.append(c["id"])
         if any(_ltr_arabic_line(x) for x in unlabelled[:2]):
             ltr.append(c["id"])
+        if any(_split_arabic_phrase(x) for x in unlabelled[:2]):
+            split.append(c["id"])
 
     os.makedirs(outdir, exist_ok=True)
     stamp = datetime.datetime.now().strftime("%Y-%m-%d_%H%M")
@@ -453,6 +475,9 @@ def build(data, outdir, deck_name, delta=False, dry_run=False, delivered_path=No
     if ltr:
         print(f"  RTL — all-Arabic line not in <div class=\"arabic\"> (renders left to "
               f"right): {len(ltr)} note(s), e.g. {', '.join(ltr[:6])}")
+    if split:
+        print(f"  REVERSED — one Arabic phrase split into clozes on a left-to-right line, so the pieces "
+              f"read backwards; put the Arabic in its own <div class=\"arabic\">: {', '.join(split)}")
     return path
 
 

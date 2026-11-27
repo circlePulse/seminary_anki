@@ -211,7 +211,7 @@
   },
   {
    "type": "cloze",
-   "text": "The technical definition of <bdi>كَلِمَة</bdi>: {{c1::<bdi>لَفْظٌ</bdi>}} {{c2::<bdi>مَوْضُوعٌ</bdi>}} {{c3::<bdi>مُفْرَدٌ</bdi>}}",
+   "text": "The technical definition of <bdi>كَلِمَة</bdi>:<div class=\"arabic\">{{c1::لَفْظٌ}} {{c2::مَوْضُوعٌ}} {{c3::مُفْرَدٌ}}</div>",
    "extra": "",
    "tier": 1,
    "science": "Naḥw › 1 · From lafẓ to kalimah",
@@ -1629,7 +1629,7 @@
   },
   {
    "type": "cloze",
-   "text": "The technical definition of a sentence in Arabic: {{c1::<bdi>لَفْظٌ</bdi>}} {{c2::<bdi>مَوْضُوعٌ</bdi>}} {{c3::<bdi>مُرَكَّبٌ</bdi>}} {{c4::<bdi>تَامٌّ</bdi>}}",
+   "text": "The technical definition of a sentence in Arabic:<div class=\"arabic\">{{c1::لَفْظٌ}} {{c2::مَوْضُوعٌ}} {{c3::مُرَكَّبٌ}} {{c4::تَامٌّ}}</div>",
    "extra": "",
    "tier": 1,
    "science": "Naḥw › 8 · The jumlah",
@@ -2026,7 +2026,7 @@
   },
   {
    "type": "cloze",
-   "text": "The <bdi>حُرُوف القَمَرِيَّة</bdi>, from <bdi>أَبْغِ حَجَّكَ وَخَفْ عَقِيمَهْ</bdi>: {{c1::<bdi>أ ب غ ح</bdi>}} {{c2::<bdi>ج ك و خ</bdi>}} {{c3::<bdi>ف ع ق ي</bdi>}} {{c4::<bdi>م ه</bdi>}}",
+   "text": "The <bdi>حُرُوف القَمَرِيَّة</bdi>, from <bdi>أَبْغِ حَجَّكَ وَخَفْ عَقِيمَهْ</bdi>:<div class=\"arabic\">{{c1::أ ب غ ح}} {{c2::ج ك و خ}} {{c3::ف ع ق ي}} {{c4::م ه}}</div>",
    "extra": "",
    "tier": 1,
    "science": "Naḥw › 9 · Side note: the ḥurūf qamariyyah",

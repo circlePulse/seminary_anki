@@ -2591,7 +2591,7 @@
    "id": "voc-192",
    "session": "sep30",
    "front": "The 24 verbs tagged <code>bab-nasara</code> all share one bāb — which, and what are its vowels?",
-   "back": "بَاب <bdi>نَصَرَ يَنْصُرُ</bdi> — fatḥah on the مَاضِي ʿayn, ḍammah on the مُضَارِع. The first and most common of the six.",
+   "back": "<bdi>بَاب نَصَرَ يَنْصُرُ</bdi> — fatḥah on the <bdi>مَاضِي</bdi> ʿayn, ḍammah on the <bdi>مُضَارِع</bdi>. The first and most common of the six.",
    "tags": [
     "vocab",
     "sarf",

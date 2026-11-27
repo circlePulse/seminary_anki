@@ -133,7 +133,11 @@ once, and both times was objecting to files that had no reason to exist.
    question mark. Feels easy, gets graded Good, teaches nothing. Now linted.
 3. **No binary-choice fronts.** "Explicitly or implicitly typed?" is a coin flip and
    makes self-grading meaningless.
-4. **Isolate inline Arabic in `<bdi>`; put all-Arabic lines in `<div class="arabic">`.** Bare Arabic in an English sentence makes the
+4. **An Arabic phrase cut into several clozes goes in its own `<div class="arabic">`, after the English label.**
+   On one left-to-right line, each deletion becomes its own run and the pieces read backwards: the user hit it on
+   qud-014, the definition of fiqh (2026-11-27). Five cards were fixed (qud-014, nhw-018, nhw-136, nhw-169, voc-192),
+   and the build now flags the pattern (`REVERSED — …`). A list of separate words joined by Latin punctuation is fine.
+5. **Isolate inline Arabic in `<bdi>`; put all-Arabic lines in `<div class="arabic">`.** Bare Arabic in an English sentence makes the
    neutral characters around it — punctuation, parentheses, cloze delimiters — resolve
    RTL and render on the wrong side. See `skill/references/arabic.md`. Do not force
    `direction: rtl` on `<bdi>`; it defaults to `dir=auto` and that is the point. The templates
@@ -141,16 +145,16 @@ once, and both times was objecting to files that had no reason to exist.
    from its first letter. On 2026-10-13 that flipped 450 notes that open with Arabic. Never remove
    the wrapper. A template change reaches the user only in a package holding one note of each
    notetype (`--resend`; see `skill/references/notetypes.md`).
-5. **Flag, don't guess.** The user's notes contain transcription slips — *prompt
+6. **Flag, don't guess.** The user's notes contain transcription slips — *prompt
    injection* for code injection, *kebob_case* for snake_case, a verb form that does
    not exist. Correct mechanical slips and say so; never silently resolve a
    substantive ambiguity.
-6. **Every card is active.** The user said so on 2026-10-06. Draft nothing as Tier 2,
+7. **Every card is active.** The user said so on 2026-10-06. Draft nothing as Tier 2,
    and never tell them to suspend anything. The 22 older `tier2` notes keep the tag as a
    label only.
-7. **Filenames carry a timestamp to the minute.** Two deliveries for the same deck on
+8. **Filenames carry a timestamp to the minute.** Two deliveries for the same deck on
    the same day once overwrote each other before the user had imported the first.
-8. **In chat replies and draft prose, open every paragraph and list item with an English word.** The Claude
+9. **In chat replies and draft prose, open every paragraph and list item with an English word.** The Claude
    app sets a block's direction from its first strong letter, and a whole list from its first item's. On
    2026-10-14 a reply whose bullets opened with Arabic rendered right to left throughout ("it's all
    backwards"). Inside a line, keep Arabic words apart with English, such as a gloss in parentheses:
