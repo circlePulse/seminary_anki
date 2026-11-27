@@ -1,6 +1,6 @@
 # Draft — audit of the older decks against the 2026-11-17 rules
 
-Status: **awaiting approval.** Nothing is built yet.
+Status: **approved by the user and applied on 2026-11-27.**
 
 Rules checked: cloze cards carry no extra; every term, definition or translation on a card is tested by its own card or a cloze deletion.
 Not checked: order clozes for sequences (that needs the notes, not the decks), and one fact per card (the earlier, separate offer).

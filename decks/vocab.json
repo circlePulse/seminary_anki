@@ -20,7 +20,7 @@
    "tier": 1,
    "id": "voc-002",
    "text": "<div class=\"arabic\">تَنَوَّعَ — {{c1::يَتَنَوَّعُ}} — {{c2::تَنَوَّعْ}} — {{c3::تَنَوُّع}}</div>",
-   "extra": "to be of many types · Form V",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -43,7 +43,7 @@
    "tier": 1,
    "id": "voc-004",
    "text": "<div class=\"arabic\">شَاءَ — {{c1::يَشَاءُ}} — {{c2::شَأْ}} — {{c3::مَشِيئَة}}</div>",
-   "extra": "to will, to want · Form I (hollow)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -66,7 +66,7 @@
    "tier": 1,
    "id": "voc-006",
    "text": "<div class=\"arabic\">كَثُرَ — {{c1::يَكْثُرُ}} — {{c2::اُكْثُرْ}} — {{c3::كَثْرَة}}</div>",
-   "extra": "to be many · Form I",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -89,7 +89,7 @@
    "tier": 1,
    "id": "voc-008",
    "text": "<div class=\"arabic\">صَنَّفَ — {{c1::يُصَنِّفُ}} — {{c2::صَنِّفْ}} — {{c3::تَصْنِيف}}</div>",
-   "extra": "to write, to compose · Form II",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -112,7 +112,7 @@
    "tier": 1,
    "id": "voc-010",
    "text": "<div class=\"arabic\">أَحْصَى — {{c1::يُحْصِي}} — {{c2::أَحْصِ}} — {{c3::إِحْصَاء}}</div>",
-   "extra": "to count, to enumerate · Form IV (defective)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -135,7 +135,7 @@
    "tier": 1,
    "id": "voc-012",
    "text": "<div class=\"arabic\">تَقَدَّمَ — {{c1::يَتَقَدَّمُ}} — {{c2::تَقَدَّمْ}} — {{c3::تَقَدُّم}}</div>",
-   "extra": "to come earlier, to precede · Form V",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -158,7 +158,7 @@
    "tier": 1,
    "id": "voc-014",
    "text": "<div class=\"arabic\">تَأَخَّرَ — {{c1::يَتَأَخَّرُ}} — {{c2::تَأَخَّرْ}} — {{c3::تَأَخُّر}}</div>",
-   "extra": "to come later, to be delayed · Form V",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -181,7 +181,7 @@
    "tier": 1,
    "id": "voc-016",
    "text": "<div class=\"arabic\">اِسْتَخَارَ — {{c1::يَسْتَخِيرُ}} — {{c2::اِسْتَخِرْ}} — {{c3::اِسْتِخَارَة}}</div>",
-   "extra": "to seek what is good · Form X",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -204,7 +204,7 @@
    "tier": 1,
    "id": "voc-018",
    "text": "<div class=\"arabic\">اِقْتَدَى — {{c1::يَقْتَدِي}} — {{c2::اِقْتَدِ}} — {{c3::اِقْتِدَاء}}</div>",
-   "extra": "to follow, to take as a model · Form VIII (defective)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -227,7 +227,7 @@
    "tier": 1,
    "id": "voc-020",
    "text": "<div class=\"arabic\">اِعْتَمَدَ — {{c1::يَعْتَمِدُ}} — {{c2::اِعْتَمِدْ}} — {{c3::اِعْتِمَاد}}</div>",
-   "extra": "to rely on · Form VIII",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -250,7 +250,7 @@
    "tier": 1,
    "id": "voc-022",
    "text": "<div class=\"arabic\">نَضَّرَ — {{c1::يُنَضِّرُ}} — {{c2::نَضِّرْ}} — {{c3::تَنْضِير}}</div>",
-   "extra": "to make someone radiant · Form II",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -273,7 +273,7 @@
    "tier": 1,
    "id": "voc-024",
    "text": "<div class=\"arabic\">وَعَى — {{c1::يَعِي}} — {{c2::عِ}} — {{c3::وَعْي}}</div>",
-   "extra": "to preserve, to memorise · Form I (assimilated + defective)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -296,7 +296,7 @@
    "tier": 1,
    "id": "voc-026",
    "text": "<div class=\"arabic\">أَدَّى — {{c1::يُؤَدِّي}} — {{c2::أَدِّ}} — {{c3::تَأْدِيَة}}</div>",
-   "extra": "to convey, to deliver · Form II (defective) · <bdi>أَدَاء</bdi> is its ism maṣdar, and the commoner noun (voc-314)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -319,7 +319,7 @@
    "tier": 1,
    "id": "voc-028",
    "text": "<div class=\"arabic\">{{c2::زُمْرَة}} (مُفْرَد) — {{c1::زُمَر}} (جَمْع)</div>",
-   "extra": "a company or group of people",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -330,8 +330,8 @@
    "type": "cloze",
    "tier": 1,
    "id": "voc-029",
-   "text": "{{c1::تَقَدَّمَ}} is to come <b>earlier</b>; {{c2::تَأَخَّرَ}} is to come <b>later</b>",
-   "extra": "Same Form V pattern, opposite senses.",
+   "text": "{{c1::<bdi>تَقَدَّمَ</bdi>}} is to come <b>earlier</b>; {{c2::<bdi>تَأَخَّرَ</bdi>}} is to come <b>later</b>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -355,7 +355,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">رَضِيَ — {{c1::يَرْضَى}} — {{c2::اِرْضَ}} — {{c3::رِضًا}}</div>",
-   "extra": "to be pleased (with) · Form I (defective)",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -382,7 +382,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">طَلَعَ — {{c1::يَطْلُعُ}} — {{c2::اُطْلُعْ}} — {{c3::طُلُوع}}</div>",
-   "extra": "to appear · Form I",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -409,7 +409,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">أَسْنَدَ — {{c1::يُسْنِدُ}} — {{c2::أَسْنِدْ}} — {{c3::إِسْنَاد}}</div>",
-   "extra": "to connect · Form IV",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -436,7 +436,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">رَأَى — {{c1::يَرَى}} — {{c2::رَ}} — {{c3::رُؤْيَة}}</div>",
-   "extra": "to see · Form I (hamzated + defective) · The أَمْر is irregular — a single letter.",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -463,7 +463,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">وَلَدَ — {{c1::يَلِدُ}} — {{c2::لِدْ}} — {{c3::وِلَادَة}}</div>",
-   "extra": "to give birth · Form I (assimilated)",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -490,7 +490,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">تَطَاوَلَ — {{c1::يَتَطَاوَلُ}} — {{c2::تَطَاوَلْ}} — {{c3::تَطَاوُل}}</div>",
-   "extra": "to compete · Form VI",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -517,7 +517,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">{{c2::أَثَر}} (مُفْرَد) — {{c1::آثَار}} (جَمْع)</div>",
-   "extra": "a trace",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -544,7 +544,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">{{c2::رُكْبَة}} (مُفْرَد) — {{c1::رُكَب}} (جَمْع)</div>",
-   "extra": "a knee",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -571,7 +571,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">{{c2::فَخِذ}} (مُفْرَد) — {{c1::أَفْخَاذ}} (جَمْع)</div>",
-   "extra": "a thigh",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -598,7 +598,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">{{c2::أَمَارَة}} (مُفْرَد) — {{c1::أَمَارَات}} (جَمْع)</div>",
-   "extra": "a sign — synonym of عَلَامَة",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -625,7 +625,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">{{c2::حَافٍ}} (مُفْرَد) — {{c1::حُفَاة}} (جَمْع)</div>",
-   "extra": "someone with no shoes; barefoot",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -652,7 +652,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">{{c2::عَارٍ}} (مُفْرَد) — {{c1::عُرَاة}} (جَمْع)</div>",
-   "extra": "someone who is unclothed",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -679,7 +679,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">{{c2::عَالٍ}} (مُفْرَد) — {{c1::عَالَة}} (جَمْع)</div>",
-   "extra": "someone who is poor",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -706,7 +706,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">{{c2::رَاعٍ}} (مُفْرَد) — {{c1::رِعَاء}} (جَمْع)</div>",
-   "extra": "a shepherd · رِعَاء is the plural in the ḥadīth; رُعَاة is also common.",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -733,7 +733,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">{{c2::شَاة}} (مُفْرَد) — {{c1::شَاء}} (جَمْع)</div>",
-   "extra": "a sheep · شَاء is the plural in the ḥadīth; شِيَاه is also common.",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -772,8 +772,8 @@
   {
    "type": "cloze",
    "tier": 1,
-   "text": "{{c1::بَيْنَمَا}} is <i>while</i> — two things happening at once; {{c2::مَلِيًّا}} is <i>a while</i> — a stretch of time",
-   "extra": "Same English word, two unrelated meanings.",
+   "text": "{{c1::<bdi>بَيْنَمَا</bdi>}} is <i>while</i> — two things happening at once; {{c2::<bdi>مَلِيًّا</bdi>}} is <i>a while</i> — a stretch of time",
+   "extra": "",
    "tags": [
     "vocab",
     "h02",
@@ -815,7 +815,7 @@
    "id": "voc-065",
    "session": "sep30",
    "text": "<div class=\"arabic\">تَحَمَّلَ — {{c1::يَتَحَمَّلُ}} — {{c2::تَحَمَّلْ}} — {{c3::تَحَمُّل}}</div>",
-   "extra": "to bear, to endure · Form V · your <bdi>تَحَمُّل</bdi> is the maṣdar",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -842,7 +842,7 @@
    "id": "voc-067",
    "session": "sep30",
    "text": "<div class=\"arabic\">أَعَدَّ — {{c1::يُعِدُّ}} — {{c2::أَعِدَّ}} — {{c3::إِعْدَاد}}</div>",
-   "extra": "to prepare · Form IV · your <bdi>أُعِدَّ</bdi> is the passive — “it was prepared”",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -869,7 +869,7 @@
    "id": "voc-069",
    "session": "sep30",
    "text": "<div class=\"arabic\">ثَبَتَ — {{c1::يَثْبُتُ}} — {{c2::اُثْبُتْ}} — {{c3::ثَبَات}}</div>",
-   "extra": "to stand firm, to be steadfast · Form I · your <bdi>الثَّبات</bdi> is the maṣdar",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -896,7 +896,7 @@
    "id": "voc-071",
    "session": "sep30",
    "text": "<div class=\"arabic\">وَقَعَ — {{c1::يَقَعُ}} — {{c2::قَعْ}} — {{c3::وُقُوع}}</div>",
-   "extra": "to fall; to occur · Form I",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -923,7 +923,7 @@
    "id": "voc-073",
    "session": "sep30",
    "text": "<div class=\"arabic\">أَتَى — {{c1::يَأْتِي}} — {{c2::اِئْتِ}} — {{c3::إِتْيَان}}</div>",
-   "extra": "to come · Form I · your <bdi>الإتيان</bdi> is the maṣdar",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -950,7 +950,7 @@
    "id": "voc-075",
    "session": "sep30",
    "text": "<div class=\"arabic\">أَكْرَهَ — {{c1::يُكْرِهُ}} — {{c2::أَكْرِهْ}} — {{c3::إِكْرَاه}}</div>",
-   "extra": "to compel, to force · Form IV",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -977,7 +977,7 @@
    "id": "voc-077",
    "session": "sep30",
    "text": "<div class=\"arabic\">صَدَعَ — {{c1::يَصْدَعُ}} — {{c2::اِصْدَعْ}} — {{c3::صَدْع}}</div>",
-   "extra": "to split, to crack; with <bdi>بِ</bdi>, to proclaim openly · Form I",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1004,7 +1004,7 @@
    "id": "voc-079",
    "session": "sep30",
    "text": "<div class=\"arabic\">كَبِرَ — {{c1::يَكْبَرُ}} — {{c2::اِكْبَرْ}} — {{c3::كِبَر}}</div>",
-   "extra": "to grow old · Form I · <bdi>كَبُرَ / يَكْبُرُ</bdi> is the other verb — to be large",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1031,7 +1031,7 @@
    "id": "voc-081",
    "session": "sep30",
    "text": "<div class=\"arabic\">بَعَثَ — {{c1::يَبْعَثُ}} — {{c2::اِبْعَثْ}} — {{c3::بَعْث}}</div>",
-   "extra": "to send; to resurrect · Form I",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1058,7 +1058,7 @@
    "id": "voc-083",
    "session": "sep30",
    "text": "<div class=\"arabic\">سَلَكَ — {{c1::يَسْلُكُ}} — {{c2::اُسْلُكْ}} — {{c3::سُلُوك}}</div>",
-   "extra": "to travel a path, to follow a road · Form I",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1085,7 +1085,7 @@
    "id": "voc-085",
    "session": "sep30",
    "text": "<div class=\"arabic\">مَضَى — {{c1::يَمْضِي}} — {{c2::اِمْضِ}} — {{c3::مُضِيّ}}</div>",
-   "extra": "to pass, to go on · Form I · your <bdi>يَمضِيَ</bdi> is the subjunctive",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1112,7 +1112,7 @@
    "id": "voc-087",
    "session": "sep30",
    "text": "<div class=\"arabic\">أَبْرَأَ — {{c1::يُبْرِئُ}} — {{c2::أَبْرِئْ}} — {{c3::إِبْرَاء}}</div>",
-   "extra": "to cure, to heal · Form IV · your <bdi>يُبرِؤُ</bdi> is the muḍāriʿ",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1139,7 +1139,7 @@
    "id": "voc-089",
    "session": "sep30",
    "text": "<div class=\"arabic\">دَاوَى — {{c1::يُدَاوِي}} — {{c2::دَاوِ}} — {{c3::مُدَاوَاة}}</div>",
-   "extra": "to treat medically · Form III",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1166,7 +1166,7 @@
    "id": "voc-091",
    "session": "sep30",
    "text": "<div class=\"arabic\">أَبَى — {{c1::يَأْبَى}} — {{c2::اِئْبَ}} — {{c3::إِبَاء}}</div>",
-   "extra": "to refuse · Form I",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1193,7 +1193,7 @@
    "id": "voc-093",
    "session": "sep30",
    "text": "<div class=\"arabic\">تَقَاعَسَ — {{c1::يَتَقَاعَسُ}} — {{c2::تَقَاعَسْ}} — {{c3::تَقَاعُس}}</div>",
-   "extra": "to hold back, to hesitate · Form VI · in the ḥadīth of the boy and the king, <bdi>فَتَقَاعَسَتْ</bdi> — the mother held back from the trench",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1220,7 +1220,7 @@
    "id": "voc-095",
    "session": "sep30",
    "text": "<div class=\"arabic\">أَقْحَمَ — {{c1::يُقْحِمُ}} — {{c2::أَقْحِمْ}} — {{c3::إِقْحَام}}</div>",
-   "extra": "to hurl or plunge someone into · Form IV · your <bdi>أقحموه</bdi> carries an object pronoun",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1247,7 +1247,7 @@
    "id": "voc-097",
    "session": "sep30",
    "text": "<div class=\"arabic\">مَالَ — {{c1::يَمِيلُ}} — {{c2::مِلْ}} — {{c3::مَيْل}}</div>",
-   "extra": "to incline, to lean toward · Form I · your <bdi>يميلون</bdi> is the muḍāriʿ plural",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1274,7 +1274,7 @@
    "id": "voc-099",
    "session": "sep30",
    "text": "<div class=\"arabic\">اِفْتَرَى — {{c1::يَفْتَرِي}} — {{c2::اِفْتَرِ}} — {{c3::اِفْتِرَاء}}</div>",
-   "extra": "to fabricate, to slander · Form VIII · your <bdi>إفترا</bdi> is the maṣdar, <bdi>اِفْتِرَاء</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1301,7 +1301,7 @@
    "id": "voc-101",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::شَرَف}} (مُفْرَد) — {{c1::أَشْرَاف}} (جَمْع)</div>",
-   "extra": "honour, nobility, high standing",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1328,7 +1328,7 @@
    "id": "voc-103",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::جَنْب}} (مُفْرَد) — {{c1::جُنُوب}} (جَمْع)</div>",
-   "extra": "a side, a flank",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1355,7 +1355,7 @@
    "id": "voc-105",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::عُذْر}} (مُفْرَد) — {{c1::أَعْذَار}} (جَمْع)</div>",
-   "extra": "an excuse",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1382,7 +1382,7 @@
    "id": "voc-107",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::أَسِير}} (مُفْرَد) — {{c1::أَسْرَى}} (جَمْع)</div>",
-   "extra": "a captive, a prisoner",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1409,7 +1409,7 @@
    "id": "voc-109",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::إِرْب}} (مُفْرَد) — {{c1::آرَاب}} (جَمْع)</div>",
-   "extra": "a need, a want · also attested as “a limb” — the sense depends on the passage",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1436,7 +1436,7 @@
    "id": "voc-111",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::بَوَّاب}} (مُفْرَد) — {{c1::بَوَّابُونَ}} (جَمْع)</div>",
-   "extra": "a doorkeeper, a gatekeeper",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1463,7 +1463,7 @@
    "id": "voc-113",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::صَدْمَة}} (مُفْرَد) — {{c1::صَدَمَات}} (جَمْع)</div>",
-   "extra": "a collision, a shock, a blow",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1490,7 +1490,7 @@
    "id": "voc-115",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::رَاهِب}} (مُفْرَد) — {{c1::رُهْبَان}} (جَمْع)</div>",
-   "extra": "a monk",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1517,7 +1517,7 @@
    "id": "voc-117",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::أَكْمَه}} (مُفْرَد) — {{c1::كُمْه}} (جَمْع)</div>",
-   "extra": "one born blind",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1544,7 +1544,7 @@
    "id": "voc-119",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::أَبْرَص}} (مُفْرَد) — {{c1::بُرْص}} (جَمْع)</div>",
-   "extra": "a leper",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1571,7 +1571,7 @@
    "id": "voc-121",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::أَدَاة}} (مُفْرَد) — {{c1::أَدَوَات}} (جَمْع)</div>",
-   "extra": "an instrument, a tool",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1598,7 +1598,7 @@
    "id": "voc-123",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::مِنْشَار}} (مُفْرَد) — {{c1::مَنَاشِير}} (جَمْع)</div>",
-   "extra": "a saw",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1625,7 +1625,7 @@
    "id": "voc-125",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::نَفَر}} (مُفْرَد) — {{c1::أَنْفَار}} (جَمْع)</div>",
-   "extra": "a small group of men",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1652,7 +1652,7 @@
    "id": "voc-127",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::ذِرْوَة}} (مُفْرَد) — {{c1::ذُرًى}} (جَمْع)</div>",
-   "extra": "a summit, a peak",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1679,7 +1679,7 @@
    "id": "voc-129",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::دِعَايَة}} (مُفْرَد) — {{c1::دِعَايَات}} (جَمْع)</div>",
-   "extra": "propaganda, promotion, publicity",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1706,7 +1706,7 @@
    "id": "voc-131",
    "session": "sep30",
    "text": "<div class=\"arabic\">{{c2::رِيَاسَة}} (مُفْرَد) — {{c1::رِيَاسَات}} (جَمْع)</div>",
-   "extra": "leadership, chieftaincy",
+   "extra": "",
    "tags": [
     "vocab",
     "riyad-qasas",
@@ -1760,7 +1760,7 @@
    "id": "voc-135",
    "session": "sep30",
    "text": "<div class=\"arabic\">صَلَّى — {{c1::يُصَلِّي}} — {{c2::صَلِّ}} — {{c3::صَلَاة}}</div>",
-   "extra": "to pray · Form II · the maṣdar is <bdi>صَلَاة</bdi>, not the regular Form II <bdi>تَصْلِيَة</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "arbaeen",
@@ -1789,7 +1789,7 @@
    "id": "voc-137",
    "session": "sep30",
    "text": "<div class=\"arabic\">سَلَّمَ — {{c1::يُسَلِّمُ}} — {{c2::سَلِّمْ}} — {{c3::تَسْلِيم}}</div>",
-   "extra": "to greet with salām; to submit; to hand over · Form II",
+   "extra": "",
    "tags": [
     "vocab",
     "arbaeen",
@@ -1818,7 +1818,7 @@
    "id": "voc-139",
    "session": "sep30",
    "text": "<div class=\"arabic\">بَنَى — {{c1::يَبْنِي}} — {{c2::اِبْنِ}} — {{c3::بِنَاء}}</div>",
-   "extra": "to build · Form I · <bdi>بُنِيَ</bdi> — “was built” — is the passive that opens the ḥadīth of the five pillars",
+   "extra": "",
    "tags": [
     "vocab",
     "arbaeen",
@@ -1847,7 +1847,7 @@
    "id": "voc-141",
    "session": "sep30",
    "text": "<div class=\"arabic\">أَقَامَ — {{c1::يُقِيمُ}} — {{c2::أَقِمْ}} — {{c3::إِقَامَة}}</div>",
-   "extra": "to establish, to set up; to perform (the prayer) · Form IV · <bdi>إِقَام الصَّلَاة</bdi> in the ḥadīth of the five pillars",
+   "extra": "",
    "tags": [
     "vocab",
     "arbaeen",
@@ -1876,7 +1876,7 @@
    "id": "voc-143",
    "session": "sep30",
    "text": "<div class=\"arabic\">حَجَّ — {{c1::يَحُجُّ}} — {{c2::حُجَّ}} — {{c3::حَجّ}}</div>",
-   "extra": "to perform the pilgrimage · Form I",
+   "extra": "",
    "tags": [
     "vocab",
     "arbaeen",
@@ -1905,7 +1905,7 @@
    "id": "voc-145",
    "session": "sep30",
    "text": "<div class=\"arabic\">بَسَطَ — {{c1::يَبْسُطُ}} — {{c2::اُبْسُطْ}} — {{c3::بَسْط}}</div>",
-   "extra": "to spread out, to extend · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -1934,7 +1934,7 @@
    "id": "voc-147",
    "session": "sep30",
    "text": "<div class=\"arabic\">بَلَغَ — {{c1::يَبْلُغُ}} — {{c2::اُبْلُغْ}} — {{c3::بُلُوغ}}</div>",
-   "extra": "to reach, to attain · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -1963,7 +1963,7 @@
    "id": "voc-149",
    "session": "sep30",
    "text": "<div class=\"arabic\">تَرَكَ — {{c1::يَتْرُكُ}} — {{c2::اُتْرُكْ}} — {{c3::تَرْك}}</div>",
-   "extra": "to leave, to abandon · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -1992,7 +1992,7 @@
    "id": "voc-151",
    "session": "sep30",
    "text": "<div class=\"arabic\">حَسَدَ — {{c1::يَحْسُدُ}} — {{c2::اُحْسُدْ}} — {{c3::حَسَد}}</div>",
-   "extra": "to envy · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · يَحْسِدُ is also attested",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2021,7 +2021,7 @@
    "id": "voc-153",
    "session": "sep30",
    "text": "<div class=\"arabic\">حَشَرَ — {{c1::يَحْشُرُ}} — {{c2::اُحْشُرْ}} — {{c3::حَشْر}}</div>",
-   "extra": "to gather, to assemble · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · يَحْشِرُ is also attested",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2050,7 +2050,7 @@
    "id": "voc-155",
    "session": "sep30",
    "text": "<div class=\"arabic\">حَكَمَ — {{c1::يَحْكُمُ}} — {{c2::اُحْكُمْ}} — {{c3::حُكْم}}</div>",
-   "extra": "to judge, to rule · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2079,7 +2079,7 @@
    "id": "voc-157",
    "session": "sep30",
    "text": "<div class=\"arabic\">خَرَجَ — {{c1::يَخْرُجُ}} — {{c2::اُخْرُجْ}} — {{c3::خُرُوج}}</div>",
-   "extra": "to go out · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2108,7 +2108,7 @@
    "id": "voc-159",
    "session": "sep30",
    "text": "<div class=\"arabic\">خَلَدَ — {{c1::يَخْلُدُ}} — {{c2::اُخْلُدْ}} — {{c3::خُلُود}}</div>",
-   "extra": "to abide forever · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2137,7 +2137,7 @@
    "id": "voc-161",
    "session": "sep30",
    "text": "<div class=\"arabic\">خَلَقَ — {{c1::يَخْلُقُ}} — {{c2::اُخْلُقْ}} — {{c3::خَلْق}}</div>",
-   "extra": "to create · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2166,7 +2166,7 @@
    "id": "voc-163",
    "session": "sep30",
    "text": "<div class=\"arabic\">دَخَلَ — {{c1::يَدْخُلُ}} — {{c2::اُدْخُلْ}} — {{c3::دُخُول}}</div>",
-   "extra": "to enter · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2195,7 +2195,7 @@
    "id": "voc-165",
    "session": "sep30",
    "text": "<div class=\"arabic\">ذَكَرَ — {{c1::يَذْكُرُ}} — {{c2::اُذْكُرْ}} — {{c3::ذِكْر}}</div>",
-   "extra": "to mention, to remember · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2224,7 +2224,7 @@
    "id": "voc-167",
    "session": "sep30",
    "text": "<div class=\"arabic\">رَزَقَ — {{c1::يَرْزُقُ}} — {{c2::اُرْزُقْ}} — {{c3::رِزْق}}</div>",
-   "extra": "to provide sustenance · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · رِزْق is also the provision itself",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2253,7 +2253,7 @@
    "id": "voc-169",
    "session": "sep30",
    "text": "<div class=\"arabic\">سَجَدَ — {{c1::يَسْجُدُ}} — {{c2::اُسْجُدْ}} — {{c3::سُجُود}}</div>",
-   "extra": "to prostrate · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2282,7 +2282,7 @@
    "id": "voc-171",
    "session": "sep30",
    "text": "<div class=\"arabic\">شَعَرَ — {{c1::يَشْعُرُ}} — {{c2::اُشْعُرْ}} — {{c3::شُعُور}}</div>",
-   "extra": "to perceive, to be aware · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2311,7 +2311,7 @@
    "id": "voc-173",
    "session": "sep30",
    "text": "<div class=\"arabic\">شَكَرَ — {{c1::يَشْكُرُ}} — {{c2::اُشْكُرْ}} — {{c3::شُكْر}}</div>",
-   "extra": "to thank · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2340,7 +2340,7 @@
    "id": "voc-175",
    "session": "sep30",
    "text": "<div class=\"arabic\">صَدَقَ — {{c1::يَصْدُقُ}} — {{c2::اُصْدُقْ}} — {{c3::صِدْق}}</div>",
-   "extra": "to speak the truth · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2371,7 +2371,7 @@
    "id": "voc-177",
    "session": "sep30",
    "text": "<div class=\"arabic\">صَلَحَ — {{c1::يَصْلُحُ}} — {{c2::اُصْلُحْ}} — {{c3::صَلَاح}}</div>",
-   "extra": "to be sound, to be right · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · <bdi>صَلُحَ</bdi>, bāb <bdi>كَرُمَ</bdi>, is also attested",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2402,7 +2402,7 @@
    "id": "voc-179",
    "session": "sep30",
    "text": "<div class=\"arabic\">عَبَدَ — {{c1::يَعْبُدُ}} — {{c2::اُعْبُدْ}} — {{c3::عِبَادَة}}</div>",
-   "extra": "to worship · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2431,7 +2431,7 @@
    "id": "voc-181",
    "session": "sep30",
    "text": "<div class=\"arabic\">فَسَقَ — {{c1::يَفْسُقُ}} — {{c2::اُفْسُقْ}} — {{c3::فِسْق}}</div>",
-   "extra": "to transgress, to act immorally · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · يَفْسِقُ is also attested",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2460,7 +2460,7 @@
    "id": "voc-183",
    "session": "sep30",
    "text": "<div class=\"arabic\">قَتَلَ — {{c1::يَقْتُلُ}} — {{c2::اُقْتُلْ}} — {{c3::قَتْل}}</div>",
-   "extra": "to kill · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2489,7 +2489,7 @@
    "id": "voc-185",
    "session": "sep30",
    "text": "<div class=\"arabic\">قَعَدَ — {{c1::يَقْعُدُ}} — {{c2::اُقْعُدْ}} — {{c3::قُعُود}}</div>",
-   "extra": "to sit · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2518,7 +2518,7 @@
    "id": "voc-187",
    "session": "sep30",
    "text": "<div class=\"arabic\">كَتَبَ — {{c1::يَكْتُبُ}} — {{c2::اُكْتُبْ}} — {{c3::كِتَابَة}}</div>",
-   "extra": "to write · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2547,7 +2547,7 @@
    "id": "voc-189",
    "session": "sep30",
    "text": "<div class=\"arabic\">كَفَرَ — {{c1::يَكْفُرُ}} — {{c2::اُكْفُرْ}} — {{c3::كُفْر}}</div>",
-   "extra": "to disbelieve · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2576,7 +2576,7 @@
    "id": "voc-191",
    "session": "sep30",
    "text": "<div class=\"arabic\">مَكَرَ — {{c1::يَمْكُرُ}} — {{c2::اُمْكُرْ}} — {{c3::مَكْر}}</div>",
-   "extra": "to plot, to scheme · bāb <bdi>نَصَرَ يَنْصُرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "sarf",
@@ -2619,7 +2619,7 @@
    "tier": 1,
    "id": "voc-194",
    "text": "<div class=\"arabic\">{{c2::تَسْلِيَة}} (مُفْرَد) — {{c1::تَسْلِيَات}} (جَمْع)</div>",
-   "extra": "consolation, solace · the maṣdar of <bdi>سَلَّى</bdi>, to console",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -2648,7 +2648,7 @@
    "tier": 1,
    "id": "voc-196",
    "text": "<div class=\"arabic\">اِنْقَضَى — {{c1::يَنْقَضِي}} — {{c2::اِنْقَضِ}} — {{c3::اِنْقِضَاء}}</div>",
-   "extra": "to come to an end, to elapse · Form VII (defective) · your <bdi>يَنْقَضِيَ</bdi> is the muḍāriʿ in naṣb — the fatḥah shows on the yāʾ, as after <bdi>أَنْ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -2677,7 +2677,7 @@
    "tier": 1,
    "id": "voc-198",
    "text": "<div class=\"arabic\">اِخْتَارَ — {{c1::يَخْتَارُ}} — {{c2::اِخْتَرْ}} — {{c3::اِخْتِيَار}}</div>",
-   "extra": "to choose, to select · Form VIII (hollow) · the alif is hamzat al-waṣl, so no hamza under it",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -2706,7 +2706,7 @@
    "tier": 1,
    "id": "voc-200",
    "text": "<div class=\"arabic\">{{c2::رُخْصَة}} (مُفْرَد) — {{c1::رُخَص}} (جَمْع)</div>",
-   "extra": "a dispensation, a concession · its opposite is <bdi>عَزِيمَة</bdi>, the ruling in its original strictness",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -2735,7 +2735,7 @@
    "tier": 1,
    "id": "voc-202",
    "text": "<div class=\"arabic\">اِمْتَنَعَ — {{c1::يَمْتَنِعُ}} — {{c2::اِمْتَنِعْ}} — {{c3::اِمْتِنَاع}}</div>",
-   "extra": "to refrain, to abstain · Form VIII",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -2764,7 +2764,7 @@
    "tier": 1,
    "id": "voc-204",
    "text": "<div class=\"arabic\">آثَرَ — {{c1::يُؤْثِرُ}} — {{c2::آثِرْ}} — {{c3::إِيثَار}}</div>",
-   "extra": "to prefer, to give precedence to · Form IV (hamzated) · <bdi>وَيُؤْثِرُونَ عَلَى أَنْفُسِهِمْ</bdi>, they prefer others over themselves (59:9) · not <bdi>أَثَّرَ</bdi>, to influence",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -2793,7 +2793,7 @@
    "tier": 1,
    "id": "voc-206",
    "text": "<div class=\"arabic\">{{c2::قِسْمَة}} (مُفْرَد) — {{c1::قِسَم}} (جَمْع)</div>",
-   "extra": "division, apportionment",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -2836,7 +2836,7 @@
    "tier": 1,
    "id": "voc-209",
    "text": "<div class=\"arabic\">{{c2::رَاسِخ}} (مُفْرَد) — {{c1::رَاسِخُونَ}} (جَمْع)</div>",
-   "extra": "firmly rooted, firmly grounded · <bdi>وَالرَّاسِخُونَ فِي العِلْمِ</bdi>, those firmly grounded in knowledge (3:7)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -2865,7 +2865,7 @@
    "tier": 1,
    "id": "voc-211",
    "text": "<div class=\"arabic\">تَصَوَّرَ — {{c1::يَتَصَوَّرُ}} — {{c2::تَصَوَّرْ}} — {{c3::تَصَوُّر}}</div>",
-   "extra": "to imagine, to conceive · Form V · your <bdi>يَتَصَوَّرُ</bdi> is the muḍāriʿ",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -2894,7 +2894,7 @@
    "tier": 1,
    "id": "voc-213",
    "text": "<div class=\"arabic\">أَطَاقَ — {{c1::يُطِيقُ}} — {{c2::أَطِقْ}} — {{c3::إِطَاقَة}}</div>",
-   "extra": "to be capable of, to have the strength for · Form IV (hollow) · your <bdi>يُطَاقُ</bdi> is the passive muḍāriʿ — <bdi>مَا لَا يُطَاقُ</bdi>, what cannot be borne · the noun is <bdi>طَاقَة</bdi>, capacity",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -2951,7 +2951,7 @@
    "tier": 1,
    "id": "voc-217",
    "text": "<div class=\"arabic\">اِحْتَمَلَ — {{c1::يَحْتَمِلُ}} — {{c2::اِحْتَمِلْ}} — {{c3::اِحْتِمَال}}</div>",
-   "extra": "to admit of, to allow for · Form VIII · your <bdi>يحتمل</bdi> reads <bdi>يَحْتَمِلُ</bdi>, “it admits of”, or passive <bdi>يُحْتَمَلُ</bdi>, “it is possible”",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -2994,7 +2994,7 @@
    "tier": 1,
    "id": "voc-220",
    "text": "<div class=\"arabic\">{{c2::مَشَقَّة}} (مُفْرَد) — {{c1::مَشَاقّ}} (جَمْع)</div>",
-   "extra": "hardship, strain · your <bdi>المَشَاقّ</bdi> is the plural · the legal maxim <bdi>المَشَقَّةُ تَجْلِبُ التَّيْسِيرَ</bdi>, hardship brings ease",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3023,7 +3023,7 @@
    "tier": 1,
    "id": "voc-222",
    "text": "<div class=\"arabic\">حَثَّ — {{c1::يَحُثُّ}} — {{c2::حُثَّ}} — {{c3::حَثّ}}</div>",
-   "extra": "to urge, to encourage · Form I (doubled) · the <bdi>أَمْر</bdi> is also <bdi>اُحْثُثْ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3052,7 +3052,7 @@
    "tier": 1,
    "id": "voc-224",
    "text": "<div class=\"arabic\">{{c2::مَآل}} (مُفْرَد) — {{c1::مَآلَات}} (جَمْع)</div>",
-   "extra": "the final outcome, where a matter ends up",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3081,7 +3081,7 @@
    "tier": 1,
    "id": "voc-226",
    "text": "<div class=\"arabic\">تَبَرَّمَ — {{c1::يَتَبَرَّمُ}} — {{c2::تَبَرَّمْ}} — {{c3::تَبَرُّم}}</div>",
-   "extra": "to be fed up, to be irritated · Form V",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3110,7 +3110,7 @@
    "tier": 1,
    "id": "voc-228",
    "text": "<div class=\"arabic\">فَاتَ — {{c1::يَفُوتُ}} — {{c2::فُتْ}} — {{c3::فَوْت}}</div>",
-   "extra": "to slip away, to be missed — of a chance or a time · Form I (hollow) · the maṣdar is also <bdi>فَوَات</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3139,7 +3139,7 @@
    "tier": 1,
    "id": "voc-230",
    "text": "<div class=\"arabic\">أَيْقَنَ — {{c1::يُوقِنُ}} — {{c2::أَيْقِنْ}} — {{c3::إِيقَان}}</div>",
-   "extra": "to be certain, to be convinced · Form IV (assimilated) · the yāʾ becomes wāw after the ḍammah of the muḍāriʿ · the noun is <bdi>يَقِين</bdi>, certainty",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3168,7 +3168,7 @@
    "tier": 1,
    "id": "voc-232",
    "text": "<div class=\"arabic\">{{c2::أَدْنَى}} (مُذَكَّر) — {{c1::دُنْيَا}} (مُؤَنَّث)</div>",
-   "extra": "nearer or nearest; lower or lowest · the ism tafḍīl of <bdi>دَنَا</bdi>, to come near — hence <bdi>الدُّنْيَا</bdi>, the nearer, lower life",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3212,7 +3212,7 @@
    "tier": 1,
    "id": "voc-235",
    "text": "<div class=\"arabic\">اِفْتَقَرَ — {{c1::يَفْتَقِرُ}} — {{c2::اِفْتَقِرْ}} — {{c3::اِفْتِقَار}}</div>",
-   "extra": "to be in need (of) · Form VIII · the alif of <bdi>الاِفْتِقَار</bdi> is hamzat al-waṣl, so no hamza under it",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3241,7 +3241,7 @@
    "tier": 1,
    "id": "voc-237",
    "text": "<div class=\"arabic\">{{c2::كُلْفَة}} (مُفْرَد) — {{c1::كُلَف}} (جَمْع)</div>",
-   "extra": "a burden, a cost",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3284,7 +3284,7 @@
    "tier": 1,
    "id": "voc-240",
    "text": "<div class=\"arabic\">{{c2::سَبَب}} (مُفْرَد) — {{c1::أَسْبَاب}} (جَمْع)</div>",
-   "extra": "a cause, a means",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3313,7 +3313,7 @@
    "tier": 1,
    "id": "voc-242",
    "text": "<div class=\"arabic\">{{c2::مَأْرَبَة}} (مُفْرَد) — {{c1::مَآرِب}} (جَمْع)</div>",
-   "extra": "an aim, a purpose · <bdi>وَلِيَ فِيهَا مَآرِبُ أُخْرَى</bdi>, and I have other uses for it (20:18)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3343,7 +3343,7 @@
    "tier": 1,
    "id": "voc-244",
    "text": "<div class=\"arabic\">نَالَ — {{c1::يَنَالُ}} — {{c2::نَلْ}} — {{c3::نَيْل}}</div>",
-   "extra": "to attain, to obtain · Form I (hollow) · its passive is <bdi>يُنَالُ</bdi>, “it is attained”",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3372,7 +3372,7 @@
    "tier": 1,
    "id": "voc-246",
    "text": "<div class=\"arabic\">{{c2::عُدَّة}} (مُفْرَد) — {{c1::عُدَد}} (جَمْع)</div>",
-   "extra": "equipment, gear · not <bdi>عِدَّة</bdi>, a woman's waiting period",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3401,7 +3401,7 @@
    "tier": 1,
    "id": "voc-248",
    "text": "<div class=\"arabic\">{{c2::سِلَاح}} (مُفْرَد) — {{c1::أَسْلِحَة}} (جَمْع)</div>",
-   "extra": "a weapon, arms",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3431,7 +3431,7 @@
    "tier": 1,
    "id": "voc-250",
    "text": "<div class=\"arabic\">حَرَّضَ — {{c1::يُحَرِّضُ}} — {{c2::حَرِّضْ}} — {{c3::تَحْرِيض}}</div>",
-   "extra": "to incite, to rouse · Form II · <bdi>يَا أَيُّهَا النَّبِيُّ حَرِّضِ المُؤْمِنِينَ عَلَى القِتَالِ</bdi> (8:65)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3460,7 +3460,7 @@
    "tier": 1,
    "id": "voc-252",
    "text": "<div class=\"arabic\">أَلْهَى — {{c1::يُلْهِي}} — {{c2::أَلْهِ}} — {{c3::إِلْهَاء}}</div>",
-   "extra": "to distract, to divert · Form IV (defective) · <bdi>أَلْهَاكُمُ التَّكَاثُرُ</bdi> (102:1) · your <bdi>الها</bdi> read as <bdi>أَلْهَى</bdi>, <bdi>ا</bdi> for <bdi>ى</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3518,7 +3518,7 @@
    "tier": 1,
    "id": "voc-256",
    "text": "<div class=\"arabic\">طَابَقَ — {{c1::يُطَابِقُ}} — {{c2::طَابِقْ}} — {{c3::مُطَابَقَة}}</div>",
-   "extra": "to correspond to, to match · Form III",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3562,7 +3562,7 @@
    "tier": 1,
    "id": "voc-259",
    "text": "<div class=\"arabic\">اِسْتَوَى — {{c1::يَسْتَوِي}} — {{c2::اِسْتَوِ}} — {{c3::اِسْتِوَاء}}</div>",
-   "extra": "to be equal, to be level · Form VIII (defective)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3591,7 +3591,7 @@
    "tier": 1,
    "id": "voc-261",
    "text": "<div class=\"arabic\">{{c2::أَصْل}} (مُفْرَد) — {{c1::أُصُول}} (جَمْع)</div>",
-   "extra": "an origin, a root · <bdi>أُصُول الفِقْه</bdi>, the foundations of fiqh",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3620,7 +3620,7 @@
    "tier": 1,
    "id": "voc-263",
    "text": "<div class=\"arabic\">{{c2::فَرْع}} (مُفْرَد) — {{c1::فُرُوع}} (جَمْع)</div>",
-   "extra": "a branch · in fiqh, the detailed rulings built on the <bdi>أُصُول</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3650,7 +3650,7 @@
    "tier": 1,
    "id": "voc-265",
    "text": "<div class=\"arabic\">فَجَرَ — {{c1::يَفْجُرُ}} — {{c2::اُفْجُرْ}} — {{c3::فُجُور}}</div>",
-   "extra": "to sin flagrantly · Form I · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · <bdi>وَإِنَّ الكَذِبَ يَهْدِي إِلَى الفُجُورِ</bdi>, and lying leads to wickedness",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3679,7 +3679,7 @@
    "tier": 1,
    "id": "voc-267",
    "text": "<div class=\"arabic\">أَوْصَلَ — {{c1::يُوصِلُ}} — {{c2::أَوْصِلْ}} — {{c3::إِيصَال}}</div>",
-   "extra": "to bring to, to lead to; to deliver · Form IV (assimilated) · your <bdi>بوصل</bdi> read as <bdi>يُوصِلُ</bdi>, <bdi>ب</bdi> for <bdi>ي</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3708,7 +3708,7 @@
    "tier": 1,
    "id": "voc-269",
    "text": "<div class=\"arabic\">رَابَ — {{c1::يَرِيبُ}} — {{c2::رِبْ}} — {{c3::رَيْب}}</div>",
-   "extra": "to make · Form I (hollow) · <bdi>دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ</bdi> — also narrated <bdi>يُرِيبُكَ</bdi>, from <bdi>أَرَابَ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3738,7 +3738,7 @@
    "tier": 1,
    "id": "voc-271",
    "text": "<div class=\"arabic\">اِطْمَأَنَّ — {{c1::يَطْمَئِنُّ}} — {{c2::اِطْمَئِنَّ}} — {{c3::اِطْمِئْنَان}}</div>",
-   "extra": "to be at peace, to be reassured · quadriliteral, pattern <bdi>اِفْعَلَلَّ</bdi> · <bdi>طُمَأْنِينَة</bdi> is its ism maṣdar · <bdi>فَإِنَّ الصِّدْقَ طُمَأْنِينَةٌ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3768,7 +3768,7 @@
    "tier": 1,
    "id": "voc-273",
    "text": "<div class=\"arabic\">كَانَ — {{c1::يَكُونُ}} — {{c2::كُنْ}} — {{c3::كَوْن}}</div>",
-   "extra": "to be · Form I (hollow)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3797,7 +3797,7 @@
    "tier": 1,
    "id": "voc-275",
    "text": "<div class=\"arabic\">قَلِقَ — {{c1::يَقْلَقُ}} — {{c2::اِقْلَقْ}} — {{c3::قَلَق}}</div>",
-   "extra": "to be anxious, to be restless · Form I · bāb <bdi>سَمِعَ يَسْمَعُ</bdi> · if your <bdi>يقلق</bdi> is <bdi>يُقْلِقُ</bdi>, it is <bdi>أَقْلَقَ</bdi>, to make anxious",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3827,7 +3827,7 @@
    "tier": 1,
    "id": "voc-277",
    "text": "<div class=\"arabic\">اِرْتَابَ — {{c1::يَرْتَابُ}} — {{c2::اِرْتَبْ}} — {{c3::اِرْتِيَاب}}</div>",
-   "extra": "to doubt, to suspect · Form VIII (hollow) · same root as <bdi>يَرِيبُ</bdi> and <bdi>رِيبَة</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3856,7 +3856,7 @@
    "tier": 1,
    "id": "voc-279",
    "text": "<div class=\"arabic\">اِسْتَحَقَّ — {{c1::يَسْتَحِقُّ}} — {{c2::اِسْتَحِقَّ}} — {{c3::اِسْتِحْقَاق}}</div>",
-   "extra": "to deserve, to merit, to be entitled to · Form X (doubled) · your <bdi>يَسْتَحِقُّونَ</bdi> is the muḍāriʿ, 3rd person masculine plural",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3886,7 +3886,7 @@
    "tier": 1,
    "id": "voc-281",
    "text": "<div class=\"arabic\">أَنْصَفَ — {{c1::يُنْصِفُ}} — {{c2::أَنْصِفْ}} — {{c3::إِنْصَاف}}</div>",
-   "extra": "to treat fairly, to do justice to · Form IV · Form IV has hamzat al-qaṭʿ, so the hamza in your <bdi>الإنصاف</bdi> is right",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -3915,7 +3915,7 @@
    "tier": 1,
    "id": "voc-283",
    "text": "<div class=\"arabic\">{{c2::نَوْع}} (مُفْرَد) — {{c1::أَنْوَاع}} (جَمْع)</div>",
-   "extra": "a kind, a type, a sort",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3944,7 +3944,7 @@
    "tier": 1,
    "id": "voc-285",
    "text": "<div class=\"arabic\">{{c2::قِبْطِيّ}} (مُفْرَد) — {{c1::قِبْط}} (جَمْع)</div>",
-   "extra": "a Copt · <bdi>القِبْط</bdi>, the Copts — also <bdi>أَقْبَاط</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -3973,7 +3973,7 @@
    "tier": 1,
    "id": "voc-287",
    "text": "<div class=\"arabic\">{{c2::قُوت}} (مُفْرَد) — {{c1::أَقْوَات}} (جَمْع)</div>",
-   "extra": "sustenance · your <bdi>قوط</bdi> read as <bdi>قُوت</bdi>, <bdi>ط</bdi> for <bdi>ت</bdi> · <bdi>قُوتُ يَوْمِهِ</bdi>, a day's sustenance",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -4002,7 +4002,7 @@
    "tier": 1,
    "id": "voc-289",
    "text": "<div class=\"arabic\">{{c2::مَغْرُور}} (مُفْرَد) — {{c1::مَغْرُورُونَ}} (جَمْع)</div>",
-   "extra": "deluded, self-deceived · the ism mafʿūl of <bdi>غَرَّ يَغُرُّ</bdi>, to delude — hence <bdi>الغُرُور</bdi>, delusion",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -4031,7 +4031,7 @@
    "tier": 1,
    "id": "voc-291",
    "text": "<div class=\"arabic\">عَامَلَ — {{c1::يُعَامِلُ}} — {{c2::عَامِلْ}} — {{c3::مُعَامَلَة}}</div>",
-   "extra": "to deal with, to treat · Form III · the plural of its maṣdar, <bdi>مُعَامَلَات</bdi>, is fiqh's category of dealings (qud-024)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4060,7 +4060,7 @@
    "tier": 1,
    "id": "voc-293",
    "text": "<div class=\"arabic\">{{c2::تُرْجُمَان}} (مُفْرَد) — {{c1::تَرَاجِمَة}} (جَمْع)</div>",
-   "extra": "an interpreter, a translator · also <bdi>تَرَاجِم</bdi>, which is also the plural of <bdi>تَرْجَمَة</bdi>, a biography",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -4090,7 +4090,7 @@
    "tier": 1,
    "id": "voc-295",
    "text": "<div class=\"arabic\">كَفَّ — {{c1::يَكُفُّ}} — {{c2::كُفَّ}} — {{c3::كَفّ}}</div>",
-   "extra": "to hold back, to refrain · Form I (doubled) · the <bdi>أَمْر</bdi> is also <bdi>اُكْفُفْ</bdi> · <bdi>العَفَافُ: الكَفُّ عَنِ المَحَارِمِ وَخَوَارِمِ المُرُوءَةِ</bdi>, the commentaries' definition of restraint",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4147,7 +4147,7 @@
    "tier": 1,
    "id": "voc-299",
    "text": "<div class=\"arabic\">{{c2::قَبِيلَة}} (مُفْرَد) — {{c1::قَبَائِل}} (جَمْع)</div>",
-   "extra": "a tribe · <bdi>وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا</bdi>, and made you peoples and tribes so that you may know one another (49:13)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -4176,7 +4176,7 @@
    "tier": 1,
    "id": "voc-301",
    "text": "<div class=\"arabic\">لَزِقَ — {{c1::يَلْزَقُ}} — {{c2::اِلْزَقْ}} — {{c3::لُزُوق}}</div>",
-   "extra": "to stick, to cling · Form I · bāb <bdi>سَمِعَ يَسْمَعُ</bdi> · a variant of <bdi>لَصِقَ</bdi> · <bdi>فَلَزِقَتْ يَدُ رَجُلٍ بِيَدِهِ</bdi>, a man's hand stuck to his",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4206,7 +4206,7 @@
    "tier": 1,
    "id": "voc-303",
    "text": "<div class=\"arabic\">عَجَزَ — {{c1::يَعْجِزُ}} — {{c2::اِعْجِزْ}} — {{c3::عَجْز}}</div>",
-   "extra": "to be unable · Form I · bāb <bdi>ضَرَبَ يَضْرِبُ</bdi> · also <bdi>عَجِزَ يَعْجَزُ</bdi> · <bdi>اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ العَجْزِ وَالكَسَلِ</bdi>, O Allah, I seek refuge in You from incapacity and laziness",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4235,7 +4235,7 @@
    "tier": 1,
    "id": "voc-305",
    "text": "<div class=\"arabic\">{{c2::خَلِفَة}} (مُفْرَد) — {{c1::خَلِفَات}} (جَمْع)</div>",
-   "extra": "a pregnant she-camel",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -4278,7 +4278,7 @@
    "tier": 1,
    "id": "voc-308",
    "text": "<div class=\"arabic\">مَحَقَ — {{c1::يَمْحَقُ}} — {{c2::اِمْحَقْ}} — {{c3::مَحْق}}</div>",
-   "extra": "to wipe out, to blot out · Form I · bāb <bdi>فَتَحَ يَفْتَحُ</bdi> · your <bdi>مُحِقَتْ</bdi> is the passive: <bdi>مُحِقَتْ بَرَكَةُ بَيْعِهِمَا</bdi>, the blessing of their sale was wiped out · <bdi>يَمْحَقُ اللَّهُ الرِّبَا</bdi> (2:276)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4323,7 +4323,7 @@
    "tier": 1,
    "id": "voc-311",
    "text": "<div class=\"arabic\">نَمَا — {{c1::يَنْمُو}} — {{c2::اُنْمُ}} — {{c3::نَمَاء}}</div>",
-   "extra": "to grow, to increase · Form I (defective) · also <bdi>نُمُوّ</bdi> · also <bdi>نَمَى يَنْمِي</bdi>, from <bdi>ن‑م‑ي</bdi>, hence the <bdi>ى</bdi> · <bdi>البَرَكَة</bdi> and <bdi>الزَّكَاة</bdi> are both glossed <bdi>النَّمَاء</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4352,7 +4352,7 @@
    "tier": 1,
    "id": "voc-313",
    "text": "<div class=\"arabic\">{{c2::سِلْعَة}} (مُفْرَد) — {{c1::سِلَع}} (جَمْع)</div>",
-   "extra": "a commodity, an item for sale · <bdi>أَلَا إِنَّ سِلْعَةَ اللَّهِ الجَنَّةُ</bdi>, Allah's merchandise is Paradise (Tirmidhī)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -4410,7 +4410,7 @@
    "tier": 1,
    "id": "voc-317",
    "text": "<div class=\"arabic\">{{c2::أَمَل}} (مُفْرَد) — {{c1::آمَال}} (جَمْع)</div>",
-   "extra": "an expectation, a hope · <bdi>وَيُلْهِهِمُ الأَمَلُ</bdi>, and let hope distract them (15:3)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -4439,7 +4439,7 @@
    "tier": 1,
    "id": "voc-319",
    "text": "<div class=\"arabic\">فَتَّشَ — {{c1::يُفَتِّشُ}} — {{c2::فَتِّشْ}} — {{c3::تَفْتِيش}}</div>",
-   "extra": "to search, to inspect closely · Form II · your <bdi>يُفَتِّشُونَ</bdi> is the muḍāriʿ, 3rd person masculine plural",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4468,7 +4468,7 @@
    "tier": 1,
    "id": "voc-321",
    "text": "<div class=\"arabic\">عَلَا — {{c1::يَعْلُو}} — {{c2::اُعْلُ}} — {{c3::عُلُوّ}}</div>",
-   "extra": "to rise, to be high · Form I (defective) · written with <bdi>ا</bdi>, not <bdi>ى</bdi>, because the root is <bdi>ع‑ل‑و</bdi> — unlike the preposition <bdi>عَلَى</bdi> · <bdi>إِنَّ فِرْعَوْنَ عَلَا فِي الأَرْضِ</bdi>, Pharaoh exalted himself in the land (28:4)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4497,7 +4497,7 @@
    "tier": 1,
    "id": "voc-323",
    "text": "<div class=\"arabic\">{{c2::كَاهِن}} (مُفْرَد) — {{c1::كُهَّان}} (جَمْع)</div>",
-   "extra": "a soothsayer · also <bdi>كَهَنَة</bdi> · his craft is <bdi>الكِهَانَة</bdi> · <bdi>وَلَا بِقَوْلِ كَاهِنٍ</bdi>, nor is it the word of a soothsayer (69:42)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -4527,7 +4527,7 @@
    "tier": 1,
    "id": "voc-325",
    "text": "<div class=\"arabic\">اِشْتَبَهَ — {{c1::يَشْتَبِهُ}} — {{c2::اِشْتَبِهْ}} — {{c3::اِشْتِبَاه}}</div>",
-   "extra": "to be ambiguous, to be unclear · Form VIII · its ism fāʿil is in the ḥadīth: <bdi>وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ</bdi>, and between them are ambiguous matters · same root as <bdi>شُبْهَة</bdi>, a doubtful matter (pl. <bdi>شُبُهَات</bdi>)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4558,7 +4558,7 @@
    "tier": 1,
    "id": "voc-327",
    "text": "<div class=\"arabic\">اِتَّقَى — {{c1::يَتَّقِي}} — {{c2::اِتَّقِ}} — {{c3::اِتِّقَاء}}</div>",
-   "extra": "to guard against, to beware of · Form VIII (assimilated + defective) · from <bdi>و‑ق‑ي</bdi>: the <bdi>و</bdi> becomes <bdi>ت</bdi> and merges with the <bdi>ت</bdi> of Form VIII · <bdi>فَمَنِ اتَّقَى الشُّبُهَاتِ</bdi>, so whoever guards against the doubtful matters",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4589,7 +4589,7 @@
    "tier": 1,
    "id": "voc-329",
    "text": "<div class=\"arabic\">اِسْتَبْرَأَ — {{c1::يَسْتَبْرِئُ}} — {{c2::اِسْتَبْرِئْ}} — {{c3::اِسْتِبْرَاء}}</div>",
-   "extra": "to seek to be clear · Form X (hamzated) · <bdi>فَقَدِ اسْتَبْرَأَ لِدِينِهِ وَعِرْضِهِ</bdi>, he has kept his religion and his honour clear · in fiqh, <bdi>اِسْتِبْرَاء</bdi> is making sure no urine remains after relieving oneself",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4620,7 +4620,7 @@
    "tier": 1,
    "id": "voc-331",
    "text": "<div class=\"arabic\">رَعَى — {{c1::يَرْعَى}} — {{c2::اِرْعَ}} — {{c3::رَعْي}}</div>",
-   "extra": "to graze · Form I (defective) · your yar'ee is <bdi>يَرْعَى</bdi> (yarʿā): <bdi>ع</bdi> is a throat letter, and a <bdi>فَعَلَ</bdi> verb with one in the middle or last place usually takes fatḥah in the muḍāriʿ, like <bdi>فَتَحَ يَفْتَحُ</bdi> · also <bdi>رِعَايَة</bdi>, care",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4651,7 +4651,7 @@
    "tier": 1,
    "id": "voc-333",
    "text": "<div class=\"arabic\">أَوْشَكَ — {{c1::يُوشِكُ}}</div>",
-   "extra": "to be about to · Form IV (assimilated) · only its māḍī and muḍāriʿ are in use · one of the verbs of nearness (<bdi>أَفْعَال المُقَارَبَة</bdi>): its khabar is a muḍāriʿ, nearly always with <bdi>أَنْ</bdi>, as in <bdi>يُوشِكُ أَنْ يَرْتَعَ فِيهِ</bdi>, he is about to graze in it",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4682,7 +4682,7 @@
    "tier": 1,
    "id": "voc-335",
    "text": "<div class=\"arabic\">رَتَعَ — {{c1::يَرْتَعُ}} — {{c2::اِرْتَعْ}} — {{c3::رَتْع}}</div>",
-   "extra": "to roam and graze at will · Form I · bāb <bdi>فَتَحَ يَفْتَحُ</bdi> · also <bdi>رُتُوع</bdi> · <bdi>يَرْتَعْ وَيَلْعَبْ</bdi>, that he may enjoy himself and play (12:12)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4713,7 +4713,7 @@
    "tier": 1,
    "id": "voc-337",
    "text": "<div class=\"arabic\">فَسَدَ — {{c1::يَفْسُدُ}} — {{c2::اُفْسُدْ}} — {{c3::فَسَاد}}</div>",
-   "extra": "to go bad, to be corrupt · Form I · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · the opposite of <bdi>صَلَحَ</bdi> (voc-176) · <bdi>وَإِذَا فَسَدَتْ فَسَدَ الجَسَدُ كُلُّهُ</bdi>, and when it is corrupt, the whole body is corrupt",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4744,7 +4744,7 @@
    "tier": 1,
    "id": "voc-339",
    "text": "<div class=\"arabic\">أَحْدَثَ — {{c1::يُحْدِثُ}} — {{c2::أَحْدِثْ}} — {{c3::إِحْدَاث}}</div>",
-   "extra": "to introduce something new · Form IV · <bdi>مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ</bdi> (Arbaʿīn 5) · same root as <bdi>الحَدَث</bdi>, ritual impurity",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4775,7 +4775,7 @@
    "tier": 1,
    "id": "voc-341",
    "text": "<div class=\"arabic\">رَغَّبَ — {{c1::يُرَغِّبُ}} — {{c2::رَغِّبْ}} — {{c3::تَرْغِيب}}</div>",
-   "extra": "to make (someone) desire, to encourage · Form II · its pair is <bdi>التَّرْهِيب</bdi>, deterring by warning — as in al-Mundhirī's book al-Targhīb wa-l-Tarhīb",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4805,7 +4805,7 @@
    "tier": 1,
    "id": "voc-343",
    "text": "<div class=\"arabic\">اِعْتَرَفَ — {{c1::يَعْتَرِفُ}} — {{c2::اِعْتَرِفْ}} — {{c3::اِعْتِرَاف}}</div>",
-   "extra": "to admit, to acknowledge · Form VIII · the alif of <bdi>الاِعْتِرَاف</bdi> is hamzat al-waṣl, so no hamza under it · <bdi>فَاعْتَرَفُوا بِذَنْبِهِمْ</bdi>, so they admitted their sin (67:11)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4835,7 +4835,7 @@
    "tier": 1,
    "id": "voc-345",
    "text": "<div class=\"arabic\">حَذَّرَ — {{c1::يُحَذِّرُ}} — {{c2::حَذِّرْ}} — {{c3::تَحْذِير}}</div>",
-   "extra": "to warn · Form II · <bdi>وَيُحَذِّرُكُمُ اللَّهُ نَفْسَهُ</bdi>, and Allah warns you of Himself (3:28)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4865,7 +4865,7 @@
    "tier": 1,
    "id": "voc-347",
    "text": "<div class=\"arabic\">بَلَّغَ — {{c1::يُبَلِّغُ}} — {{c2::بَلِّغْ}} — {{c3::تَبْلِيغ}}</div>",
-   "extra": "to convey; to bring (someone) to an aim · Form II · Form II of <bdi>بَلَغَ</bdi>, to reach (voc-146) · <bdi>بَلِّغُوا عَنِّي وَلَوْ آيَةً</bdi>, convey from me, even a single verse · your <bdi>تَبْلِيغهم مَآرِبَهُمْ</bdi>: bringing them to their aims",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4895,7 +4895,7 @@
    "tier": 1,
    "id": "voc-349",
    "text": "<div class=\"arabic\">زَجَرَ — {{c1::يَزْجُرُ}} — {{c2::اُزْجُرْ}} — {{c3::زَجْر}}</div>",
-   "extra": "to rebuke, to restrain · Form I · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · also, to drive off an animal with a shout — the root sense",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4925,7 +4925,7 @@
    "tier": 1,
    "id": "voc-351",
    "text": "<div class=\"arabic\">جَحَدَ — {{c1::يَجْحَدُ}} — {{c2::اِجْحَدْ}} — {{c3::جَحْد}}</div>",
-   "extra": "to deny, to reject knowingly · Form I · bāb <bdi>فَتَحَ يَفْتَحُ</bdi> · also <bdi>جُحُود</bdi> · <bdi>وَجَحَدُوا بِهَا وَاسْتَيْقَنَتْهَا أَنْفُسُهُمْ</bdi>, they rejected them though their souls were sure of them (27:14)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -4954,7 +4954,7 @@
    "tier": 1,
    "id": "voc-353",
    "text": "<div class=\"arabic\">{{c2::كَيِّس}} (مُفْرَد) — {{c1::أَكْيَاس}} (جَمْع)</div>",
-   "extra": "astute · <bdi>الكَيِّسُ مَنْ دَانَ نَفْسَهُ وَعَمِلَ لِمَا بَعْدَ المَوْتِ</bdi>, the astute one holds himself to account and works for what comes after death (Tirmidhī)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -4983,7 +4983,7 @@
    "tier": 1,
    "id": "voc-355",
    "text": "<div class=\"arabic\">دَانَ — {{c1::يَدِينُ}} — {{c2::دِنْ}} — {{c3::دِين}}</div>",
-   "extra": "to hold to account, to subdue · Form I (hollow) · <bdi>دَانَ نَفْسَهُ</bdi>, he held himself to account · hence <bdi>يَوْمُ الدِّينِ</bdi>, the Day of Recompense",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5026,7 +5026,7 @@
    "tier": 1,
    "id": "voc-358",
    "text": "<div class=\"arabic\">{{c2::هَوًى}} (مُفْرَد) — {{c1::أَهْوَاء}} (جَمْع)</div>",
-   "extra": "whim · <bdi>أَتْبَعَ نَفْسَهُ هَوَاهَا</bdi>, he let his soul follow its whims · <bdi>أَهْلُ الأَهْوَاءِ</bdi>, the people of caprice — sects that follow their whims",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5055,7 +5055,7 @@
    "tier": 1,
    "id": "voc-360",
    "text": "<div class=\"arabic\">تَمَنَّى — {{c1::يَتَمَنَّى}} — {{c2::تَمَنَّ}} — {{c3::تَمَنٍّ}}</div>",
-   "extra": "to wish · Form V (defective) · <bdi>تَمَنَّى عَلَى اللهِ</bdi>, he indulged in wishful hopes of Allah · <bdi>أُمْنِيَّة</bdi>, a wish (pl. <bdi>أَمَانِيّ</bdi>)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5098,7 +5098,7 @@
    "tier": 1,
    "id": "voc-363",
    "text": "<div class=\"arabic\">{{c2::عَاقِبَة}} (مُفْرَد) — {{c1::عَوَاقِب}} (جَمْع)</div>",
-   "extra": "an outcome · <bdi>وَالعَاقِبَةُ لِلْمُتَّقِينَ</bdi>, and the (best) outcome belongs to the God-fearing (7:128)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5127,7 +5127,7 @@
    "tier": 1,
    "id": "voc-365",
    "text": "<div class=\"arabic\">اِسْتَعْبَدَ — {{c1::يَسْتَعْبِدُ}} — {{c2::اِسْتَعْبِدْ}} — {{c3::اِسْتِعْبَاد}}</div>",
-   "extra": "to enslave · Form X · your <bdi>اِسْتَعْبَدَهُ</bdi>: he enslaved him — the <bdi>هُ</bdi> is the object",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5170,7 +5170,7 @@
    "tier": 1,
    "id": "voc-368",
    "text": "<div class=\"arabic\">صَارَ — {{c1::يَصِيرُ}} — {{c2::صِرْ}} — {{c3::صَيْرُورَة}}</div>",
-   "extra": "to become · Form I (hollow) · a sister of <bdi>كَانَ</bdi> (nahw-197) · also <bdi>مَصِير</bdi>, the end one comes to: <bdi>وَإِلَيْهِ المَصِيرُ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5199,7 +5199,7 @@
    "tier": 1,
    "id": "voc-370",
    "text": "<div class=\"arabic\">{{c2::شَهْوَة}} (مُفْرَد) — {{c1::شَهَوَات}} (جَمْع)</div>",
-   "extra": "an appetite, a craving · in the plural a <bdi>فَعْلَة</bdi> noun takes a fatḥah on its ʿayn: <bdi>شَهَوَات</bdi> · <bdi>وَحُفَّتِ النَّارُ بِالشَّهَوَاتِ</bdi>, and the Fire is surrounded by cravings (Muslim)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5229,7 +5229,7 @@
    "tier": 1,
    "id": "voc-372",
    "text": "<div class=\"arabic\">فَرَّطَ — {{c1::يُفَرِّطُ}} — {{c2::فَرِّطْ}} — {{c3::تَفْرِيط}}</div>",
-   "extra": "to neglect, to fall short · Form II · its opposite is <bdi>إِفْرَاط</bdi>, excess · <bdi>مَا فَرَّطْنَا فِي الكِتَابِ مِنْ شَيْءٍ</bdi>, We have neglected nothing in the Book (6:38)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5258,7 +5258,7 @@
    "tier": 1,
    "id": "voc-374",
    "text": "<div class=\"arabic\">{{c2::سَفِيه}} (مُفْرَد) — {{c1::سُفَهَاء}} (جَمْع)</div>",
-   "extra": "foolish, feeble-minded · <bdi>وَلَا تُؤْتُوا السُّفَهَاءَ أَمْوَالَكُمُ</bdi>, and do not give the feeble-minded your wealth (4:5)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5287,7 +5287,7 @@
    "tier": 1,
    "id": "voc-376",
    "text": "<div class=\"arabic\">عَنَى — {{c1::يَعْنِي}} — {{c2::اِعْنِ}} — {{c3::عِنَايَة}}</div>",
-   "extra": "to concern, to matter to · Form I (defective) · <bdi>مِنْ حُسْنِ إِسْلَامِ المَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ</bdi> (Arbaʿīn 12) · <bdi>يَعْنِي</bdi>, that is; <bdi>مَعْنًى</bdi>, a meaning",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5316,7 +5316,7 @@
    "tier": 1,
    "id": "voc-378",
    "text": "<div class=\"arabic\">{{c2::عِبَارَة}} (مُفْرَد) — {{c1::عِبَارَات}} (جَمْع)</div>",
-   "extra": "an expression, a wording · <bdi>هُوَ عِبَارَةٌ عَنْ…</bdi>, it is (simply)… — a common way to give a definition",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5346,7 +5346,7 @@
    "tier": 1,
    "id": "voc-380",
    "text": "<div class=\"arabic\">كَمَلَ — {{c1::يَكْمُلُ}} — {{c2::اُكْمُلْ}} — {{c3::كَمَال}}</div>",
-   "extra": "to be complete · Form I · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · also <bdi>كَمُلَ</bdi> and <bdi>كَمِلَ</bdi> · Form IV, <bdi>أَكْمَلَ</bdi>, to complete: <bdi>اليَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ</bdi> (5:3)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5375,7 +5375,7 @@
    "tier": 1,
    "id": "voc-382",
    "text": "<div class=\"arabic\">اِسْتَقَامَ — {{c1::يَسْتَقِيمُ}} — {{c2::اِسْتَقِمْ}} — {{c3::اِسْتِقَامَة}}</div>",
-   "extra": "to be straight, to be upright · Form X (hollow) · <bdi>قُلْ آمَنْتُ بِاللهِ ثُمَّ اسْتَقِمْ</bdi>, say: I believe in Allah, then be upright (Arbaʿīn 21)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5405,7 +5405,7 @@
    "tier": 1,
    "id": "voc-384",
    "text": "<div class=\"arabic\">أَذْعَنَ — {{c1::يُذْعِنُ}} — {{c2::أَذْعِنْ}} — {{c3::إِذْعَان}}</div>",
-   "extra": "to submit, to comply · Form IV · Form IV has hamzat al-qaṭʿ, so the hamza in your <bdi>الإذعان</bdi> is right · <bdi>يَأْتُوا إِلَيْهِ مُذْعِنِينَ</bdi>, they come to him in submission (24:49)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5434,7 +5434,7 @@
    "tier": 1,
    "id": "voc-386",
    "text": "<div class=\"arabic\">تَعَلَّقَ — {{c1::يَتَعَلَّقُ}} — {{c2::تَعَلَّقْ}} — {{c3::تَعَلُّق}}</div>",
-   "extra": "to be connected · Form V · <bdi>فِيمَا يَتَعَلَّقُ بِـ</bdi>, as regards",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5463,7 +5463,7 @@
    "tier": 1,
    "id": "voc-388",
    "text": "<div class=\"arabic\">{{c2::حَدّ}} (مُفْرَد) — {{c1::حُدُود}} (جَمْع)</div>",
-   "extra": "a definition · also a ḥadd, a fixed punishment · <bdi>حُدُودُ اللهِ</bdi>, the limits Allah has set",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5492,7 +5492,7 @@
    "tier": 1,
    "id": "voc-390",
    "text": "<div class=\"arabic\">أَثِمَ — {{c1::يَأْثَمُ}} — {{c2::اِيثَمْ}} — {{c3::إِثْم}}</div>",
-   "extra": "to sin, to incur sin · Form I (hamzated) · bāb <bdi>سَمِعَ يَسْمَعُ</bdi> · your <bdi>تأثم</bdi> read as <bdi>تَأْثَمُ</bdi>, you sin · <bdi>تَأَثَّمَ</bdi>, Form V, means the opposite: to keep away from sin",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5521,7 +5521,7 @@
    "tier": 1,
    "id": "voc-392",
    "text": "<div class=\"arabic\">جَدَّ — {{c1::يَجِدُّ}} — {{c2::جِدَّ}} — {{c3::جِدّ}}</div>",
-   "extra": "to be earnest, to strive hard · Form I (doubled) · your <bdi>جدوا</bdi> read as <bdi>جِدُّوا</bdi>, be earnest! — the plural command · the <bdi>أَمْر</bdi> is also <bdi>اِجْدِدْ</bdi> · <bdi>جِدّ</bdi>, earnestness, is the opposite of <bdi>هَزْل</bdi>, jest",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5550,7 +5550,7 @@
    "tier": 1,
    "id": "voc-394",
    "text": "<div class=\"arabic\">{{c2::نَفْحَة}} (مُفْرَد) — {{c1::نَفَحَات}} (جَمْع)</div>",
-   "extra": "a waft, a breath · in the plural a <bdi>فَعْلَة</bdi> noun takes a fatḥah on its ʿayn: <bdi>نَفَحَات</bdi>, like <bdi>شَهَوَات</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5593,7 +5593,7 @@
    "tier": 1,
    "id": "voc-397",
    "text": "<div class=\"arabic\">{{c2::شَاطِئ}} (مُفْرَد) — {{c1::شَوَاطِئ}} (جَمْع)</div>",
-   "extra": "a shore, a beach · your <bdi>شاطيء</bdi>: after a kasrah the hamza sits on a <bdi>ي</bdi> seat, written <bdi>ئ</bdi> rather than <bdi>يء</bdi> · <bdi>مِنْ شَاطِئِ الوَادِ الأَيْمَنِ</bdi> (28:30)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5622,7 +5622,7 @@
    "tier": 1,
    "id": "voc-399",
    "text": "<div class=\"arabic\">تَنَقَّلَ — {{c1::يَتَنَقَّلُ}} — {{c2::تَنَقَّلْ}} — {{c3::تَنَقُّل}}</div>",
-   "extra": "to move about, to go from place to place · Form V",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5651,7 +5651,7 @@
    "tier": 1,
    "id": "voc-401",
    "text": "<div class=\"arabic\">تَنَزَّهَ — {{c1::يَتَنَزَّهُ}} — {{c2::تَنَزَّهْ}} — {{c3::تَنَزُّه}}</div>",
-   "extra": "to stroll, to go on an outing · Form V · same root as <bdi>تَنْزِيه</bdi>, declaring Allah above every imperfection",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5680,7 +5680,7 @@
    "tier": 1,
    "id": "voc-403",
    "text": "<div class=\"arabic\">{{c2::خَشَبَة}} (مُفْرَد) — {{c1::خَشَب}} (جَمْع)</div>",
-   "extra": "a piece of wood, a plank · <bdi>خَشَب</bdi> is the collective, wood — also <bdi>أَخْشَاب</bdi>, and <bdi>خُشُب</bdi>: <bdi>كَأَنَّهُمْ خُشُبٌ مُسَنَّدَةٌ</bdi> (63:4)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5723,7 +5723,7 @@
    "tier": 1,
    "id": "voc-406",
    "text": "<div class=\"arabic\">{{c2::مَوْجَة}} (مُفْرَد) — {{c1::أَمْوَاج}} (جَمْع)</div>",
-   "extra": "a wave · <bdi>مَوْج</bdi> is the collective, waves: <bdi>وَهِيَ تَجْرِي بِهِمْ فِي مَوْجٍ كَالْجِبَالِ</bdi> (11:42)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5752,7 +5752,7 @@
    "tier": 1,
    "id": "voc-408",
    "text": "<div class=\"arabic\">اِسْتَطَاعَ — {{c1::يَسْتَطِيعُ}} — {{c2::اِسْتَطِعْ}} — {{c3::اِسْتِطَاعَة}}</div>",
-   "extra": "to be able · Form X (hollow) · <bdi>فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ</bdi>, so fear Allah as much as you are able (64:16) · root <bdi>ط‑و‑ع</bdi> — not the root of <bdi>طَاقَة</bdi>, which is <bdi>ط‑و‑ق</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5782,7 +5782,7 @@
    "tier": 1,
    "id": "voc-410",
    "text": "<div class=\"arabic\">وَقَى — {{c1::يَقِي}} — {{c2::قِ}} — {{c3::وِقَايَة}}</div>",
-   "extra": "to protect, to guard · Form I (assimilated + defective) · your <bdi>تَقِيهِ</bdi> is its muḍāriʿ: it protects him · <bdi>وَقِنَا عَذَابَ النَّارِ</bdi>, and protect us from the punishment of the Fire (2:201) — the <bdi>أَمْر</bdi>, <bdi>قِ</bdi> · Form VIII is <bdi>اِتَّقَى</bdi> (voc-326)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5840,7 +5840,7 @@
    "tier": 1,
    "id": "voc-414",
    "text": "<div class=\"arabic\">أَفَادَ — {{c1::يُفِيدُ}} — {{c2::أَفِدْ}} — {{c3::إِفَادَة}}</div>",
-   "extra": "to indicate, to convey · Form IV (hollow) · your <bdi>أفادت</bdi>: of a text, it indicated · <bdi>فَائِدَة</bdi>, a benefit (pl. <bdi>فَوَائِد</bdi>), is from the same root",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5870,7 +5870,7 @@
    "tier": 1,
    "id": "voc-416",
    "text": "<div class=\"arabic\">اِلْتَزَمَ — {{c1::يَلْتَزِمُ}} — {{c2::اِلْتَزِمْ}} — {{c3::اِلْتِزَام}}</div>",
-   "extra": "to commit oneself (to), to adhere (to) · Form VIII · the alif of <bdi>الاِلْتِزَام</bdi> is hamzat al-waṣl, as you wrote it",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5900,7 +5900,7 @@
    "tier": 1,
    "id": "voc-418",
    "text": "<div class=\"arabic\">جَلَبَ — {{c1::يَجْلِبُ}} — {{c2::اِجْلِبْ}} — {{c3::جَلْب}}</div>",
-   "extra": "to bring, to procure · Form I · bāb <bdi>ضَرَبَ يَضْرِبُ</bdi> · also <bdi>يَجْلُبُ</bdi> · <bdi>جَلْبُ المَصَالِحِ وَدَرْءُ المَفَاسِدِ</bdi>, securing benefits and warding off harms",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5929,7 +5929,7 @@
    "tier": 1,
    "id": "voc-420",
    "text": "<div class=\"arabic\">اِسْتَمْطَرَ — {{c1::يَسْتَمْطِرُ}} — {{c2::اِسْتَمْطِرْ}} — {{c3::اِسْتِمْطَار}}</div>",
-   "extra": "to seek rain · Form X · from <bdi>مَطَر</bdi>, rain — Form X of seeking, as in <bdi>اِسْتَغْفَرَ</bdi>, to seek forgiveness",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -5958,7 +5958,7 @@
    "tier": 1,
    "id": "voc-422",
    "text": "<div class=\"arabic\">{{c2::مَعْدِن}} (مُفْرَد) — {{c1::مَعَادِن}} (جَمْع)</div>",
-   "extra": "a mine, a source · <bdi>النَّاسُ مَعَادِنُ كَمَعَادِنِ الذَّهَبِ وَالفِضَّةِ</bdi>, people are mines, like mines of gold and silver (Muslim)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -5987,7 +5987,7 @@
    "tier": 1,
    "id": "voc-424",
    "text": "<div class=\"arabic\">{{c2::مَكْرُمَة}} (مُفْرَد) — {{c1::مَكَارِم}} (جَمْع)</div>",
-   "extra": "a noble deed, a fine trait · <bdi>مَكَارِمُ الأَخْلَاقِ</bdi>, the noblest traits of character",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -6016,7 +6016,7 @@
    "tier": 1,
    "id": "voc-426",
    "text": "<div class=\"arabic\">{{c2::نَسَب}} (مُفْرَد) — {{c1::أَنْسَاب}} (جَمْع)</div>",
-   "extra": "lineage, descent · <bdi>فَلَا أَنْسَابَ بَيْنَهُمْ يَوْمَئِذٍ</bdi>, there will be no lineage between them that Day (23:101)",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -6059,7 +6059,7 @@
    "tier": 1,
    "id": "voc-429",
    "text": "<div class=\"arabic\">فَقُهَ — {{c1::يَفْقُهُ}} — {{c2::اُفْقُهْ}} — {{c3::فَقَاهَة}}</div>",
-   "extra": "to gain deep understanding · Form I · bāb <bdi>كَرُمَ يَكْرُمُ</bdi> · <bdi>خِيَارُهُمْ فِي الجَاهِلِيَّةِ خِيَارُهُمْ فِي الإِسْلَامِ إِذَا فَقُهُوا</bdi>, the best of them before Islam are the best in Islam, once they gain understanding · <bdi>فَقِهَ يَفْقَهُ</bdi>, bāb <bdi>سَمِعَ</bdi>, is simply to understand",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6116,7 +6116,7 @@
    "tier": 1,
    "id": "voc-433",
    "text": "<div class=\"arabic\">اِسْتَخْلَفَ — {{c1::يَسْتَخْلِفُ}} — {{c2::اِسْتَخْلِفْ}} — {{c3::اِسْتِخْلَاف}}</div>",
-   "extra": "to appoint as successor · Form X · your <bdi>مُسْتَخْلِفُكُمْ</bdi> is its ism fāʿil with the object: <bdi>إِنَّ الدُّنْيَا حُلْوَةٌ خَضِرَةٌ، وَإِنَّ اللهَ مُسْتَخْلِفُكُمْ فِيهَا فَيَنْظُرُ كَيْفَ تَعْمَلُونَ</bdi> (Muslim)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6146,7 +6146,7 @@
    "tier": 1,
    "id": "voc-435",
    "text": "<div class=\"arabic\">نَضُرَ — {{c1::يَنْضُرُ}} — {{c2::اُنْضُرْ}} — {{c3::نَضَارَة}}</div>",
-   "extra": "to be fresh, to be radiant · Form I · bāb <bdi>كَرُمَ يَكْرُمُ</bdi> · also <bdi>نَضَرَ</bdi> · <bdi>وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ</bdi>, faces that Day will be radiant (75:22) · Form II is <bdi>نَضَّرَ</bdi> (voc-021)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6190,7 +6190,7 @@
    "tier": 1,
    "id": "voc-438",
    "text": "<div class=\"arabic\">فَنِيَ — {{c1::يَفْنَى}} — {{c2::اِفْنَ}} — {{c3::فَنَاء}}</div>",
-   "extra": "to perish, to pass away · Form I (defective) · bāb <bdi>سَمِعَ يَسْمَعُ</bdi> · <bdi>كُلُّ مَنْ عَلَيْهَا فَانٍ</bdi>, all on it will perish (55:26) · not <bdi>فِنَاء</bdi>, a courtyard",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6220,7 +6220,7 @@
    "tier": 1,
    "id": "voc-440",
    "text": "<div class=\"arabic\">عَفَّ — {{c1::يَعِفُّ}} — {{c2::عِفَّ}} — {{c3::عَفَاف}}</div>",
-   "extra": "to abstain (from — <bdi>عَنْ</bdi>), to be chaste · Form I (doubled) · also <bdi>عِفَّة</bdi> · the <bdi>أَمْر</bdi> is also <bdi>اِعْفِفْ</bdi> · <bdi>اللَّهُمَّ إِنِّي أَسْأَلُكَ الهُدَى وَالتُّقَى وَالعَفَافَ وَالغِنَى</bdi> (Muslim)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6250,7 +6250,7 @@
    "tier": 1,
    "id": "voc-442",
    "text": "<div class=\"arabic\">غَنِيَ — {{c1::يَغْنَى}} — {{c2::اِغْنَ}} — {{c3::غِنًى}}</div>",
-   "extra": "to be free of need, to be rich · Form I (defective) · bāb <bdi>سَمِعَ يَسْمَعُ</bdi> · <bdi>لَيْسَ الغِنَى عَنْ كَثْرَةِ العَرَضِ، وَلَكِنَّ الغِنَى غِنَى النَّفْسِ</bdi>, wealth is not many possessions; true wealth is a soul free of need",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6294,7 +6294,7 @@
    "tier": 1,
    "id": "voc-445",
    "text": "<div class=\"arabic\">{{c2::خَصْلَة}} (مُفْرَد) — {{c1::خِصَال}} (جَمْع)</div>",
-   "extra": "a trait, a quality of character · <bdi>كَانَتْ فِيهِ خَصْلَةٌ مِنَ النِّفَاقِ</bdi>, he has a trait of hypocrisy",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -6338,7 +6338,7 @@
    "tier": 1,
    "id": "voc-448",
    "text": "<div class=\"arabic\">{{c2::بَدَن}} (مُفْرَد) — {{c1::أَبْدَان}} (جَمْع)</div>",
-   "extra": "the body",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -6367,7 +6367,7 @@
    "tier": 1,
    "id": "voc-450",
    "text": "<div class=\"arabic\">{{c2::خِرْقَة}} (مُفْرَد) — {{c1::خِرَق}} (جَمْع)</div>",
-   "extra": "a rag",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -6396,7 +6396,7 @@
    "tier": 1,
    "id": "voc-452",
    "text": "<div class=\"arabic\">أَثْنَى — {{c1::يُثْنِي}} — {{c2::أَثْنِ}} — {{c3::إِثْنَاء}}</div>",
-   "extra": "to praise, to commend · Form IV (defective) · the usual noun is <bdi>ثَنَاء</bdi>, praise · <bdi>أَثْنَى عَلَيْهِ خَيْرًا</bdi>, he spoke well of him",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6454,7 +6454,7 @@
    "tier": 1,
    "id": "voc-456",
    "text": "<div class=\"arabic\">سَدَّدَ — {{c1::يُسَدِّدُ}} — {{c2::سَدِّدْ}} — {{c3::تَسْدِيد}}</div>",
-   "extra": "to guide aright, to set on the right course · Form II · often paired with <bdi>تَوْفِيق</bdi> · <bdi>سَدِّدُوا وَقَارِبُوا</bdi>, aim for what is right, and come close (Bukhārī)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6497,7 +6497,7 @@
    "tier": 1,
    "id": "voc-459",
    "text": "<div class=\"arabic\">طَافَ — {{c1::يَطُوفُ}} — {{c2::طُفْ}} — {{c3::طَوَاف}}</div>",
-   "extra": "to go around, to circle · Form I (hollow) · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · <bdi>طَوَاف</bdi> is the circling of the Kaʿbah · <bdi>طَافَ بِالبَيْتِ</bdi>, he circled the House",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6526,7 +6526,7 @@
    "tier": 1,
    "id": "voc-461",
    "text": "<div class=\"arabic\">اِكْتَفَى — {{c1::يَكْتَفِي}} — {{c2::اِكْتَفِ}} — {{c3::اِكْتِفَاء}}</div>",
-   "extra": "to make do · Form VIII (defective) · from <bdi>كَفَى</bdi>, to suffice",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6555,7 +6555,7 @@
    "tier": 1,
    "id": "voc-463",
    "text": "<div class=\"arabic\">تَكَفَّلَ — {{c1::يَتَكَفَّلُ}} — {{c2::تَكَفَّلْ}} — {{c3::تَكَفُّل}}</div>",
-   "extra": "to take responsibility · Form V · <bdi>تَكَفَّلَ اللهُ لِمَنْ جَاهَدَ فِي سَبِيلِهِ</bdi>, Allah has given a guarantee to the one who strives in His path (Bukhārī and Muslim) · <bdi>كَفِيل</bdi>, a guarantor",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6585,7 +6585,7 @@
    "tier": 1,
    "id": "voc-465",
    "text": "<div class=\"arabic\">أَمَرَ — {{c1::يَأْمُرُ}} — {{c2::مُرْ}} — {{c3::أَمْر}}</div>",
-   "extra": "to command, to order · Form I · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · the amr drops its hamzah · <bdi>أُمِرْتُ</bdi>, “I have been commanded”, opens the ḥadīth",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6616,7 +6616,7 @@
    "tier": 1,
    "id": "voc-467",
    "text": "<div class=\"arabic\">قَاتَلَ — {{c1::يُقَاتِلُ}} — {{c2::قَاتِلْ}} — {{c3::مُقَاتَلَة، قِتَال}}</div>",
-   "extra": "to fight · Form III · both maṣdars of mufāʿalah · <bdi>أُقَاتِلَ النَّاسَ</bdi> in the ḥadīth",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6647,7 +6647,7 @@
    "tier": 1,
    "id": "voc-469",
    "text": "<div class=\"arabic\">شَهِدَ — {{c1::يَشْهَدُ}} — {{c2::اِشْهَدْ}} — {{c3::شَهَادَة}}</div>",
-   "extra": "to testify, to bear witness · Form I · bāb <bdi>سَمِعَ يَسْمَعُ</bdi> · <bdi>شُهُود</bdi> is the maṣdar for being present · <bdi>حَتَّى يَشْهَدُوا</bdi>, “until they testify”",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6678,7 +6678,7 @@
    "tier": 1,
    "id": "voc-471",
    "text": "<div class=\"arabic\">عَصَمَ — {{c1::يَعْصِمُ}} — {{c2::اِعْصِمْ}} — {{c3::عِصْمَة}}</div>",
-   "extra": "to protect, to safeguard · Form I · bāb <bdi>ضَرَبَ يَضْرِبُ</bdi> · <bdi>عَصَمُوا مِنِّي دِمَاءَهُمْ</bdi>, “they have protected their blood from me” · <bdi>عِصْمَة</bdi> is also infallibility",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6708,7 +6708,7 @@
    "tier": 1,
    "id": "voc-473",
    "text": "<div class=\"arabic\">قَارَبَ — {{c1::يُقَارِبُ}} — {{c2::قَارِبْ}} — {{c3::مُقَارَبَة}}</div>",
-   "extra": "to come close · Form III · <bdi>قَارِبُوا وَسَدِّدُوا</bdi> (ḥadīth 86) · al-Nawawī: <bdi>المُقَارَبَة</bdi> is the middle course, with no <bdi>غُلُوّ</bdi> and no <bdi>تَقْصِير</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6752,7 +6752,7 @@
    "tier": 1,
    "id": "voc-476",
    "text": "<div class=\"arabic\">قَصَدَ — {{c1::يَقْصِدُ}} — {{c2::اِقْصِدْ}} — {{c3::قَصْد}}</div>",
-   "extra": "to intend, to aim for · Form I · bāb <bdi>ضَرَبَ يَضْرِبُ</bdi> · <bdi>وَالقَصْدَ القَصْدَ تَبْلُغُوا</bdi>, keep to the middle course and you will arrive (Bukhārī)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6782,7 +6782,7 @@
    "tier": 1,
    "id": "voc-478",
    "text": "<div class=\"arabic\">غَلَا — {{c1::يَغْلُو}} — {{c2::اُغْلُ}} — {{c3::غُلُوّ}}</div>",
-   "extra": "to go to excess · Form I (defective) · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · <bdi>لَا تَغْلُوا فِي دِينِكُمْ</bdi> (4:171)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6812,7 +6812,7 @@
    "tier": 1,
    "id": "voc-480",
    "text": "<div class=\"arabic\">قَصَّرَ — {{c1::يُقَصِّرُ}} — {{c2::قَصِّرْ}} — {{c3::تَقْصِير}}</div>",
-   "extra": "to fall short (in — <bdi>فِي</bdi>) · Form II · it also means to cut the hair short, in ḥajj and ʿumrah",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6842,7 +6842,7 @@
    "tier": 1,
    "id": "voc-482",
    "text": "<div class=\"arabic\">لَزِمَ — {{c1::يَلْزَمُ}} — {{c2::اِلْزَمْ}} — {{c3::لُزُوم}}</div>",
-   "extra": "to keep to, to cling to · Form I · bāb <bdi>سَمِعَ يَسْمَعُ</bdi> · al-Nawawī defines istiqāmah as <bdi>لُزُومُ طَاعَةِ اللهِ</bdi>, holding to obedience to Allah",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6871,7 +6871,7 @@
    "tier": 1,
    "id": "voc-484",
    "text": "<div class=\"arabic\">{{c2::نِظَام}} (مُفْرَد) — {{c1::نُظُم}} (جَمْع)</div>",
-   "extra": "order, system · al-Nawawī calls istiqāmah <bdi>نِظَامُ الأُمُورِ</bdi>",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -6900,7 +6900,7 @@
    "tier": 1,
    "id": "voc-486",
    "text": "<div class=\"arabic\">تَغَشَّى — {{c1::يَتَغَشَّى}} — {{c2::تَغَشَّ}} — {{c3::تَغَشٍّ}}</div>",
-   "extra": "to cover, to envelop, to come over · Form V (defective) · your <bdi>تغشاني</bdi> read as <bdi>تَغَشَّانِي</bdi>, it came over me",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6929,7 +6929,7 @@
    "tier": 1,
    "id": "voc-488",
    "text": "<div class=\"arabic\">عَارَضَ — {{c1::يُعَارِضُ}} — {{c2::عَارِضْ}} — {{c3::مُعَارَضَة}}</div>",
-   "extra": "to oppose, to contradict, to object to · Form III",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -6958,7 +6958,7 @@
    "tier": 1,
    "id": "voc-490",
    "text": "<div class=\"arabic\">ضَاعَ — {{c1::يَضِيعُ}} — {{c2::ضِعْ}} — {{c3::ضَيَاع}}</div>",
-   "extra": "to be lost, to go to waste · Form I (hollow) · bāb <bdi>ضَرَبَ يَضْرِبُ</bdi> · <bdi>ضَاعَ سَعْيُهُ</bdi>, his effort was wasted",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -7002,7 +7002,7 @@
    "tier": 1,
    "id": "voc-493",
    "text": "<div class=\"arabic\">خَابَ — {{c1::يَخِيبُ}} — {{c2::خِبْ}} — {{c3::خَيْبَة}}</div>",
-   "extra": "to fail, to be disappointed, to come away empty-handed · Form I (hollow) · bāb <bdi>ضَرَبَ يَضْرِبُ</bdi> · <bdi>قَدْ خَابَ مَنْ دَسَّاهَا</bdi> (91:10)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -7031,7 +7031,7 @@
    "tier": 1,
    "id": "voc-495",
    "text": "<div class=\"arabic\">نَقَلَ — {{c1::يَنْقُلُ}} — {{c2::اُنْقُلْ}} — {{c3::نَقْل}}</div>",
-   "extra": "to transmit, to report · Form I · bāb <bdi>نَصَرَ يَنْصُرُ</bdi> · its passive is <bdi>نُقِلَ</bdi> · <bdi>نُقِلَ عَنْ…</bdi>, it is reported from …",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -7060,7 +7060,7 @@
    "tier": 1,
    "id": "voc-497",
    "text": "<div class=\"arabic\">{{c2::أَكْبَر}} (مُفْرَد) — {{c1::أَكَابِر}} (جَمْع)</div>",
-   "extra": "the great ones, the eminent",
+   "extra": "",
    "tags": [
     "vocab",
     "isms",
@@ -7104,7 +7104,7 @@
    "tier": 1,
    "id": "voc-500",
    "text": "<div class=\"arabic\">فَارَقَ — {{c1::يُفَارِقُ}} — {{c2::فَارِقْ}} — {{c3::مُفَارَقَة، فِرَاق}}</div>",
-   "extra": "to part from, to leave · Form III · both maṣdars of mufāʿalah · <bdi>هَذَا فِرَاقُ بَيْنِي وَبَيْنِكَ</bdi> (18:78)",
+   "extra": "",
    "tags": [
     "vocab",
     "verbs",
@@ -7113,7 +7113,278 @@
    ],
    "session": "oct28",
    "source": "Vocabulary list supplied 2026-10-28"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">عَزِيمَة</div>",
+   "meaning": "the ruling in its original strictness — the opposite of a <bdi>رُخْصَة</bdi>",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-sabr"
+   ],
+   "session": "oct06",
+   "source": "Vocabulary list supplied 2026-10-06",
+   "id": "voc-501"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">إِفْرَاط</div>",
+   "meaning": "overdoing it, going to an extreme — the opposite of <bdi>تَفْرِيط</bdi>",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-muraqabah"
+   ],
+   "session": "oct21",
+   "source": "Vocabulary list supplied 2026-10-21",
+   "id": "voc-502"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">تَرْهِيب</div>",
+   "meaning": "deterring by warning — the pair of <bdi>تَرْغِيب</bdi>",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-muraqabah"
+   ],
+   "session": "oct21",
+   "source": "Vocabulary list supplied 2026-10-21",
+   "id": "voc-503"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">كِهَانَة</div>",
+   "meaning": "soothsaying, the craft of a <bdi>كَاهِن</bdi>",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-sidq"
+   ],
+   "session": "oct14",
+   "source": "Vocabulary list supplied 2026-10-14",
+   "id": "voc-504"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">عِدَّة</div>",
+   "meaning": "a woman's waiting period",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-sidq"
+   ],
+   "session": "oct13",
+   "source": "Vocabulary list supplied 2026-10-13",
+   "id": "voc-505"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">تَرْجَمَة</div>",
+   "meaning": "a biographical entry, a biography",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-sidq"
+   ],
+   "session": "oct14",
+   "source": "Vocabulary list supplied 2026-10-14",
+   "id": "voc-506"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">أَهْل الأَهْوَاء</div>",
+   "meaning": "the people of caprice: sects that follow their whims",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-muraqabah"
+   ],
+   "session": "oct21",
+   "source": "Vocabulary list supplied 2026-10-21",
+   "id": "voc-507"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">رِيبَة</div>",
+   "meaning": "misgiving, what unsettles the heart",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-sidq"
+   ],
+   "session": "oct13",
+   "source": "Vocabulary list supplied 2026-10-13",
+   "id": "voc-508"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">أَكْمَلَ</div>",
+   "meaning": "to complete, to perfect",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-muraqabah"
+   ],
+   "session": "oct21",
+   "source": "Vocabulary list supplied 2026-10-21",
+   "id": "voc-509"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">أُصُول الفِقْه</div>",
+   "meaning": "the foundations of fiqh: its legal theory",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-sidq"
+   ],
+   "session": "oct13",
+   "source": "Vocabulary list supplied 2026-10-13",
+   "id": "voc-510"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">الفُرُوع</div>",
+   "meaning": "the detailed rulings of fiqh, built on its foundations",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-sidq"
+   ],
+   "session": "oct13",
+   "source": "Vocabulary list supplied 2026-10-13",
+   "science": "فِقْه",
+   "id": "voc-511"
+  },
+  {
+   "type": "basic",
+   "front": "Besides a definition, what else is a <bdi>حَدّ</bdi>?",
+   "back": "A fixed punishment set by the Sharīʿah.",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-muraqabah"
+   ],
+   "session": "oct21",
+   "source": "Vocabulary list supplied 2026-10-21",
+   "id": "voc-512"
+  },
+  {
+   "type": "basic",
+   "front": "Besides a need, what else can <bdi>إِرْب</bdi> mean?",
+   "back": "A limb. The sense depends on the passage.",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "riyad-qasas",
+    "isms",
+    "paradigm"
+   ],
+   "session": "sep30",
+   "source": "Vocabulary list supplied 2026-09-09",
+   "id": "voc-513"
+  },
+  {
+   "type": "basic",
+   "front": "In ḥajj and ʿumrah, what does <bdi>قَصَّرَ</bdi> mean?",
+   "back": "To cut the hair short.",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-istiqamah"
+   ],
+   "session": "oct28",
+   "source": "Vocabulary list supplied 2026-10-28",
+   "id": "voc-514"
+  },
+  {
+   "type": "basic",
+   "front": "In the plural, what vowel does a <bdi>فَعْلَة</bdi> noun take on its ʿayn?",
+   "back": "A fatḥah: <bdi>شَهْوَة</bdi> makes <bdi>شَهَوَات</bdi>, and <bdi>نَفْحَة</bdi> makes <bdi>نَفَحَات</bdi>.",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-muraqabah"
+   ],
+   "session": "oct21",
+   "source": "Vocabulary list supplied 2026-10-21",
+   "id": "voc-515"
+  },
+  {
+   "type": "basic",
+   "front": "Why is this world called <bdi>الدُّنْيَا</bdi>?",
+   "back": "It is the feminine of <bdi>أَدْنَى</bdi>, nearer or lower: the nearer, lower life.",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-sidq"
+   ],
+   "session": "oct13",
+   "source": "Vocabulary list supplied 2026-10-13",
+   "id": "voc-516"
+  },
+  {
+   "type": "basic",
+   "front": "How does al-Nawawī define istiqāmah?",
+   "back": "<bdi>لُزُومُ طَاعَةِ اللهِ</bdi> — holding to obedience to Allah.",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-istiqamah"
+   ],
+   "session": "oct28",
+   "source": "Vocabulary list supplied 2026-10-28",
+   "id": "voc-517"
+  },
+  {
+   "type": "basic",
+   "front": "What does al-Nawawī call istiqāmah?",
+   "back": "<bdi>نِظَامُ الأُمُورِ</bdi> — the order of affairs.",
+   "tier": 1,
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-istiqamah"
+   ],
+   "session": "oct28",
+   "source": "Vocabulary list supplied 2026-10-28",
+   "id": "voc-518"
   }
  ],
- "expected_count": 500
+ "expected_count": 518
 }

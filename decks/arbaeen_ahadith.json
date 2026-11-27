@@ -3,7 +3,7 @@
  "topic": "arbaeen-ahadith",
  "session": "sep16",
  "source": "Arbaʿīn Ḥadīth 1 — class notes to 2026-09-16",
- "expected_count": 394,
+ "expected_count": 401,
  "cards": [
   {
    "type": "basic",
@@ -283,7 +283,7 @@
    "tier": 1,
    "id": "arbh-024",
    "text": "On the ḥadīth on intentions, Imām al-Shāfiʿī is reported both ways: {{c1::half}} of knowledge, on the internal/external division; and {{c2::one-third}} of knowledge, on the heart/tongue/limbs division",
-   "extra": "Two different partitions of knowledge, hence two different fractions.",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h01",
@@ -613,7 +613,7 @@
    "id": "arbh-052",
    "session": "sep30",
    "text": "<div class=\"arabic\">بُنِيَ الإِسْلَامُ عَلَى خَمْسٍ: {{c1::شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ}}، وَ{{c2::إِقَامِ الصَّلَاةِ}}، وَ{{c3::إِيتَاءِ الزَّكَاةِ}}، وَ{{c4::حَجِّ البَيْتِ}}، وَ{{c5::صَوْمِ رَمَضَانَ}}</div>",
-   "extra": "Ḥadīth 3 of the Arbaʿīn, narrated by Ibn ʿUmar. Check the wording against your copy — supplied, not taken from your notes.",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h03",
@@ -625,8 +625,8 @@
    "tier": 1,
    "id": "arbh-053",
    "session": "sep30",
-   "text": "<div class=\"arabic\">{{c1::بُنِيَ الإِسْلَامُ}} عَلَى {{c2::خَمْسٍ}}</div>",
-   "extra": "The opening of Ḥadīth 3.",
+   "text": "The opening of Ḥadīth 3:<div class=\"arabic\">{{c1::بُنِيَ الإِسْلَامُ}} عَلَى {{c2::خَمْسٍ}}</div>",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h03",
@@ -1015,7 +1015,7 @@
    "id": "arbh-082",
    "session": "sep30",
    "text": "{{c1::<bdi>خُشُوع</bdi>}} is humility; {{c2::<bdi>خُضُوع</bdi>}} is being in a state of need",
-   "extra": "Two words a letter apart.",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h03",
@@ -1462,7 +1462,7 @@
    "tier": 1,
    "id": "arbh-115",
    "text": "In Ḥadīth Jibrīl the four questions are about {{c1::<bdi>الإِسْلَام</bdi> (Islām)}}, {{c2::<bdi>الإِيمَان</bdi> (Īmān)}}, {{c3::<bdi>الإِحْسَان</bdi> (Iḥsān)}}, and {{c4::<bdi>السَّاعَة</bdi> (the Hour)}}",
-   "extra": "In the order they are asked.",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h02",
@@ -1852,8 +1852,8 @@
    "type": "cloze",
    "tier": 1,
    "id": "arbh-141",
-   "text": "<div class=\"arabic\">{{c1::التَّصْدِيقُ}} بِمَا عُلِمَ مَجِيئُهُ {{c2::ضَرُورَةً}} مِنْ دِينِ النَّبِيِّ ﷺ</div>",
-   "extra": "The Kalām definition of īmān.",
+   "text": "The Kalām definition of īmān:<div class=\"arabic\">{{c1::التَّصْدِيقُ}} بِمَا عُلِمَ مَجِيئُهُ {{c2::ضَرُورَةً}} مِنْ دِينِ النَّبِيِّ ﷺ</div>",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h02",
@@ -2020,7 +2020,7 @@
    "tier": 1,
    "id": "arbh-152",
    "text": "The scholars of Taṣawwuf see two stages of iḥsān in Ḥadīth Jibrīl: {{c1::worshipping as if you see Allah}} — reached only in the hereafter — and {{c2::knowing that He sees you}}, the stage through which iḥsān is achieved now",
-   "extra": "The second stage is reconstructed from the ḥadīth. Your notes name only the first.",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h02",
@@ -2395,7 +2395,7 @@
    "tier": 1,
    "id": "arbh-178",
    "text": "In the ḥadīth of creation in the womb, the angel is commanded to write four things: {{c1::sustenance — <bdi>رِزْق</bdi>}}, {{c2::lifespan — <bdi>أَجَل</bdi>}}, {{c3::deeds — <bdi>عَمَل</bdi>}}, and {{c4::whether wretched or happy — <bdi>شَقِيّ أَمْ سَعِيد</bdi>}}",
-   "extra": "In the order of the ḥadīth.",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h04",
@@ -2906,8 +2906,8 @@
    ],
    "session": "oct07",
    "source": "Arbaʿīn Ḥadīth 4 — class notes",
-   "text": "Circumstances that can allow abortion before the soul enters the fetus: {{c1::conception through rape}}; {{c2::danger to the mother's life or health}}; {{c3::repeated pregnancies severely damaging her health}}",
-   "extra": "Not a closed list. From Mufti Muhammad ibn Adam's fatwa on abortion."
+   "text": "Circumstances that can allow abortion before the soul enters the fetus include: {{c1::conception through rape}}; {{c2::danger to the mother's life or health}}; {{c3::repeated pregnancies severely damaging her health}}",
+   "extra": ""
   },
   {
    "type": "basic",
@@ -3168,7 +3168,7 @@
    "tier": 1,
    "id": "arbh-232",
    "text": "Imām Aḥmad held that Islam is built on three ḥadīth: {{c1::“Actions are only by intentions”}} (Arbaʿīn 1); {{c2::“Whoever introduces into this matter of ours…”}} (Arbaʿīn 5); and {{c3::“The permissible is clear…”}} (Arbaʿīn 6)",
-   "extra": "So the ḥadīth on innovation explains one of Islam's foundational teachings.",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h05",
@@ -3613,7 +3613,7 @@
    "tier": 1,
    "id": "arbh-263",
    "text": "“Truly, every king has {{c1::a sanctuary}}, and Allah's sanctuary is {{c2::what He has made unlawful}}”",
-   "extra": "<bdi>أَلَا وَإِنَّ لِكُلِّ مَلِكٍ حِمًى، أَلَا وَإِنَّ حِمَى اللهِ مَحَارِمُهُ</bdi> (Arbaʿīn 6)",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h06",
@@ -4416,7 +4416,7 @@
    "tier": 1,
    "id": "arbh-318",
    "text": "The five <bdi>مَقَاصِد الشَّرِيعَة</bdi>, the protection of: {{c1::<bdi>الدِّين</bdi> (faith)}}, {{c2::<bdi>النَّفْس</bdi> (life)}}, {{c3::<bdi>النَّسْل</bdi> (lineage)}}, {{c4::<bdi>العَقْل</bdi> (intellect)}} and {{c5::<bdi>المَال</bdi> (property)}}",
-   "extra": "Each is “the protection of” — <bdi>حِفْظ</bdi> — the thing named.",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h08",
@@ -4534,7 +4534,7 @@
    "tier": 1,
    "id": "arbh-326",
    "text": "How to approach a ḥadīth, in order: {{c1::check its authenticity — <bdi>صَحِيح</bdi> or <bdi>حَسَن</bdi>, <bdi>لِذَاتِهِ</bdi> or <bdi>لِغَيْرِهِ</bdi>}}; {{c2::understand it, with its versions}}; {{c3::gather all the aḥādīth on the topic and the relevant verses of the Qurʾān}}; {{c4::see how the Companions and the salaf understood it}}; {{c5::look at the scholarly consensus}}; and only then reach a conclusion",
-   "extra": "Taken alone, in a vacuum, a ḥadīth like Arbaʿīn 8 leads to a badly flawed conclusion.",
+   "extra": "",
    "tags": [
     "arbaeen",
     "h08",
@@ -5490,6 +5490,106 @@
    "type": "basic",
    "front": "According to the notes on Arbaʿīn 12, what should you be concerned about?",
    "back": "Yourself and those under your care: you are responsible for them"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">مُتَّفَقٌ عَلَيْهِ</div>",
+   "meaning": "related by both al-Bukhārī and Muslim",
+   "tier": 1,
+   "tags": [
+    "arbaeen",
+    "h04",
+    "text"
+   ],
+   "session": "oct07",
+   "source": "Arbaʿīn Ḥadīth 4 — the text in translation",
+   "id": "arbh-395"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">حُسْن الخَاتِمَة</div>",
+   "meaning": "a good ending to one's life",
+   "tier": 1,
+   "tags": [
+    "arbaeen",
+    "h04",
+    "endings"
+   ],
+   "session": "oct07",
+   "source": "Arbaʿīn Ḥadīth 4 — class notes",
+   "id": "arbh-396"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">سُوء الخَاتِمَة</div>",
+   "meaning": "a bad ending to one's life",
+   "tier": 1,
+   "tags": [
+    "arbaeen",
+    "h04",
+    "endings"
+   ],
+   "session": "oct07",
+   "source": "Arbaʿīn Ḥadīth 4 — class notes",
+   "id": "arbh-397"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">أَهْل الصُّفَّة</div>",
+   "meaning": "the poor Companions who lived at the Prophet's ﷺ mosque",
+   "tier": 1,
+   "tags": [
+    "arbaeen",
+    "h09",
+    "narrator",
+    "abu-hurayrah"
+   ],
+   "session": "nov03",
+   "source": "Arbaʿīn Ḥadīth 9 — class notes",
+   "id": "arbh-398"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">حِمَى</div>",
+   "meaning": "a private pasture",
+   "tier": 1,
+   "tags": [
+    "arbaeen",
+    "h06",
+    "doubtful"
+   ],
+   "session": "oct21",
+   "source": "Arbaʿīn Ḥadīth 6 — class notes",
+   "id": "arbh-399"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">الصَّادِقُ المَصْدُوقُ</div>",
+   "meaning": "the truthful, the one believed — said of the Prophet ﷺ",
+   "tier": 1,
+   "tags": [
+    "arbaeen",
+    "h04",
+    "text"
+   ],
+   "session": "oct07",
+   "source": "Arbaʿīn Ḥadīth 4 — the text in translation",
+   "id": "arbh-400"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">أَخْلَاق</div>",
+   "meaning": "character, conduct",
+   "tier": 1,
+   "tags": [
+    "arbaeen",
+    "h06",
+    "h07",
+    "foundations"
+   ],
+   "session": "oct22",
+   "source": "Arbaʿīn Ḥadīth 7 — class notes",
+   "id": "arbh-401"
   }
  ]
 }

@@ -16,6 +16,9 @@ D = {}
 for k, (f, raw) in decks.items():
     d = json.loads(raw); assert json.dumps(d, ensure_ascii=False, indent=1) == raw.rstrip("\n"); D[k] = d
 C = {c["id"]: (k, c) for k, d in D.items() for c in d["cards"]}
+# applied on 2026-11-27; a second run would prepend the labels again and append the new cards twice
+if "voc-501" in C:
+    sys.exit("this audit was applied on 2026-11-27 (voc-501 exists); don't run it again")
 
 # 1. every cloze extra goes
 cleared, orig = {}, {c["id"]: c.get("extra") for d in D.values() for c in d["cards"]}
@@ -117,7 +120,7 @@ for k, d in D.items():
 if not W:   # the draft report
     show = lambda s: re.sub(r"</?bdi>", "", re.sub(r'<div class="arabic">(.*?)</div>', r" \1", s)).strip()
     L = ["# Draft — audit of the older decks against the 2026-11-17 rules", "",
-         "Status: **awaiting approval.** Nothing is built yet.", "",
+         "Status: **approved by the user and applied on 2026-11-27.**", "",
          "Rules checked: cloze cards carry no extra; every term, definition or translation on a card is tested by its own card or a cloze deletion.",
          "Not checked: order clozes for sequences (that needs the notes, not the decks), and one fact per card (the earlier, separate offer).", "",
          "## 1. Cloze extras cleared", "",

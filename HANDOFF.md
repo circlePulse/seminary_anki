@@ -37,20 +37,20 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **2,873 notes across 11 decks.**
+Current state: **2,914 notes across 11 decks.**
 
 | deck | notes | course |
 |---|---|---|
-| vocab | 500 | VOCAB |
-| quduri | 430 | HDT-201 |
-| arbaeen_ahadith | 394 | HDT-201 |
+| vocab | 518 | VOCAB |
+| quduri | 432 | HDT-201 |
+| arbaeen_ahadith | 401 | HDT-201 |
 | sarf2 | 371 | ARB-201 |
-| wrel | 355 | RELSTD-5B |
+| wrel | 356 | RELSTD-5B |
 | nahw2 | 347 | ARB-201 |
 | pyth | 293 | ICS-H32 |
 | hafs | 75 | QRN-HAFS |
 | arbaeen | 69 | HDT-201 |
-| riyad | 35 | HDT-202 |
+| riyad | 48 | HDT-202 |
 | arbaeen2 | 4 | HDT-201 |
 
 Retired, not counted: `sarf` (346) and `nahw` (327), replaced by `sarf2` and `nahw2` on 2026-11-27. Their files are in
@@ -185,12 +185,12 @@ once, and both times was objecting to files that had no reason to exist.
   (taʾmannā, 12:11; ishmām when stopping on a ḍammah). Open: the hard palate is vowelled
   al-ṣulb; the notes' "salbu" may mean the teacher says al-ṣalb, so match it if the user says so.
 
-- **~400 fields still need `<bdi>` wrapping** — cards written before rule 4 was recorded.
+- **162 fields still need `<bdi>` wrapping** — cards written before rule 4 was recorded.
   `skill/scripts/wrap_arabic.py decks/X.json` does it (report only; add `--write`), and
   refuses to write unless stripping the tags back out leaves the text byte-identical.
   **Sarf is done** (139 fields, 2026-10-02, after the user hit a scrambled sarf-080); the old sarf and nahw were
-  retired on 2026-11-27, and their rebuilds are fully wrapped. Still to do, as of 2026-10-08: quduri 118, arbaeen 34, vocab 13 (voc-177 was wrapped on 2026-10-14 when a retag re-sent it), arbaeen_ahadith 10,
-  arbaeen2 6, riyad 4. These are lower than first counted because a field whose only Arabic
+  retired on 2026-11-27, and their rebuilds are fully wrapped. Still to do, as of 2026-11-27: quduri 105, arbaeen 34, arbaeen_ahadith 10,
+  arbaeen2 6, riyad 4, vocab 3 (the 2026-11-27 audit wrapped the clozes it re-sent). These are lower than first counted because a field whose only Arabic
   is ﷺ no longer counts. Each deck shows a large delta afterwards, which is correct.
   Offered to the user; do these only on their go-ahead.
   **Mixed lines only.** A line that is entirely Arabic (a paradigm, a singular/plural
@@ -321,10 +321,11 @@ once, and both times was objecting to files that had no reason to exist.
   hafs-061 (the mouth's four parts) and hafs-062 to hafs-070 (iʿjām, muḥaqqaq, muqaddar, qarʿ,
   qalʿ, the līn letters, madd ṭabīʿī, taqlīl, imālah). A sequence the notes give in order also
   gets one cloze testing the order, one deletion per item and no extra (hafs-071 to hafs-075:
-  throat, palate, middle of the tongue, edge of the tongue, teeth). Not applied retroactively: as of 2026-11-27, 302 older
-  clozes have extras (vocab 231, quduri 24, wrel 15, arbaeen_ahadith 13, riyad 12, pyth 7). The old sarf and nahw
-  are retired, and their rebuilds have none. An audit plan to clear them all and card what they held is in
-  `drafts/draft_2026-11-17c_audit.md` (applied by `drafts/audit_2026-11-17.py --write`), awaiting approval.
+  throat, palate, middle of the tongue, edge of the tongue, teeth). **Applied to every older deck on 2026-11-27**, with the user's go-ahead
+  ("might as well go for the audit now"): all 302 remaining cloze extras cleared (vocab 231, quduri 24, wrel 15,
+  arbaeen_ahadith 13, riyad 12, pyth 7), 9 labels moved into the cloze text, and 41 new cards for what the extras held
+  (voc-501–518, arbh-395–401, qud-431–432, wrel-356, riyad-036–048). Record: `drafts/draft_2026-11-17c_audit.md`.
+  No deck now has a cloze extra.
 - **A visual source gets a visual card (the user, 2026-11-18).** Given a diagram of al-Shaykhān,
   al-Ṭarafān, al-Ṣāḥibān and al-Thalāthah, text answers drew "it should be visual, like what I gave
   you, not text". qud-386 to qud-389 now answer with that diagram (`drafts/hanafi_imams_diagram.py`).

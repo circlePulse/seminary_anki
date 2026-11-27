@@ -3,7 +3,7 @@
  "topic": "quduri",
  "session": "sep09",
  "source": "Qudūrī — Intro to Qudūrī, class notes 2026-09-09",
- "expected_count": 430,
+ "expected_count": 432,
  "cards": [
   {
    "type": "basic",
@@ -133,8 +133,8 @@
    "type": "cloze",
    "tier": 1,
    "id": "qud-012",
-   "text": "Abū Ḥanīfah's definition of فِقْه: {{c1::مَعْرِفَةُ النَّفْسِ مَا لَهَا وَمَا عَلَيْهَا}}",
-   "extra": "an individual knowing their rights and responsibilities",
+   "text": "Abū Ḥanīfah's definition of <bdi>فِقْه</bdi>: {{c1::<bdi>مَعْرِفَةُ النَّفْسِ مَا لَهَا وَمَا عَلَيْهَا</bdi>}}",
+   "extra": "",
    "tags": [
     "quduri",
     "fiqh",
@@ -157,8 +157,8 @@
    "type": "cloze",
    "tier": 1,
    "id": "qud-014",
-   "text": "The refined definition of فِقْه: {{c1::الْعِلْمُ بِالْأَحْكَامِ الشَّرْعِيَّةِ}} {{c2::الْعَمَلِيَّةِ}} {{c3::الْمُكْتَسَبَةِ مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ}}",
-   "extra": "the knowledge of practical legal rulings derived from their detailed evidences",
+   "text": "The refined definition of <bdi>فِقْه</bdi>: {{c1::<bdi>الْعِلْمُ بِالْأَحْكَامِ الشَّرْعِيَّةِ</bdi>}} {{c2::<bdi>الْعَمَلِيَّةِ</bdi>}} {{c3::<bdi>الْمُكْتَسَبَةِ مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ</bdi>}}",
+   "extra": "",
    "tags": [
     "quduri",
     "fiqh",
@@ -835,8 +835,8 @@
    "type": "cloze",
    "tier": 1,
    "id": "qud-073",
-   "text": "Abū Ḥanīfah's fiqh lineage: he studied with {{c1::حَمَّاد بْن أَبِي سُلَيْمَان}}, who learned from {{c2::إِبْرَاهِيم النَّخَعِي}}, who learned from {{c3::عَلْقَمَة بْن قَيْس النَّخَعِي}}, who learned from {{c4::ابْن مَسْعُود}}",
-   "extra": "Four links back to a Companion.",
+   "text": "Abū Ḥanīfah's fiqh lineage: he studied with {{c1::<bdi>حَمَّاد بْن أَبِي سُلَيْمَان</bdi>}}, who learned from {{c2::<bdi>إِبْرَاهِيم النَّخَعِي</bdi>}}, who learned from {{c3::<bdi>عَلْقَمَة بْن قَيْس النَّخَعِي</bdi>}}, who learned from {{c4::<bdi>ابْن مَسْعُود</bdi>}}",
+   "extra": "",
    "tags": [
     "quduri",
     "abu-hanifa",
@@ -1203,7 +1203,7 @@
    "tier": 1,
    "id": "qud-104",
    "text": "Years studied with Abū Ḥanīfah — Zufar {{c1::over 20}}; Abū Yūsuf {{c2::over 17}}; Muḥammad ibn al-Ḥasan {{c3::2}}",
-   "extra": "Four similar durations sit in this section; holding them in one view is what keeps them apart.",
+   "extra": "",
    "tags": [
     "quduri",
     "abu-hanifa",
@@ -1276,7 +1276,7 @@
    "tier": 1,
    "id": "qud-110",
    "text": "<div class=\"arabic\">فَرْض: {{c1::مَا ثَبَتَ بِدَلِيلٍ قَطْعِيٍّ}} {{c2::لَا شُبْهَةَ فِيهِ}}</div>",
-   "extra": "That which is established by a definitive proof, in which there is no doubt.",
+   "extra": "",
    "tags": [
     "quduri",
     "legal-values",
@@ -1313,7 +1313,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">سُنَّة مُؤَكَّدَة: {{c1::مَا وَاظَبَ عَلَيْهِ النَّبِيُّ ﷺ}} {{c2::مَعَ تَرْكِهِ أَحْيَانًا}}</div>",
-   "extra": "What the Prophet ﷺ persisted in, while leaving it on occasion.",
+   "extra": "",
    "tags": [
     "quduri",
     "legal-values",
@@ -1339,7 +1339,7 @@
    "type": "cloze",
    "tier": 1,
    "text": "<div class=\"arabic\">سُنَّة غَيْر مُؤَكَّدَة: {{c1::مَا فَعَلَهُ النَّبِيُّ ﷺ مَرَّةً}} {{c2::وَتَرَكَهُ أُخْرَى}}</div>",
-   "extra": "What the Prophet ﷺ did at one time and left at another.",
+   "extra": "",
    "tags": [
     "quduri",
     "legal-values",
@@ -1364,8 +1364,8 @@
   {
    "type": "cloze",
    "tier": 1,
-   "text": "In a {{c1::مُؤَكَّدَة}} sunnah the Prophet ﷺ {{c2::persisted in it, leaving it only occasionally}}; in a {{c3::غَيْر مُؤَكَّدَة}} sunnah he {{c4::did it at times and left it at others}}",
-   "extra": "Both definitions mention doing and leaving — the difference is which one was the norm.",
+   "text": "In a {{c1::<bdi>مُؤَكَّدَة</bdi>}} sunnah the Prophet ﷺ {{c2::persisted in it, leaving it only occasionally}}; in a {{c3::<bdi>غَيْر مُؤَكَّدَة</bdi>}} sunnah he {{c4::did it at times and left it at others}}",
+   "extra": "",
    "tags": [
     "quduri",
     "legal-values",
@@ -1406,7 +1406,7 @@
    "tier": 1,
    "id": "tah-002",
    "text": "<div class=\"arabic\">طَهَارَة اِصْطِلَاحًا: {{c1::النَّظَافَةُ عَنِ النَّجَاسَةِ}} {{c2::حَقِيقِيَّةً كَانَتْ أَوْ حُكْمِيَّةً}}</div>",
-   "extra": "Cleanliness from impurity, whether that impurity be actual or ritual.",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -1560,8 +1560,8 @@
    "type": "cloze",
    "tier": 1,
    "id": "tah-013",
-   "text": "{{c1::غَسْل}} (fatḥah) is the act of washing until water drips; {{c2::غُسْل}} (ḍammah) is the ritual bath that removes الحَدَث الأَكْبَر",
-   "extra": "Same three letters — only the vowel separates them.",
+   "text": "{{c1::<bdi>غَسْل</bdi>}} (fatḥah) is the act of washing until water drips; {{c2::<bdi>غُسْل</bdi>}} (ḍammah) is the ritual bath that removes <bdi>الحَدَث الأَكْبَر</bdi>",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -1759,8 +1759,8 @@
   {
    "type": "cloze",
    "tier": 1,
-   "text": "The سُنَن مُؤَكَّدَة of wuḍūʾ (1–5): {{c1::washing the hands three times before the container}}; {{c2::mentioning the name of Allah}}; {{c3::the miswāk, before rinsing the mouth}}; {{c4::المَضْمَضَة — rinsing the mouth}}; {{c5::الاِسْتِنْشَاق — rinsing the nostrils}}",
-   "extra": "Fourteen in total; 6–9 and 10–14 are on the companion cards.",
+   "text": "The <bdi>سُنَن مُؤَكَّدَة</bdi> of wuḍūʾ (1–5): {{c1::washing the hands three times before the container}}; {{c2::mentioning the name of Allah}}; {{c3::the miswāk, before rinsing the mouth}}; {{c4::<bdi>المَضْمَضَة</bdi> — rinsing the mouth}}; {{c5::<bdi>الاِسْتِنْشَاق</bdi> — rinsing the nostrils}}",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -1891,8 +1891,8 @@
    "tier": 1,
    "id": "qud-154",
    "session": "sep23",
-   "text": "The سُنَن مُؤَكَّدَة of wuḍūʾ (6–9): {{c1::wiping the ears, inside and out, after the head}}; {{c2::running the fingers through the beard — for men}}; {{c3::تَخْلِيل — running the fingers through each other and through the toes}}; {{c4::repeating each washing three times}}",
-   "extra": "Fourteen in total; 1–5 and 10–14 are on the companion cards.",
+   "text": "The <bdi>سُنَن مُؤَكَّدَة</bdi> of wuḍūʾ (6–9): {{c1::wiping the ears, inside and out, after the head}}; {{c2::running the fingers through the beard — for men}}; {{c3::<bdi>تَخْلِيل</bdi> — running the fingers through each other and through the toes}}; {{c4::repeating each washing three times}}",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -1981,8 +1981,8 @@
    "tier": 1,
    "id": "qud-160",
    "session": "sep23",
-   "text": "{{c1::الاِسْتِنْشَاق}} is sniffing the water {{c2::up}}; {{c3::الاِسْتِنْثَار}} is blowing it {{c4::back out}}",
-   "extra": "Same root region, opposite directions.",
+   "text": "{{c1::<bdi>الاِسْتِنْشَاق</bdi>}} is sniffing the water {{c2::up}}; {{c3::<bdi>الاِسْتِنْثَار</bdi>}} is blowing it {{c4::back out}}",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -2072,7 +2072,7 @@
    "id": "qud-166",
    "session": "sep23",
    "text": "Wiping {{c2::the neck}} is the one action of wuḍūʾ that is only {{c1::mustaḥabb}}",
-   "extra": "Mustaḥabb is sunnah <bdi>غَيْر مُؤَكَّدَة</bdi>: recommended and encouraged.",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -2088,7 +2088,7 @@
    "id": "qud-167",
    "session": "sep23",
    "text": "These five actions of wuḍūʾ are each {{c6::a sunnah <bdi>مُؤَكَّدَة</bdi>}} (numbers 10–14): {{c1::intending purification at the start}}; {{c2::wiping the whole head}}; {{c3::doing it in sequence}}; {{c4::beginning with the right}}; {{c5::doing it consecutively}}",
-   "extra": "Fourteen in total; 1–5 and 6–9 are on the companion cards. Al-Qudūrī's text lists these five as mustaḥabb, which the commentators count as an oversight.",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -2190,8 +2190,8 @@
    "tier": 1,
    "id": "qud-174",
    "session": "sep23",
-   "text": "The نَوَاقِض of wuḍūʾ (1–4): {{c1::anything exiting the two passageways}}; {{c2::impurity that flows beyond its exit point}}; {{c3::vomit, if it is a mouthful}}; {{c4::deep sleep}}",
-   "extra": "Seven in total; 5–7 on the companion card.",
+   "text": "The <bdi>نَوَاقِض</bdi> of wuḍūʾ (1–4): {{c1::anything exiting the two passageways}}; {{c2::impurity that flows beyond its exit point}}; {{c3::vomit, if it is a mouthful}}; {{c4::deep sleep}}",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -2205,8 +2205,8 @@
    "tier": 1,
    "id": "qud-175",
    "session": "sep23",
-   "text": "The نَوَاقِض of wuḍūʾ (5–7): {{c1::unconsciousness overcoming the intellect}}; {{c2::temporary insanity}}; {{c3::laughing out loud in a prayer with rukūʿ and sujūd}}",
-   "extra": "Seven in total; 1–4 on the companion card.",
+   "text": "The <bdi>نَوَاقِض</bdi> of wuḍūʾ (5–7): {{c1::unconsciousness overcoming the intellect}}; {{c2::temporary insanity}}; {{c3::laughing out loud in a prayer with rukūʿ and sujūd}}",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -2436,8 +2436,8 @@
    "tier": 1,
    "id": "qud-191",
    "session": "sep23",
-   "text": "المَضْمَضَة and الاِسْتِنْشَاق are {{c1::sunnah}} in wuḍūʾ but {{c2::farḍ}} in غُسْل",
-   "extra": "The same two acts, different rulings in the two purifications.",
+   "text": "<bdi>المَضْمَضَة</bdi> and <bdi>الاِسْتِنْشَاق</bdi> are {{c1::sunnah}} in wuḍūʾ but {{c2::farḍ}} in <bdi>غُسْل</bdi>",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -2634,7 +2634,7 @@
    "id": "qud-205",
    "session": "sep30",
    "text": "Of the sunnah categories, {{c1::<bdi>مُؤَكَّدَة</bdi>}} is what he ﷺ persisted in, {{c2::<bdi>غَيْر مُؤَكَّدَة</bdi>}} what he did at times and left at others, and {{c3::<bdi>زَائِدَة</bdi>}} what he did simply as a human being",
-   "extra": "Three categories, one scale of emphasis.",
+   "extra": "",
    "tags": [
     "quduri",
     "legal-values",
@@ -2883,7 +2883,7 @@
    "tier": 1,
    "id": "qud-222",
    "text": "Mixed water: if the substance is {{c1::pure (<bdi>طَاهِر</bdi>)}}, it turns on whether it is {{c2::solid or liquid}}; if it is {{c3::impure (<bdi>نَجِس</bdi>)}}, on whether the water is {{c4::flowing or standing}}, then on {{c5::its quantity}}",
-   "extra": "The whiteboard tree.",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -3551,7 +3551,7 @@
    "tier": 1,
    "id": "qud-266",
    "text": "Tayammum is allowed when one is unable to use water, as with {{c1::cold so extreme that one fears illness or injury, with no way to heat the water}}; {{c2::sickness}}; or {{c3::fear of thirst}}",
-   "extra": "The other ground is that water is unavailable — about a mile or more away.",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -3737,7 +3737,7 @@
    "tier": 1,
    "id": "qud-278",
    "text": "Disagreement is allowed where a proof is ẓannī in some respect: <bdi>قَطْعِيّ الثُّبُوت، ظَنِّيّ الدَّلَالَة</bdi> — {{c1::its source is certain, but people differ on its meaning}}; <bdi>ظَنِّيّ الثُّبُوت، قَطْعِيّ الدَّلَالَة</bdi> — {{c2::its meaning is clear, but its transmission is weaker}}; <bdi>ظَنِّيّ الثُّبُوت، ظَنِّيّ الدَّلَالَة</bdi> — {{c3::both are speculative}}",
-   "extra": "Only the qaṭʿī–qaṭʿī proof leaves no room for disagreement.",
+   "extra": "",
    "tags": [
     "quduri",
     "ikhtilaf",
@@ -4666,7 +4666,7 @@
    "tier": 1,
    "id": "qud-340",
    "text": "The heavy impurity ({{c1::<bdi>المُغَلَّظَة</bdi>}}) is what's agreed to be najis, such as {{c2::blood, urine, feces and wine}}; the excused amount is {{c3::the size of a dirham — the inner area of an adult palm}}",
-   "extra": "Below the excused amount, no purification is required.",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -4681,7 +4681,7 @@
    "tier": 1,
    "id": "qud-341",
    "text": "The light impurity ({{c1::<bdi>المُخَفَّفَة</bdi>}}) is where {{c2::the reports conflict}}, such as the urine of animals whose meat is eaten; the excused amount is {{c3::a quarter of the garment, or of the part it's on, like a sleeve}}",
-   "extra": "There are two opinions on which quarter. Below the excused amount, no purification is required.",
+   "extra": "",
    "tags": [
     "quduri",
     "tahara",
@@ -5982,6 +5982,35 @@
    "type": "basic",
    "front": "How long is the sitting between the two sajdahs?",
    "back": "A moment's rest"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">الفَجْر الصَّادِق</div>",
+   "meaning": "true dawn (the second dawn)",
+   "tier": 1,
+   "tags": [
+    "quduri",
+    "salah",
+    "times"
+   ],
+   "session": "nov03",
+   "source": "Mukhtaṣar al-Qudūrī — Kitāb al-Ṣalāh: the prayer times — class notes 2026-11-03",
+   "id": "qud-431"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">الفَجْر الكَاذِب</div>",
+   "meaning": "false dawn (the first dawn)",
+   "tier": 1,
+   "tags": [
+    "quduri",
+    "salah",
+    "times",
+    "contrast"
+   ],
+   "session": "nov03",
+   "source": "Mukhtaṣar al-Qudūrī — Kitāb al-Ṣalāh: the prayer times — class notes 2026-11-03",
+   "id": "qud-432"
   }
  ]
 }

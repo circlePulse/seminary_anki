@@ -21,7 +21,7 @@
    "tier": 1,
    "id": "pyth-002",
    "text": "Every expression evaluates to {{c1::a value}}; every value is {{c2::an object}}; every object has {{c3::a type}}",
-   "extra": "The chain the whole language rests on.",
+   "extra": "",
    "tags": [
     "pyth",
     "model",
@@ -1482,7 +1482,7 @@
    "tier": 1,
    "id": "pyth-119",
    "text": "Python looks a name up in this order: {{c1::local}}, {{c2::enclosing}}, {{c3::global}}, {{c4::built-in}}",
-   "extra": "LEGB",
+   "extra": "",
    "tags": [
     "pyth",
     "scope",
@@ -1768,7 +1768,7 @@
    "tier": 1,
    "id": "pyth-140",
    "text": "In a slice, leaving out the start means {{c1::from index 0}}; leaving out the stop means {{c2::to the end of the list}}; the optional third value is {{c3::the step, as in a range}}",
-   "extra": "Your notes say the stop defaults to -1, but <code>x[3:-1]</code> leaves out the last element. An omitted stop runs to the end.",
+   "extra": "",
    "tags": [
     "pyth",
     "lists",
@@ -3069,7 +3069,7 @@
    "tier": 1,
    "id": "pyth-235",
    "text": "A URL gives first the {{c1::scheme}}, which says which protocol is used; then the {{c2::host}}, plus optionally a {{c3::port}}; and after the slash, the {{c4::document or resource}} you want",
-   "extra": "In <code>http://www.example.com:8000/index.html</code>: scheme <code>http</code>, host <code>www.example.com</code>, port <code>8000</code>, resource <code>/index.html</code>.",
+   "extra": "",
    "tags": [
     "pyth",
     "http",
@@ -3096,7 +3096,7 @@
    "tier": 1,
    "id": "pyth-237",
    "text": "The first line of an HTTP request: the {{c1::verb}}, a space, {{c2::the rest of the URL after the scheme, host and port}}, a space, and {{c3::the protocol version}}",
-   "extra": "For example, <code>GET /index.html HTTP/1.1</code>.",
+   "extra": "",
    "tags": [
     "pyth",
     "http",
@@ -3149,7 +3149,7 @@
    "tier": 1,
    "id": "pyth-241",
    "text": "HTTP status codes: the 200s, {{c1::everything is fine}}; the 300s, {{c2::something is off — usually a redirect}}; the 400s, {{c3::the client did something wrong}}; the 500s, {{c4::the server did something wrong}}",
-   "extra": "From the server's side the 500s are “I did something wrong”, and the 400s “you did”.",
+   "extra": "",
    "tags": [
     "pyth",
     "http",
@@ -3294,7 +3294,7 @@
    "tier": 1,
    "id": "pyth-252",
    "text": "After the {{c1::<code>?</code>}} in a URL come the query parameters, separated by {{c2::<code>&amp;</code>}}; each has a name and a value, separated by {{c3::<code>=</code>}}",
-   "extra": "As in <code>/results?search_query=cats</code>.",
+   "extra": "",
    "tags": [
     "pyth",
     "http"

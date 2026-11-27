@@ -18,7 +18,9 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 
 | Gloss key | Term | Full gloss | Course | Id |
 |---|---|---|---|---|
+| a bad ending to one's life | سُوء الخَاتِمَة | a bad ending to one's life | HDT-201 | arbh-397 |
 | a beautiful example | أُسْوَة حَسَنَة (uswah ḥasanah) | a beautiful example — the Qurʾān’s description of the Prophet ﷺ | HDT-201 | arb-024 |
+| a biographical entry | تَرْجَمَة | a biographical entry, a biography | VOCAB | voc-506 |
 | a branch | فَرْع | a branch — what grows out of an أَصْل | VOCAB | voc-262 |
 | a burden | كُلْفَة | a burden, a cost — the effort or trouble a thing takes | VOCAB | voc-236 |
 | a captive | أَسِير | a captive, a prisoner | VOCAB | voc-106 |
@@ -41,6 +43,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | a final alif followed by a hamzah: صَحْرَاء | أَلِف مَمْدُودَة (alif mamdūdah) | a final alif followed by a hamzah: صَحْرَاء, حَمْرَاء | ARB-201 | nhw-303 |
 | a final alif with no hamzah after it: ذِكْرَى | أَلِف مَقْصُورَة (alif maqṣūrah) | a final alif with no hamzah after it: ذِكْرَى, حُبْلَى | ARB-201 | nhw-302 |
 | a full lean: the fatḥah toward a kasrah | إِمالَة | a full lean: the fatḥah toward a kasrah, and the alif after it toward  | QRN-HAFS | hafs-070 |
+| a good ending to one's life | حُسْن الخَاتِمَة | a good ending to one's life | HDT-201 | arbh-396 |
 | a hidden pronoun | ضَمِير مُسْتَتِر (ḍamīr mustatir) | a hidden pronoun — contained within the verb, not written | ARB-201 | srf-023 |
 | a hollow verb: its second root letter is weak | أَجْوَف (ajwaf) | a hollow verb: its second root letter is weak, such as قَالَ | ARB-201 | srf-327 |
 | a holy monk who has achieved enlightenment | Arhat | a holy monk who has achieved enlightenment — a model for his community | RELSTD-5B | wrel-292 |
@@ -65,6 +68,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | a possessive phrase | المُرَكَّب الإِضَافِيّ | a possessive phrase — the first word is attributed to the second | ARB-201 | nhw-125 |
 | a precondition: the existence of something depends on it | الشَّرْط (sharṭ), in fiqh | a precondition: the existence of something depends on it, but it lies  | HDT-201 | qud-375 |
 | a pregnant she-camel | خَلِفَة | a pregnant she-camel | VOCAB | voc-304 |
+| a private pasture | حِمَى | a private pasture | HDT-201 | arbh-399 |
 | a proof's signification | الدَّلَالَة (al-dalālah) | a proof's signification — how clear its meaning is, and whether it is  | HDT-201 | qud-276 |
 | a proof's transmission | الثُّبُوت (al-thubūt) | a proof's transmission — how it reached us: by tawātur, or as āḥād | HDT-201 | qud-275 |
 | a rag | خِرْقَة | a rag — a scrap of cloth | VOCAB | voc-449 |
@@ -104,6 +108,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | a weak verb: one with a weak letter among its roots | مُعْتَلّ (muʿtall) | a weak verb: one with a weak letter among its roots | ARB-201 | srf-325 |
 | a weapon | سِلَاح | a weapon, arms | VOCAB | voc-247 |
 | a winged messenger of the buddha | Apsaras | a winged messenger of the Buddha, in Mahāyāna Buddhism | RELSTD-5B | wrel-290 |
+| a woman's waiting period | عِدَّة | a woman's waiting period | VOCAB | voc-505 |
 | a word used in place of a name | ضَمِير (ḍamīr) | a word used in place of a name — plural ضَمَائِر | ARB-201 | nhw-170 |
 | a word whose ending changes with its grammatical state | مُعْرَب (muʿrab) | a word whose ending changes with its grammatical state | ARB-201 | nhw-186 |
 | a word whose ending does not change | مَبْنِيّ (mabnī) | a word whose ending does not change — it has no إِعْرَاب | ARB-201 | nhw-187 |
@@ -186,6 +191,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | certainty | يَقِين (yaqīn) | certainty — the opposite of rayb | HDT-201 | arbh-383 |
 | certainty is not removed by doubt (a legal maxim) | اليَقِينُ لَا يَزُولُ بِالشَّكِّ | certainty is not removed by doubt (a legal maxim) | HDT-201 | arbh-386 |
 | changing one letter into another | قَلْب (qalb) | changing one letter into another | ARB-201 | srf-360 |
+| character | أَخْلَاق | character, conduct | HDT-201 | arbh-401 |
 | children respecting their parents | Filial piety | children respecting their parents, caring for them, and making sure th | RELSTD-5B | wrel-082 |
 | cleaning oneself after using the bathroom | الاِسْتِنْجَاء (istinjāʾ) | cleaning oneself after using the bathroom | HDT-201 | qud-344 |
 | collision of two parts of the speech organs | قَرْع | collision of two parts of the speech organs | QRN-HAFS | hafs-065 |
@@ -204,6 +210,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | deluded | مَغْرُور | deluded, self-deceived — conceited | VOCAB | voc-288 |
 | denial | جَحْد | denial — rejecting what one knows to be true | VOCAB | voc-350 |
 | desire | التَّمَنِّي (al-tamannī) | desire — wanting what you do not deserve or expect | ARB-201 | nhw-156 |
+| deterring by warning | تَرْهِيب | deterring by warning — the pair of تَرْغِيب | VOCAB | voc-503 |
 | discerning | مُتَبَصِّر | discerning — one who looks into things with insight | VOCAB | voc-361 |
 | division | قِسْمَة | division, apportionment — also one's allotted share | VOCAB | voc-205 |
 | docile | مُنْقَاد | docile — readily led, offering no resistance | VOCAB | voc-367 |
@@ -216,6 +223,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | exclamation | النِّدَاء (al-nidāʾ) | exclamation — calling out to someone | ARB-201 | nhw-158 |
 | fairness | إِنْصَاف | fairness, equity — giving someone their due | VOCAB | voc-280 |
 | falling short | تَقْصِير | falling short, negligence | VOCAB | voc-479 |
+| false dawn (the first dawn) | الفَجْر الكَاذِب | false dawn (the first dawn) | HDT-201 | qud-432 |
 | familiar | مَأْلُوف | familiar, customary; as a noun, what one is used to — the ism mafʿūl o | VOCAB | voc-498 |
 | families two and above | ثُلَاثِي مَزِيد فِيه (thulāthī mazīd fīh) | families two and above — the هُوَ form does carry extra letters | ARB-201 | srf-100 |
 | family one | ثُلَاثِي مُجَرَّد (thulāthī mujarrad) | family one — the هُوَ form carries no extra letter; مُجَرَّد means “st | ARB-201 | srf-099 |
@@ -296,6 +304,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | merging one letter into the one after it | إِدْغَام (idghām) | merging one letter into the one after it | ARB-201 | srf-361 |
 | might | حَوْل | might, power to act — also, a full year (as in zakāh) | VOCAB | voc-238 |
 | minor ritual impurity | الحَدَث الأَصْغَر | minor ritual impurity | HDT-201 | tah-008 |
+| misgiving | رِيبَة | misgiving, what unsettles the heart | VOCAB | voc-508 |
 | mixed water | المَاءُ المَخْلُوطُ بِشَيْءٍ | mixed water — water with another substance in it | HDT-201 | qud-221 |
 | moderation | قَصْد | moderation, the middle course; also, intention, aim | VOCAB | voc-475 |
 | nearer or nearest | أَدْنَى | nearer or nearest; lower or lowest — the least | VOCAB | voc-231 |
@@ -313,6 +322,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | one who was a human being and | Bodhisattva | one who was a human being and, instead of achieving nirvana, helps oth | RELSTD-5B | wrel-291 |
 | only | فَقَطْ | only — its قَطْ means “enough” | ARB-201 | nhw-251 |
 | order | نِظَام | order, system — what holds things together; first, the thread pearls a | VOCAB | voc-483 |
+| overdoing it | إِفْرَاط | overdoing it, going to an extreme — the opposite of تَفْرِيط | VOCAB | voc-502 |
 | parting from | مُفَارَقَة | parting from, leaving | VOCAB | voc-499 |
 | partly declinable: a muʿrab ism that never takes tanwīn or a kasrah | غَيْر مُنْصَرِف (ghayr munṣarif), also المَمْنُوع مِنَ الصَّرْف | partly declinable: a muʿrab ism that never takes tanwīn or a kasrah | ARB-201 | nhw-292 |
 | perfection | كَمَال | perfection, completeness | VOCAB | voc-379 |
@@ -330,6 +340,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | rebuke | زَجْر | rebuke — checking someone with a stern word or warning | VOCAB | voc-348 |
 | refraining | كَفّ | refraining, holding back (from — عَنْ) — also, the palm of the hand | VOCAB | voc-294 |
 | reincarnation: after death | Samsara | reincarnation: after death, something like one's soul passes into anot | RELSTD-5B | wrel-295 |
+| related by both al-bukhārī and muslim | مُتَّفَقٌ عَلَيْهِ | related by both al-Bukhārī and Muslim | HDT-201 | arbh-395 |
 | reputation | سُمْعَة | reputation — also, doing good so that people hear of it (beside رِيَاء | VOCAB | voc-315 |
 | resembling a ḥarf in dependence: needing other words to complete the meaning | الشَّبَه الافْتِقَارِيّ | resembling a ḥarf in dependence: needing other words to complete the m | ARB-201 | nhw-212 |
 | resembling a ḥarf in form: being built of fewer than three letters | الشَّبَه الوَضْعِيّ | resembling a ḥarf in form: being built of fewer than three letters | ARB-201 | nhw-213 |
@@ -354,6 +365,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | someone who is unclothed | عَارٍ | someone who is unclothed | VOCAB | voc-052 |
 | someone with no shoes | حَافٍ | someone with no shoes; barefoot | VOCAB | voc-050 |
 | something the prophet ﷺ did as a human being | سُنَّة زَائِدَة (sunnah zāʾidah) | something the Prophet ﷺ did as a human being, rather than as an act of | HDT-201 | qud-204 |
+| soothsaying | كِهَانَة | soothsaying, the craft of a كَاهِن | VOCAB | voc-504 |
 | specific (of an articulation point): the sound hits a particular organ | مُحَقَّق | specific (of an articulation point): the sound hits a particular organ | QRN-HAFS | hafs-063 |
 | speculative | ظَنِّيّ (ẓannī) | speculative — of evidence, short of certain, though it can still be ve | HDT-201 | qud-274 |
 | standing up straight after rukūʿ | القَوْمَة | standing up straight after rukūʿ | HDT-201 | qud-421 |
@@ -384,6 +396,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | the connecting hamzah: pronounced at the start of speech | هَمْزَة الوَصْل (hamzat al-waṣl) | the connecting hamzah: pronounced at the start of speech, silent when  | ARB-201 | srf-345 |
 | the cutting hamzah: the regular hamzah | هَمْزَة القَطْع (hamzat al-qaṭʿ) | the cutting hamzah: the regular hamzah, always pronounced | ARB-201 | srf-346 |
 | the describing word in a التَّوْصِيفِيّ phrase | صِفَة (ṣifah) | the describing word in a التَّوْصِيفِيّ phrase | ARB-201 | nhw-122 |
+| the detailed rulings of fiqh | الفُرُوع | the detailed rulings of fiqh, built on its foundations | VOCAB | voc-511 |
 | the diminutive form | مُصَغَّر (muṣaghghar) | the diminutive form | ARB-201 | nhw-039 |
 | the doer | فَاعِل (fāʿil) | the doer — the second part of a verbal sentence | ARB-201 | nhw-146 |
 | the empty space of the throat and mouth | الجَوْف | the empty space of the throat and mouth | QRN-HAFS | hafs-006 |
@@ -392,6 +405,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | the finest of the acts of obedience | غُرَّة الطَّاعَات (ghurrat al-ṭāʿāt) | the finest of the acts of obedience — a name for the ṣalāh | HDT-201 | arbh-078 |
 | the first premolars | الضَّواحِك | the first premolars — frontupper jaw (the lower mirrors it) | QRN-HAFS | hafs-032 |
 | the first word of an إِضَافَة | مُضَاف (muḍāf) | the first word of an إِضَافَة — the thing attributed | ARB-201 | nhw-126 |
+| the foundations of fiqh: its legal theory | أُصُول الفِقْه | the foundations of fiqh: its legal theory | VOCAB | voc-510 |
 | the front end of the side edge | مُنْتَهَى الحافَة | the front end of the side edge, level with the tip (raʾs) | QRN-HAFS | hafs-028 |
 | the front-middle of the side edge | أَدْنَى الحافَة | the front-middle of the side edge, level with the blade (ṭaraf) | QRN-HAFS | hafs-027 |
 | the future tense | المُسْتَقْبَل (al-mustaqbal) | the future tense | ARB-201 | srf-070 |
@@ -430,7 +444,9 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | the passive participle | اِسْم المَفْعُول (ism al-mafʿūl) | the passive participle — a derived noun for the one the action is done | ARB-201 | srf-167 |
 | the passive voice | مَجْهُول (majhūl) | the passive voice — literally, the one whose doer is unknown | ARB-201 | srf-115 |
 | the past tense | مَاضِي (māḍī) | the past tense | ARB-201 | srf-048 |
+| the people of caprice: sects that follow their whims | أَهْل الأَهْوَاء | the people of caprice: sects that follow their whims | VOCAB | voc-507 |
 | the phrase that separates the opening praise from the body of an address | أَمَّا بَعْدُ (ammā baʿdu) | the phrase that separates the opening praise from the body of an addre | HDT-201 | arb2-001 |
+| the poor companions who lived at the prophet's ﷺ mosque | أَهْل الصُّفَّة | the poor Companions who lived at the Prophet's ﷺ mosque | HDT-201 | arbh-398 |
 | the positive command | الأَمْر (al-amr) | the positive command | ARB-201 | nhw-061 |
 | the pre-palate: the front of the palate | مُقَدَّم الحَنَك | the pre-palate: the front of the palate, just behind the gums | QRN-HAFS | hafs-015 |
 | the predicate | خَبَر (khabar) | the predicate — the second part of a nominal sentence | ARB-201 | nhw-143 |
@@ -445,6 +461,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | the revelation that is not recited | الوَحْي غَيْر المَتْلُوّ (al-waḥy ghayr al-matlū) | the revelation that is not recited — the Ḥadīth | HDT-201 | arb-008 |
 | the revelation that is recited | الوَحْي المَتْلُوّ (al-waḥy al-matlū) | the revelation that is recited — the Qurʾān | HDT-201 | arb-007 |
 | the root of the tongue | جِذْر اللِّسان | the root of the tongue, facing the throat | QRN-HAFS | hafs-019 |
+| the ruling in its original strictness | عَزِيمَة | the ruling in its original strictness — the opposite of a رُخْصَة | VOCAB | voc-501 |
 | the second premolar and first two molars | الطَّواحِن | the second premolar and first two molars — three on each side of each  | QRN-HAFS | hafs-033 |
 | the second word of an إِضَافَة | مُضَاف إِلَيْهِ (muḍāf ilayhi) | the second word of an إِضَافَة — the one attributed to, which in some  | ARB-201 | nhw-127 |
 | the separation of speech | فَصْل الخِطَاب (faṣl al-khiṭāb) | the separation of speech — the function performed by أَمَّا بَعْدُ | HDT-201 | arb2-002 |
@@ -460,6 +477,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | the tongue | اللِّسان | the tongue | QRN-HAFS | hafs-059 |
 | the tool of exclusivity | أَدَاة الحَصْر (adāt al-ḥaṣr) | the tool of exclusivity — إِنَّمَا | HDT-201 | arbh-027 |
 | the top of the throat (the part nearest the mouth) | أَدْنَى الحَلْق | the top of the throat (the part nearest the mouth), level with the roo | QRN-HAFS | hafs-011 |
+| the truthful | الصَّادِقُ المَصْدُوقُ | the truthful, the one believed — said of the Prophet ﷺ | HDT-201 | arbh-400 |
 | the upper palate | الحَنَك الأَعْلَى | the upper palate | QRN-HAFS | hafs-058 |
 | the uvula | اللَّهاة | the uvula | QRN-HAFS | hafs-018 |
 | the very tip of the tongue | رَأْس اللِّسان | the very tip of the tongue | QRN-HAFS | hafs-023 |
@@ -507,6 +525,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | to command | أَمَرَ | to command, to order (someone to do — بِ) | VOCAB | voc-464 |
 | to compel | أَكْرَهَ | to compel, to force | VOCAB | voc-074 |
 | to compete | تَطَاوَلَ | to compete | VOCAB | voc-040 |
+| to complete | أَكْمَلَ | to complete, to perfect | VOCAB | voc-509 |
 | to concern | عَنَى | to concern, to matter to (someone) — also, to mean | VOCAB | voc-375 |
 | to connect | أَسْنَدَ | to connect | VOCAB | voc-034 |
 | to convey | أَدَّى | to convey, to deliver | VOCAB | voc-025 |
@@ -603,6 +622,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | towards | إِلَى | towards, up to — a حَرْف جَرّ | ARB-201 | nhw-096 |
 | tranquility | طُمَأْنِينَة | tranquility, peace of mind | VOCAB | voc-270 |
 | transgression | فِسْق | transgression — leaving the obedience of Allah; technically, committin | VOCAB | voc-309 |
+| true dawn (the second dawn) | الفَجْر الصَّادِق | true dawn (the second dawn) | HDT-201 | qud-431 |
 | ugh! | أُفّ | ugh! — a sound of pain or annoyance: فَلَا تَقُلْ لَهُمَا أُفٍّ (17:23 | ARB-201 | nhw-254 |
 | under | تَحْتَ | under, below — a directional ẓarf | ARB-201 | nhw-278 |
 | undoubtedly | لَا جَرَمَ | undoubtedly, inevitably — a fixed expression, usually followed by أَنَ | VOCAB | voc-207 |

@@ -3,7 +3,7 @@
  "topic": "wrel",
  "session": "sep24",
  "source": "World Religions II — lecture and readings, 2026-09-24",
- "expected_count": 355,
+ "expected_count": 356,
  "cards": [
   {
    "type": "basic",
@@ -71,7 +71,7 @@
    "tier": 1,
    "id": "wrel-006",
    "text": "The instructor's criteria for religion (1–4): {{c1::a god, gods, or God}}; {{c2::a place of worship}}; {{c3::a holy book or scripture}}; {{c4::a leader, leaders, or specialists}}",
-   "extra": "Eleven in total.",
+   "extra": "",
    "tags": [
     "wrel",
     "lecture",
@@ -84,7 +84,7 @@
    "tier": 1,
    "id": "wrel-007",
    "text": "The instructor's criteria for religion (5–8): {{c1::a founder}}; {{c2::actions}}; {{c3::belief}}; {{c4::faith}}",
-   "extra": "Eleven in total.",
+   "extra": "",
    "tags": [
     "wrel",
     "lecture",
@@ -97,7 +97,7 @@
    "tier": 1,
    "id": "wrel-008",
    "text": "The instructor's criteria for religion (9–11): {{c1::vows}}; {{c2::exclusivity}}; {{c3::institutional acceptance — do other people think it is a religion?}}",
-   "extra": "Eleven in total.",
+   "extra": "",
    "tags": [
     "wrel",
     "lecture",
@@ -1702,7 +1702,7 @@
    "tier": 1,
    "id": "wrel-127",
    "text": "Confucius's ethics held that society should be ruled by {{c1::a meritocracy of educated men}}; that all people have {{c2::the capacity for self-cultivation}}; and that society is {{c3::fundamentally unequal}}, bound by {{c4::reciprocal relationships}}",
-   "extra": "In those relationships, superiors are to be benevolent and subordinates are to obey.",
+   "extra": "",
    "tags": [
     "wrel",
     "lecture",
@@ -1716,7 +1716,7 @@
    "tier": 1,
    "id": "wrel-128",
    "text": "The case that Confucianism is not a religion: Confucius is {{c1::not a god or a divine force}}; you needn't {{c2::pray, go to a temple, or read a specific book}}; you needn't {{c3::worship anything or believe Confucius was a god}}; and you can {{c4::practise it as a philosophy}}",
-   "extra": "From a western perspective this “no” is the most common answer.",
+   "extra": "",
    "tags": [
     "wrel",
     "lecture",
@@ -2120,7 +2120,7 @@
    "tier": 1,
    "id": "wrel-156",
    "text": "Mengzi on the execution of King Zhou: one who violates benevolence is {{c1::a thief}}; one who violates righteousness is {{c2::a mutilator}}; such a person is {{c3::a mere fellow}} — “I have heard of the execution of the fellow Zhou, but not of the killing of one's ruler”",
-   "extra": "The point: a ruler who doesn't act properly is no longer a legitimate ruler.",
+   "extra": "",
    "tags": [
     "wrel",
     "reading",
@@ -2149,7 +2149,7 @@
    "tier": 1,
    "id": "wrel-158",
    "text": "Mengzi's four sprouts (2A6): compassion is the sprout of {{c1::benevolence}}; disdain is the sprout of {{c2::righteousness}}; deference is the sprout of {{c3::propriety}}; approval and disapproval is the sprout of {{c4::wisdom}}",
-   "extra": "Your notes list three; the second, disdain (shame at wrongdoing), is from the text.",
+   "extra": "",
    "tags": [
     "wrel",
     "reading",
@@ -2644,8 +2644,8 @@
   },
   {
    "type": "cloze",
-   "text": "Kongzi, in one of his only recorded sayings about women: “Women and servants are {{c1::most difficult to nurture}}. If one is close to them, {{c2::they lose their reserve}}, while if one is distant, {{c3::they feel resentful}}.”",
-   "extra": "Analects 17.25",
+   "text": "Kongzi, in one of his only recorded sayings about women (Analects 17.25): “Women and servants are {{c1::most difficult to nurture}}. If one is close to them, {{c2::they lose their reserve}}, while if one is distant, {{c3::they feel resentful}}.”",
+   "extra": "",
    "tags": [
     "wrel",
     "lecture",
@@ -2768,7 +2768,7 @@
   {
    "type": "cloze",
    "text": "The five relationships Neo-Confucianism made the foundation of a well-ordered society: four hierarchical — {{c1::father–son}}, {{c2::lord–servant}}, {{c3::husband–wife}} and {{c4::older brother–younger brother}} — and one equal, friend–friend",
-   "extra": "The list goes back to Mengzi (3A4).",
+   "extra": "",
    "tags": [
     "wrel",
     "lecture",
@@ -3080,8 +3080,8 @@
   },
   {
    "type": "cloze",
-   "text": "The Daodejing: revering important people leads to {{c1::strife}}; revering material possessions leads to {{c2::theft}}",
-   "extra": "Chapter 3",
+   "text": "The Daodejing (ch. 3): revering important people leads to {{c1::strife}}; revering material possessions leads to {{c2::theft}}",
+   "extra": "",
    "tags": [
     "wrel",
     "reading",
@@ -3136,8 +3136,8 @@
   },
   {
    "type": "cloze",
-   "text": "The Daodejing on where the good lies: “In a residence, the good lies in {{c1::location}}. In hearts, the good lies in {{c1::depth}}. In interactions with others, the good lies in {{c2::benevolence}}. In words, the good lies in {{c2::trustworthiness}}. In government, the good lies in {{c3::orderliness}}. In carrying out one's business, the good lies in {{c3::ability}}. In actions, the good lies in {{c4::timeliness}}. Only by {{c4::avoiding contention}} can one avoid blame.”",
-   "extra": "Chapter 8",
+   "text": "The Daodejing (ch. 8) on where the good lies: “In a residence, the good lies in {{c1::location}}. In hearts, the good lies in {{c1::depth}}. In interactions with others, the good lies in {{c2::benevolence}}. In words, the good lies in {{c2::trustworthiness}}. In government, the good lies in {{c3::orderliness}}. In carrying out one's business, the good lies in {{c3::ability}}. In actions, the good lies in {{c4::timeliness}}. Only by {{c4::avoiding contention}} can one avoid blame.”",
+   "extra": "",
    "tags": [
     "wrel",
     "reading",
@@ -3493,8 +3493,8 @@
   },
   {
    "type": "cloze",
-   "text": "The Daodejing: “Know {{c1::contentment}} and avoid disgrace; know {{c2::when to stop}} and avoid danger; and you will {{c3::long endure}}”",
-   "extra": "Chapter 44",
+   "text": "The Daodejing (ch. 44): “Know {{c1::contentment}} and avoid disgrace; know {{c2::when to stop}} and avoid danger; and you will {{c3::long endure}}”",
+   "extra": "",
    "tags": [
     "wrel",
     "reading",
@@ -3621,8 +3621,8 @@
   },
   {
    "type": "cloze",
-   "text": "The Daodejing's ideal people {{c1::use no labour-saving tools, ships or carts}}, {{c2::keep track with knots instead of writing}} and {{c3::don't travel}} — yet {{c4::their food is savoury, their clothes fine, their houses comfortable and their lives happy}}",
-   "extra": "Chapter 80",
+   "text": "The Daodejing's ideal people (ch. 80) {{c1::use no labour-saving tools, ships or carts}}, {{c2::keep track with knots instead of writing}} and {{c3::don't travel}} — yet {{c4::their food is savoury, their clothes fine, their houses comfortable and their lives happy}}",
+   "extra": "",
    "tags": [
     "wrel",
     "reading",
@@ -3895,8 +3895,8 @@
   },
   {
    "type": "cloze",
-   "text": "The lecture's illustration of wuwei, from the Daodejing: “Everyone knows that when the beautiful strives to be beautiful, {{c1::it is repulsive}}. Everyone knows that when good strives to be good, {{c2::it is no good}}.”",
-   "extra": "Chapter 2. Self-conscious striving to excel at something good is counterproductive.",
+   "text": "The lecture's illustration of wuwei, from the Daodejing (ch. 2): “Everyone knows that when the beautiful strives to be beautiful, {{c1::it is repulsive}}. Everyone knows that when good strives to be good, {{c2::it is no good}}.”",
+   "extra": "",
    "tags": [
     "wrel",
     "lecture",
@@ -4233,7 +4233,7 @@
    "tier": 1,
    "id": "wrel-299",
    "text": "The Eightfold Path: right {{c1::view}}, right {{c2::intention}}, right {{c3::speech}}, right {{c4::action}}, right {{c5::livelihood}}, right {{c6::effort}}, right {{c7::mindfulness}} and right {{c8::concentration}}",
-   "extra": "Right intention is also translated right thought. Right concentration is meditation.",
+   "extra": "",
    "tags": [
     "wrel",
     "lecture",
@@ -5054,6 +5054,21 @@
    "type": "basic",
    "front": "What role do holidays and festivals play in religion?",
    "back": "They are among the most common ways people connect to religious traditions"
+  },
+  {
+   "type": "basic",
+   "front": "In the Eightfold Path, what is right intention also translated as?",
+   "back": "Right thought.",
+   "tier": 1,
+   "tags": [
+    "wrel",
+    "lecture",
+    "buddhism",
+    "spine"
+   ],
+   "session": "oct27",
+   "source": "World Religions II — lecture, 2026-10-27",
+   "id": "wrel-356"
   }
  ]
 }
