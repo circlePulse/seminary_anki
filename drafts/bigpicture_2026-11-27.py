@@ -238,7 +238,7 @@ TITLE = {"quduri": "Qudūrī", "arbaeen_ahadith": "Arbaʿīn: the ḥadīth", "a
          "riyad": "Riyāḍ al-Ṣāliḥīn", "hafs": "Ḥafṣ ijāzah", "wrel": "World Religions II", "pyth": "Python",
          "vocab": "Vocabulary"}
 L = ["# Draft — big-picture cards for the other decks (2026-11-27)", "",
-     "Status: **awaiting approval.** Nothing is built yet.", "",
+     "Status: **approved by the user and built on 2026-11-27.**", "",
      f"**{len(NEW)} notes, {sum(cards(c) for _, c, *_ in NEW)} review cards**, in every deck except Ṣarf and Tasheel "
      "(which have theirs) and the four-card ammā baʿdu deck (nothing there to map).", "",
      "They work like the Ṣarf and Tasheel ones: a map puts a whole structure on one card and hides one piece per card; "

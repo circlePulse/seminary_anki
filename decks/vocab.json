@@ -7384,7 +7384,33 @@
    "session": "oct28",
    "source": "Vocabulary list supplied 2026-10-28",
    "id": "voc-518"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Your verbs in the abwāb of family one. Which bāb is each pair from?</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">bāb</th><th style=\"padding: 6px 8px\">your verbs</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::<bdi>ضَرَبَ يَضْرِبُ</bdi>}}</th><td style=\"padding: 6px 8px\"><bdi>عَصَمَ يَعْصِمُ</bdi><br><bdi>قَصَدَ يَقْصِدُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c2::<bdi>كَرُمَ يَكْرُمُ</bdi>}}</th><td style=\"padding: 6px 8px\"><bdi>كَثُرَ يَكْثُرُ</bdi><br><bdi>فَقُهَ يَفْقُهُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c3::<bdi>فَتَحَ يَفْتَحُ</bdi>}}</th><td style=\"padding: 6px 8px\"><bdi>بَعَثَ يَبْعَثُ</bdi><br><bdi>صَدَعَ يَصْدَعُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c4::<bdi>نَصَرَ يَنْصُرُ</bdi>}}</th><td style=\"padding: 6px 8px\"><bdi>بَسَطَ يَبْسُطُ</bdi><br><bdi>بَلَغَ يَبْلُغُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c5::<bdi>سَمِعَ يَسْمَعُ</bdi>}}</th><td style=\"padding: 6px 8px\"><bdi>شَهِدَ يَشْهَدُ</bdi><br><bdi>قَلِقَ يَقْلَقُ</bdi></td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Vocabulary › Big picture",
+   "tags": [
+    "vocab",
+    "vocab-overview"
+   ],
+   "id": "voc-519"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Your verbs in the mazīd abwāb. Which bāb is each from?</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">bāb</th><th style=\"padding: 6px 8px\">your verbs</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::<bdi>بَاب الاِسْتِفْعَال</bdi> (X)}}</th><td style=\"padding: 6px 8px\"><bdi>اِسْتَحَقَّ يَسْتَحِقُّ</bdi><br><bdi>اِسْتَقَامَ يَسْتَقِيمُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c2::<bdi>بَاب التَّفْعِيل</bdi> (II)}}</th><td style=\"padding: 6px 8px\"><bdi>صَلَّى يُصَلِّي</bdi><br><bdi>سَلَّمَ يُسَلِّمُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c3::<bdi>بَاب الاِفْتِعَال</bdi> (VIII)}}</th><td style=\"padding: 6px 8px\"><bdi>اِعْتَمَدَ يَعْتَمِدُ</bdi><br><bdi>اِخْتَارَ يَخْتَارُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c4::<bdi>بَاب الإِفْعَال</bdi> (IV)}}</th><td style=\"padding: 6px 8px\"><bdi>أَعَدَّ يُعِدُّ</bdi><br><bdi>أَكْرَهَ يُكْرِهُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c5::<bdi>بَاب التَّفَعُّل</bdi> (V)}}</th><td style=\"padding: 6px 8px\"><bdi>تَحَمَّلَ يَتَحَمَّلُ</bdi><br><bdi>تَقَدَّمَ يَتَقَدَّمُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c6::<bdi>بَاب المُفَاعَلَة</bdi> (III)}}</th><td style=\"padding: 6px 8px\"><bdi>عَامَلَ يُعَامِلُ</bdi><br><bdi>قَارَبَ يُقَارِبُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c7::<bdi>بَاب الاِنْفِعَال</bdi> (VII)}}</th><td style=\"padding: 6px 8px\"><bdi>اِنْقَضَى يَنْقَضِي</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c8::<bdi>بَاب التَّفَاعُل</bdi> (VI)}}</th><td style=\"padding: 6px 8px\"><bdi>تَطَاوَلَ يَتَطَاوَلُ</bdi></td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Vocabulary › Big picture",
+   "tags": [
+    "vocab",
+    "vocab-overview"
+   ],
+   "id": "voc-520"
   }
  ],
- "expected_count": 518
+ "expected_count": 520
 }

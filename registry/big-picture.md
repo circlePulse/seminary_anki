@@ -13,8 +13,8 @@ So these are standing notes, not one-off cards. Each time a batch is carded:
 3. **List the changes in the draft** under "Big-picture updates", and **update this file** in the same commit.
 
 The conventions and the HTML helpers are in `skill/scripts/maps.py`; the reasoning is in
-`skill/references/card-design.md` §7. Courses not listed below have no big-picture cards yet: propose a first set
-with that course's next batch.
+`skill/references/card-design.md` §7. Every deck has big-picture cards (Ṣarf and Tasheel since the rebuild, the rest
+since `drafts/bigpicture_2026-11-27.py`). A new course gets its first set with its first batch.
 
 ## Ṣarf (`sarf2`)
 
@@ -44,3 +44,62 @@ with that course's next batch.
 | nhw-345 | map (table) | How a muʿrab ism's ending carries its state | The remaining categories in table 2.11 (p. 79), once the user sends it |
 | nhw-346 | take-apart | The word القَاضِي in مَرَرْتُ بِالقَاضِي (I passed by the judge) | Stable |
 | nhw-347 | take-apart | The word أَحْمَدَ in مَرَرْتُ بِأَحْمَدَ (I passed by Aḥmad) | Stable |
+
+## Qudūrī (`quduri`)
+
+| id | kind | what it shows | grows with |
+|---|---|---|---|
+| qud-433 | map (tree) | Fiqh's three categories, and the books of al-Qudūrī taught so far | A branch for each new book (kitāb) |
+| qud-434 | map (tree) | Ṭahārah, and what removes each impurity: wuḍūʾ, footgear, ghusl, tayammum, ṭahūr water | New lines only if more purity rulings are taught |
+| qud-435 | map (table) | The acts of prayer by level: shurūṭ, arkān, wājib, sunnah | Better examples as the description of prayer goes on |
+| qud-436 | link | The taḥrīmah is in both the shurūṭ and the arkān lists | Stable |
+| qud-437 | link | Kitāb al-ṭahārah serves the prayer's first condition | Stable |
+
+## Arbaʿīn (`arbaeen_ahadith`, `arbaeen`)
+
+| id | kind | what it shows | grows with |
+|---|---|---|---|
+| arbh-402 | map (table) | Ḥadīth 1–10 by narrator and subject | Complete |
+| arbh-403 | map (table) | Ḥadīth 11 onward by narrator and subject | A row for each new ḥadīth up to 20, then a new table for 21–30 |
+| arbh-404 | map (list) | Ḥadīth Jibrīl's four questions, tied to Ḥadīth 3 | A line when a later ḥadīth details another part |
+| arbh-405 | link | Ḥadīth 11 and Ḥadīth 6 both say to keep away from what is doubtful | Stable |
+| arb-070 | map (table) | The history of ḥadīth, from the Companions' ṣaḥīfahs to al-Nawawī | Stable |
+
+## Riyāḍ al-Ṣāliḥīn (`riyad`)
+
+| id | kind | what it shows | grows with |
+|---|---|---|---|
+| riyad-049 | map (table) | The chapters in order, and which ḥadīth were memorised from each | A row for each new chapter |
+
+## Ḥafṣ (`hafs`)
+
+| id | kind | what it shows | grows with |
+|---|---|---|---|
+| hafs-076 | map (list) | The four articulation areas and their parts | The letters of each area as they are taught |
+| hafs-077 | map (table) | What produces a sākin letter, a voweled letter and a madd letter, and which has an approximate point | Stable |
+| hafs-078 | map (table) | The three madd letters side by side: the vowel before, the tongue, the jaw and lips | Stable |
+
+## World Religions II (`wrel`)
+
+| id | kind | what it shows | grows with |
+|---|---|---|---|
+| wrel-357 | link | Every major East Asian tradition fails the "exclusivity" criterion | Stable |
+| wrel-358 | map (table) | The traditions at a glance: founder and text | A row for each tradition the course adds |
+| wrel-359 | map (table) | Mengzi, Gaozi, Xunzi and Zhu Xi on human nature | A row for any other thinker on the question |
+| wrel-360 | map (list) | Buddhism: shared beliefs, the truths and the path, the branches | Schools as they are taught |
+
+## Python (`pyth`)
+
+| id | kind | what it shows | grows with |
+|---|---|---|---|
+| pyth-294 | map (list) | The five built-in collections compared | A line for any new collection type |
+| pyth-295 | map (list) | Socket, then HTTP, then a web API | A layer for anything new in networking |
+| pyth-296 | map (list) | Module, statement, expression, object | Stable |
+
+## Vocabulary (`vocab`)
+
+| id | kind | what it shows | grows with |
+|---|---|---|---|
+| voc-519 | link (table) | The user's own verbs sorted into Ṣarf's six abwāb (rows out of the usual order on purpose) | A row for ḥasiba yaḥsibu once a vocab verb from it appears |
+| voc-520 | link (table) | The user's own verbs sorted into the mazīd abwāb (rows out of order on purpose) | Clearer examples as the lists grow |
+

@@ -5,7 +5,7 @@
   "arbaeen": {
    "course": "HDT-201",
    "topic": "arbaeen-intro",
-   "count": 69,
+   "count": 74,
    "ids": [
     "arb-001",
     "arb-002",
@@ -75,7 +75,12 @@
     "arb-066",
     "arb-067",
     "arb-068",
-    "arb-069"
+    "arb-069",
+    "arb2-001",
+    "arb2-002",
+    "arb2-003",
+    "arb2-004",
+    "arb-070"
    ],
    "fp": {
     "arb-001": "323407b69244",
@@ -146,30 +151,18 @@
     "arb-066": "f803fb2ee9f5",
     "arb-067": "b88754880c34",
     "arb-068": "d96e48f8fcb0",
-    "arb-069": "d8b05d7c1400"
-   }
-  },
-  "arbaeen2": {
-   "course": "HDT-201",
-   "topic": "arbaeen-ammabadu",
-   "count": 4,
-   "ids": [
-    "arb2-001",
-    "arb2-002",
-    "arb2-003",
-    "arb2-004"
-   ],
-   "fp": {
+    "arb-069": "d8b05d7c1400",
     "arb2-001": "85d935bc7897",
     "arb2-002": "285ff7896444",
     "arb2-003": "3ddbb91fff39",
-    "arb2-004": "c67d2a4f9454"
+    "arb2-004": "c67d2a4f9454",
+    "arb-070": "e2afb2139803"
    }
   },
   "arbaeen_ahadith": {
    "course": "HDT-201",
    "topic": "arbaeen-ahadith",
-   "count": 401,
+   "count": 405,
    "ids": [
     "arbh-001",
     "arbh-002",
@@ -571,7 +564,11 @@
     "arbh-398",
     "arbh-399",
     "arbh-400",
-    "arbh-401"
+    "arbh-401",
+    "arbh-402",
+    "arbh-403",
+    "arbh-404",
+    "arbh-405"
    ],
    "fp": {
     "arbh-001": "ca1429b96863",
@@ -974,13 +971,17 @@
     "arbh-398": "cb3bf0d6af05",
     "arbh-399": "d181bd237862",
     "arbh-400": "7d8b6eb267ee",
-    "arbh-401": "514be43b12e5"
+    "arbh-401": "514be43b12e5",
+    "arbh-402": "b7e7deb2cb11",
+    "arbh-403": "eec2c8242891",
+    "arbh-404": "66f0148d1014",
+    "arbh-405": "b92dbe8ba738"
    }
   },
   "hafs": {
    "course": "QRN-HAFS",
    "topic": "hafs",
-   "count": 75,
+   "count": 78,
    "ids": [
     "hafs-001",
     "hafs-002",
@@ -1056,7 +1057,10 @@
     "hafs-072",
     "hafs-073",
     "hafs-074",
-    "hafs-075"
+    "hafs-075",
+    "hafs-076",
+    "hafs-077",
+    "hafs-078"
    ],
    "fp": {
     "hafs-001": "c15d148a58dc",
@@ -1133,7 +1137,10 @@
     "hafs-072": "7fd5b0e95639",
     "hafs-073": "bc862c315afb",
     "hafs-074": "3939648b8daa",
-    "hafs-075": "2ca5bbd0d369"
+    "hafs-075": "2ca5bbd0d369",
+    "hafs-076": "e607314e7b81",
+    "hafs-077": "e2c2693c1bde",
+    "hafs-078": "24ee47d239b6"
    }
   },
   "nahw2": {
@@ -1842,7 +1849,7 @@
   "pyth": {
    "course": "ICS-H32",
    "topic": "pyth",
-   "count": 293,
+   "count": 296,
    "ids": [
     "pyth-001",
     "pyth-002",
@@ -2136,7 +2143,10 @@
     "pyth-290",
     "pyth-291",
     "pyth-292",
-    "pyth-293"
+    "pyth-293",
+    "pyth-294",
+    "pyth-295",
+    "pyth-296"
    ],
    "fp": {
     "pyth-001": "8f08a31aebc6",
@@ -2431,13 +2441,16 @@
     "pyth-290": "5fcd9ce28c8d",
     "pyth-291": "71efbe0267c7",
     "pyth-292": "0256276d2a15",
-    "pyth-293": "821bb14ec323"
+    "pyth-293": "821bb14ec323",
+    "pyth-294": "a0884d147d4e",
+    "pyth-295": "51b7af9fc529",
+    "pyth-296": "857fc687a8fa"
    }
   },
   "quduri": {
    "course": "HDT-201",
    "topic": "quduri",
-   "count": 432,
+   "count": 437,
    "ids": [
     "qud-001",
     "qud-002",
@@ -2870,7 +2883,12 @@
     "qud-429",
     "qud-430",
     "qud-431",
-    "qud-432"
+    "qud-432",
+    "qud-433",
+    "qud-434",
+    "qud-435",
+    "qud-436",
+    "qud-437"
    ],
    "fp": {
     "qud-001": "5b59ac26cdf8",
@@ -3304,13 +3322,18 @@
     "qud-429": "3fc930a3c462",
     "qud-430": "cd7f1f8c1770",
     "qud-431": "a0adfd08cbae",
-    "qud-432": "358e4e69321e"
+    "qud-432": "358e4e69321e",
+    "qud-433": "5c62fe1db40d",
+    "qud-434": "2bfc4a0bd14f",
+    "qud-435": "16a0502fa5e3",
+    "qud-436": "2c509b90a0a3",
+    "qud-437": "b258bab5974d"
    }
   },
   "riyad": {
    "course": "HDT-202",
    "topic": "riyad-intro",
-   "count": 48,
+   "count": 49,
    "ids": [
     "riyad-001",
     "riyad-002",
@@ -3359,7 +3382,8 @@
     "riyad-045",
     "riyad-046",
     "riyad-047",
-    "riyad-048"
+    "riyad-048",
+    "riyad-049"
    ],
    "fp": {
     "riyad-001": "08e8142b3fa4",
@@ -3409,7 +3433,8 @@
     "riyad-045": "e88818240b70",
     "riyad-046": "b6ed4267a567",
     "riyad-047": "ca4f0c1eb8bd",
-    "riyad-048": "a148b5f250fb"
+    "riyad-048": "a148b5f250fb",
+    "riyad-049": "60329014788f"
    }
   },
   "sarf2": {
@@ -4166,7 +4191,7 @@
   "vocab": {
    "course": "VOCAB",
    "topic": "verbs-01",
-   "count": 518,
+   "count": 520,
    "ids": [
     "voc-001",
     "voc-002",
@@ -4685,7 +4710,9 @@
     "voc-515",
     "voc-516",
     "voc-517",
-    "voc-518"
+    "voc-518",
+    "voc-519",
+    "voc-520"
    ],
    "fp": {
     "voc-001": "4b725ff038f0",
@@ -5205,13 +5232,15 @@
     "voc-515": "9ff28a7e16a0",
     "voc-516": "2d159992a3e8",
     "voc-517": "78315b37570f",
-    "voc-518": "6801f229149b"
+    "voc-518": "6801f229149b",
+    "voc-519": "a56f75f6441f",
+    "voc-520": "09394fda2b3f"
    }
   },
   "wrel": {
    "course": "RELSTD-5B",
    "topic": "wrel",
-   "count": 356,
+   "count": 360,
    "ids": [
     "wrel-001",
     "wrel-002",
@@ -5568,7 +5597,11 @@
     "wrel-353",
     "wrel-354",
     "wrel-355",
-    "wrel-356"
+    "wrel-356",
+    "wrel-357",
+    "wrel-358",
+    "wrel-359",
+    "wrel-360"
    ],
    "fp": {
     "wrel-001": "b694bfedefbf",
@@ -5926,7 +5959,11 @@
     "wrel-353": "7da484b40b8a",
     "wrel-354": "788bdf679dd6",
     "wrel-355": "01573cfab585",
-    "wrel-356": "04be0f4e9250"
+    "wrel-356": "04be0f4e9250",
+    "wrel-357": "5c3e8791ce8a",
+    "wrel-358": "0e4051af7923",
+    "wrel-359": "a777a65a515a",
+    "wrel-360": "5f249283cce3"
    }
   },
   "nahw": {

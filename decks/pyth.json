@@ -3,7 +3,7 @@
  "topic": "pyth",
  "session": "sep24",
  "source": "ICS H32 — lecture notes to 2026-09-24",
- "expected_count": 293,
+ "expected_count": 296,
  "cards": [
   {
    "type": "basic",
@@ -3857,6 +3857,45 @@
    "type": "basic",
    "front": "In the course's playgrounds and projects, where does pip install a package?",
    "back": "Into their virtual environment, which is already set up"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Python's built-in collections:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::<code>str</code>}}: characters · can't change · in order · repeats allowed</li><li>{{c2::<code>tuple</code>}}: values of any type · can't change · in order · repeats allowed</li><li>{{c3::<code>list</code>}}: values of any type · can change · in order · repeats allowed</li><li>{{c4::<code>set</code>}}: values · can change · no order: only membership matters · no repeats</li><li>{{c5::<code>dict</code>}}: keys mapped to values · can change · kept in insertion order · no repeated keys</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Python › Big picture",
+   "tags": [
+    "pyth",
+    "pyth-overview"
+   ],
+   "id": "pyth-294"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>How a program talks to the web, layer by layer:</div><ul style=\"padding-left: 1.3em\"><li>a {{c1::socket}}: one end of a connection, provided by the operating system</li><li>{{c2::HTTP}}: the protocol spoken over that connection to fetch documents: a request (verb, path, headers), then a response (status code, headers, body)</li><li>a web {{c3::API}}: a way for programs to ask a server questions over HTTP and get data back</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Python › Big picture",
+   "tags": [
+    "pyth",
+    "pyth-overview"
+   ],
+   "id": "pyth-295"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>How a Python program is built:</div><ul style=\"padding-left: 1.3em\"><li>a program is one or more {{c1::modules}}: files of Python code<ul style=\"display: block; padding-left: 1.1em\"><li>a module is a series of {{c2::statements}}, which work by side effect: defining functions and classes, assigning, looping<ul style=\"display: block; padding-left: 1.1em\"><li>statements contain {{c3::expressions}}, each of which evaluates to a value<ul style=\"display: block; padding-left: 1.1em\"><li>every value is an {{c4::object}}, which has a type and an ID</li></ul></li></ul></li></ul></li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Python › Big picture",
+   "tags": [
+    "pyth",
+    "pyth-overview"
+   ],
+   "id": "pyth-296"
   }
  ]
 }

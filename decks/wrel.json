@@ -3,7 +3,7 @@
  "topic": "wrel",
  "session": "sep24",
  "source": "World Religions II — lecture and readings, 2026-09-24",
- "expected_count": 356,
+ "expected_count": 360,
  "cards": [
   {
    "type": "basic",
@@ -5069,6 +5069,58 @@
    "session": "oct27",
    "source": "World Religions II — lecture, 2026-10-27",
    "id": "wrel-356"
+  },
+  {
+   "type": "basic",
+   "front": "Which of the instructor's criteria for a religion does every major East Asian tradition fail?",
+   "back": "Exclusivity: they are inclusive",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "World Religions › Big picture",
+   "tags": [
+    "wrel",
+    "wrel-overview"
+   ],
+   "id": "wrel-357"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The traditions at a glance:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">founder</th><th style=\"padding: 6px 8px\">text</th></tr><tr><th style=\"padding: 6px 8px\">Confucianism<br>around 500 BCE</th><td style=\"padding: 6px 8px\">{{c1::Kongzi}}</td><td style=\"padding: 6px 8px\">{{c2::the Analects}}</td></tr><tr><th style=\"padding: 6px 8px\">Daoism<br>6th century BCE</th><td style=\"padding: 6px 8px\">{{c3::Laozi, by tradition}}</td><td style=\"padding: 6px 8px\">{{c4::the Daodejing}}</td></tr><tr><th style=\"padding: 6px 8px\">Buddhism<br>6th or 5th century BCE</th><td style=\"padding: 6px 8px\">{{c5::Siddhārtha Gautama}}</td><td style=\"padding: 6px 8px\">the Lotus Sutra, for some schools</td></tr><tr><th style=\"padding: 6px 8px\">Shinto<br>no founding date</th><td style=\"padding: 6px 8px\">none</td><td style=\"padding: 6px 8px\">no major sacred text</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "World Religions › Big picture",
+   "tags": [
+    "wrel",
+    "wrel-overview"
+   ],
+   "id": "wrel-358"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Human nature, in Confucian thought:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">human nature is …</th></tr><tr><th style=\"padding: 6px 8px\">Mengzi (4th century BCE)</th><td style=\"padding: 6px 8px\">{{c1::good: all humans have the potential, in the four sprouts}}</td></tr><tr><th style=\"padding: 6px 8px\">Gaozi, his opponent</th><td style=\"padding: 6px 8px\">{{c2::neutral, like water that flows wherever it is led}}</td></tr><tr><th style=\"padding: 6px 8px\">Xunzi (before 221 BCE)</th><td style=\"padding: 6px 8px\">{{c3::bad: there is no inborn guide, so people need ritual}}</td></tr><tr><th style=\"padding: 6px 8px\">Zhu Xi (1130–1200 CE)</th><td style=\"padding: 6px 8px\">{{c4::good, as Mengzi said: it is principle (li), and evil comes from qi}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "World Religions › Big picture",
+   "tags": [
+    "wrel",
+    "wrel-overview"
+   ],
+   "id": "wrel-359"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Buddhism:</div><ul style=\"padding-left: 1.3em\"><li>shared by every branch: samsara, karma and nirvana</li><li>the Four Noble Truths: life is suffering; its origin is desire; its cessation is achievable; and the way to it is {{c1::the Eightfold Path}}</li><li>two main branches: {{c2::Theravāda and Mahāyāna}}<ul style=\"display: block; padding-left: 1.1em\"><li>in Mahāyāna, the schools built on the Lotus Sutra: {{c3::Tiantai, Tendai and Nichiren}}</li></ul></li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "World Religions › Big picture",
+   "tags": [
+    "wrel",
+    "wrel-overview"
+   ],
+   "id": "wrel-360"
   }
  ]
 }

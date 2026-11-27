@@ -3,7 +3,7 @@
  "topic": "hafs",
  "session": "nov17",
  "source": "Ḥafṣ ijāzah — class notes to 2026-11-17",
- "expected_count": 75,
+ "expected_count": 78,
  "cards": [
   {
    "type": "basic",
@@ -1000,6 +1000,45 @@
    "id": "hafs-075",
    "session": "nov17",
    "source": "Ḥafṣ ijāzah — class notes to 2026-11-17"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The four articulation areas, after Ayman Suwayd:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::<bdi>الجَوْف</bdi>}}: where the madd letters come from</li><li>{{c2::<bdi>الحَلْق</bdi>}}: in three parts: top, middle and bottom</li><li>{{c3::<bdi>الفَم</bdi>}}: in four parts:<ul style=\"display: block; padding-left: 1.1em\"><li>the upper palate</li><li>the tongue</li><li>the teeth</li><li>the lips</li></ul></li><li>{{c4::<bdi>الخَيْشُوم</bdi>}}: the nasal cavity</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Ḥafṣ › Big picture",
+   "tags": [
+    "hafs",
+    "hafs-overview"
+   ],
+   "id": "hafs-076"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>What produces each kind of letter:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">produced by</th><th style=\"padding: 6px 8px\">its articulation point</th></tr><tr><th style=\"padding: 6px 8px\">a sākin letter</th><td style=\"padding: 6px 8px\">{{c1::a collision (qarʿ) of two parts of the speech organs}}</td><td style=\"padding: 6px 8px\">specific (muḥaqqaq)</td></tr><tr><th style=\"padding: 6px 8px\">a letter with a vowel</th><td style=\"padding: 6px 8px\">{{c2::two parts of the speech organs separating (qalʿ)}}</td><td style=\"padding: 6px 8px\">specific (muḥaqqaq)</td></tr><tr><th style=\"padding: 6px 8px\">a madd letter</th><td style=\"padding: 6px 8px\">{{c3::the vocal cords vibrating, the sound shaped by the mouth}}</td><td style=\"padding: 6px 8px\">{{c4::approximate (muqaddar): the sound hits no particular organ}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Ḥafṣ › Big picture",
+   "tags": [
+    "hafs",
+    "hafs-overview"
+   ],
+   "id": "hafs-077"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The three madd letters:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">after</th><th style=\"padding: 6px 8px\">the tongue</th><th style=\"padding: 6px 8px\">the jaw and lips</th></tr><tr><th style=\"padding: 6px 8px\"><bdi>ا</bdi></th><td style=\"padding: 6px 8px\">a fatḥah</td><td style=\"padding: 6px 8px\">{{c1::down}}</td><td style=\"padding: 6px 8px\">{{c2::the jaw open}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>و</bdi></th><td style=\"padding: 6px 8px\">a ḍammah</td><td style=\"padding: 6px 8px\">a little back</td><td style=\"padding: 6px 8px\">{{c3::the lips rounded, like an O}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>ي</bdi></th><td style=\"padding: 6px 8px\">a kasrah</td><td style=\"padding: 6px 8px\">{{c4::its middle rises, up and back}}</td><td style=\"padding: 6px 8px\">{{c5::the lower jaw drops a little more}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Ḥafṣ › Big picture",
+   "tags": [
+    "hafs",
+    "hafs-overview"
+   ],
+   "id": "hafs-078"
   }
  ]
 }

@@ -3,7 +3,7 @@
  "topic": "arbaeen-ahadith",
  "session": "sep16",
  "source": "Arbaʿīn Ḥadīth 1 — class notes to 2026-09-16",
- "expected_count": 401,
+ "expected_count": 405,
  "cards": [
   {
    "type": "basic",
@@ -5590,6 +5590,58 @@
    "session": "oct22",
    "source": "Arbaʿīn Ḥadīth 7 — class notes",
    "id": "arbh-401"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The Arbaʿīn, 1–10:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">narrator</th><th style=\"padding: 6px 8px\">on</th></tr><tr><th style=\"padding: 6px 8px\">1</th><td style=\"padding: 6px 8px\">ʿUmar</td><td style=\"padding: 6px 8px\">{{c1::actions are by intentions}}</td></tr><tr><th style=\"padding: 6px 8px\">2</th><td style=\"padding: 6px 8px\">ʿUmar</td><td style=\"padding: 6px 8px\">{{c2::Jibrīl's questions: islām, īmān, iḥsān and the Hour}}</td></tr><tr><th style=\"padding: 6px 8px\">3</th><td style=\"padding: 6px 8px\">Ibn ʿUmar</td><td style=\"padding: 6px 8px\">{{c3::Islam is built on five}}</td></tr><tr><th style=\"padding: 6px 8px\">4</th><td style=\"padding: 6px 8px\">Ibn Masʿūd</td><td style=\"padding: 6px 8px\">{{c4::creation in the womb, and what is written for each person}}</td></tr><tr><th style=\"padding: 6px 8px\">5</th><td style=\"padding: 6px 8px\">ʿĀʾishah</td><td style=\"padding: 6px 8px\">{{c5::innovation in the religion is rejected}}</td></tr><tr><th style=\"padding: 6px 8px\">6</th><td style=\"padding: 6px 8px\">al-Nuʿmān ibn Bashīr</td><td style=\"padding: 6px 8px\">{{c6::the lawful is clear, and the unlawful is clear}}</td></tr><tr><th style=\"padding: 6px 8px\">7</th><td style=\"padding: 6px 8px\">Tamīm al-Dārī</td><td style=\"padding: 6px 8px\">{{c7::the religion is naṣīḥah}}</td></tr><tr><th style=\"padding: 6px 8px\">8</th><td style=\"padding: 6px 8px\">Ibn ʿUmar</td><td style=\"padding: 6px 8px\">{{c8::commanded to fight the people until they testify}}</td></tr><tr><th style=\"padding: 6px 8px\">9</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c9::what I forbid you, avoid; what I command you, do what you can}}</td></tr><tr><th style=\"padding: 6px 8px\">10</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c10::Allah is good and accepts only what is good}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Arbaʿīn › Big picture",
+   "tags": [
+    "arbaeen",
+    "arbaeen-overview"
+   ],
+   "id": "arbh-402"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The Arbaʿīn, 11 onward:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">narrator</th><th style=\"padding: 6px 8px\">on</th></tr><tr><th style=\"padding: 6px 8px\">11</th><td style=\"padding: 6px 8px\">al-Ḥasan ibn ʿAlī</td><td style=\"padding: 6px 8px\">{{c1::leave what makes you doubt for what doesn't}}</td></tr><tr><th style=\"padding: 6px 8px\">12</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c2::leaving what doesn't concern you}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Arbaʿīn › Big picture",
+   "tags": [
+    "arbaeen",
+    "arbaeen-overview"
+   ],
+   "id": "arbh-403"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Ḥadīth Jibrīl (Arbaʿīn 2) teaches the dīn through four questions:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::<bdi>الإِسْلَام</bdi>}}: the five pillars, which Arbaʿīn {{c2::3}} also lists: the shahādah, prayer, zakāh, the fast of Ramaḍān and ḥajj</li><li>{{c3::<bdi>الإِيمَان</bdi>}}: belief in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad</li><li>{{c4::<bdi>الإِحْسَان</bdi>}}: to worship Allah as if you see Him; and if you do not see Him, He truly sees you</li><li>the Hour: the one asked knows no more about it than the one asking; then its signs</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Arbaʿīn › Big picture",
+   "tags": [
+    "arbaeen",
+    "arbaeen-overview"
+   ],
+   "id": "arbh-404"
+  },
+  {
+   "type": "basic",
+   "front": "Arbaʿīn 11 says to leave what makes you doubt. Which earlier ḥadīth also tells you to keep away from doubtful matters?",
+   "back": "Arbaʿīn 6, “the lawful is clear”: keeping away protects one's religion and honour",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Arbaʿīn › Big picture",
+   "tags": [
+    "arbaeen",
+    "arbaeen-overview"
+   ],
+   "id": "arbh-405"
   }
  ]
 }

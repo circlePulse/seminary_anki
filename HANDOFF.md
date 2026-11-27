@@ -37,21 +37,23 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **2,914 notes across 11 decks.**
+Current state: **2,937 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
-| vocab | 518 | VOCAB |
-| quduri | 432 | HDT-201 |
-| arbaeen_ahadith | 401 | HDT-201 |
+| vocab | 520 | VOCAB |
+| quduri | 437 | HDT-201 |
+| arbaeen_ahadith | 405 | HDT-201 |
 | sarf2 | 371 | ARB-201 |
-| wrel | 356 | RELSTD-5B |
+| wrel | 360 | RELSTD-5B |
 | nahw2 | 347 | ARB-201 |
-| pyth | 293 | ICS-H32 |
-| hafs | 75 | QRN-HAFS |
-| arbaeen | 69 | HDT-201 |
-| riyad | 48 | HDT-202 |
-| arbaeen2 | 4 | HDT-201 |
+| pyth | 296 | ICS-H32 |
+| hafs | 78 | QRN-HAFS |
+| arbaeen | 74 | HDT-201 |
+| riyad | 49 | HDT-202 |
+
+The four ammā baʿdu notes (arb2-001–004) were a deck of their own, `arbaeen2`, until 2026-11-27, when the user
+asked why; they now sit in `arbaeen` with their ids, session tag and source unchanged, so nothing changed in Anki.
 
 Retired, not counted: `sarf` (346) and `nahw` (327), replaced by `sarf2` and `nahw2` on 2026-11-27. Their files are in
 `decks/retired/`. `check_ids.py` still locks their ids, so none is ever reused, but nothing builds, indexes or
@@ -162,8 +164,9 @@ once, and both times was objecting to files that had no reason to exist.
   These should be things that are also continuously updated and added to as I progress in the course." With every
   batch, extend the maps it touches (edit in place; new deletions take the next unused cloze number, existing ones
   never change) and add maps, links or take-apart cards for what it completes. The list of cards and what each is
-  waiting for is `registry/big-picture.md`; the conventions and HTML helpers are in `skill/scripts/maps.py`. Only
-  Ṣarf and Tasheel have them so far: propose a first set for any other course with its next batch.
+  waiting for is `registry/big-picture.md`; the conventions and HTML helpers are in `skill/scripts/maps.py`. Every deck
+  has them since 2026-11-27 (23 more, from `drafts/bigpicture_2026-11-27.py`); a new course gets its first set with
+  its first batch.
 - **Ṣarf and Tasheel were rebuilt on 2026-11-27, and the user approved and was sent both packages.** `sarf2`
   (srf-, 371 notes) and `nahw2` (nhw-, 347) replace `sarf` and `nahw`. The user asked for it because "cards were not
   in the context of the whole subject". So:
@@ -196,8 +199,8 @@ once, and both times was objecting to files that had no reason to exist.
   `skill/scripts/wrap_arabic.py decks/X.json` does it (report only; add `--write`), and
   refuses to write unless stripping the tags back out leaves the text byte-identical.
   **Sarf is done** (139 fields, 2026-10-02, after the user hit a scrambled sarf-080); the old sarf and nahw were
-  retired on 2026-11-27, and their rebuilds are fully wrapped. Still to do, as of 2026-11-27: quduri 105, arbaeen 34, arbaeen_ahadith 10,
-  arbaeen2 6, riyad 4, vocab 3 (the 2026-11-27 audit wrapped the clozes it re-sent). These are lower than first counted because a field whose only Arabic
+  retired on 2026-11-27, and their rebuilds are fully wrapped. Still to do, as of 2026-11-27: quduri 105, arbaeen 40, arbaeen_ahadith 10,
+  riyad 4, vocab 3 (the 2026-11-27 audit wrapped the clozes it re-sent). These are lower than first counted because a field whose only Arabic
   is ﷺ no longer counts. Each deck shows a large delta afterwards, which is correct.
   Offered to the user; do these only on their go-ahead.
   **Mixed lines only.** A line that is entirely Arabic (a paradigm, a singular/plural

@@ -3,7 +3,7 @@
  "topic": "riyad-intro",
  "session": "sep08",
  "source": "Riyāḍ al-Ṣāliḥīn — class notes to 2026-09-08",
- "expected_count": 48,
+ "expected_count": 49,
  "cards": [
   {
    "type": "basic",
@@ -737,6 +737,19 @@
    "session": "oct27",
    "source": "Riyāḍ al-Ṣāliḥīn 62 — the text",
    "id": "riyad-048"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Riyāḍ al-Ṣāliḥīn so far: its chapters in order, and what you memorised from each</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">chapter</th><th style=\"padding: 6px 8px\">you memorised</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::sincerity (ikhlāṣ)}}</th><td style=\"padding: 6px 8px\">7, from Abū Hurayrah</td></tr><tr><th style=\"padding: 6px 8px\">{{c2::repentance (tawbah)}}</th><td style=\"padding: 6px 8px\">16, from Abū Mūsā al-Ashʿarī</td></tr><tr><th style=\"padding: 6px 8px\">{{c3::patience (ṣabr)}}</th><td style=\"padding: 6px 8px\">25, from Abū Mālik al-Ashʿarī<br>29, from Usāmah<br>37, from Abū Saʿīd and Abū Hurayrah</td></tr><tr><th style=\"padding: 6px 8px\">{{c4::truthfulness (ṣidq)}}</th><td style=\"padding: 6px 8px\">54, from Ibn Masʿūd</td></tr><tr><th style=\"padding: 6px 8px\">{{c5::vigilance (murāqabah)}}</th><td style=\"padding: 6px 8px\">61, from Abū Dharr and Muʿādh<br>62, from Ibn ʿAbbās</td></tr><tr><th style=\"padding: 6px 8px\">{{c6::taqwā}}</th><td style=\"padding: 6px 8px\">71, from Ibn Masʿūd</td></tr><tr><th style=\"padding: 6px 8px\">{{c7::certainty and reliance on Allah (yaqīn, tawakkul)}}</th><td style=\"padding: 6px 8px\">80, from al-Barāʾ ibn ʿĀzib<br>82, from Umm Salamah<br>83, on leaving the house</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Riyāḍ al-Ṣāliḥīn › Big picture",
+   "tags": [
+    "riyad",
+    "riyad-overview"
+   ],
+   "id": "riyad-049"
   }
  ]
 }

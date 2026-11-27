@@ -3,7 +3,7 @@
  "topic": "arbaeen-intro",
  "session": "sep06",
  "source": "Arbaʿīn / Qudūrī — class notes to 2026-09-06",
- "expected_count": 69,
+ "expected_count": 74,
  "cards": [
   {
    "type": "bidir",
@@ -745,6 +745,70 @@
     "arbaeen",
     "nawawi"
    ]
+  },
+  {
+   "type": "bidir",
+   "tier": 1,
+   "id": "arb2-001",
+   "term": "أَمَّا بَعْدُ (ammā baʿdu)",
+   "meaning": "the phrase that separates the opening praise from the body of an address",
+   "tags": [
+    "arbaeen",
+    "terminology"
+   ],
+   "session": "sep09",
+   "source": "Arbaʿīn — Introduction, notes after the CLAUDE marker"
+  },
+  {
+   "type": "bidir",
+   "tier": 1,
+   "id": "arb2-002",
+   "term": "فَصْل الخِطَاب (faṣl al-khiṭāb)",
+   "meaning": "the separation of speech — the function performed by أَمَّا بَعْدُ",
+   "tags": [
+    "arbaeen",
+    "terminology"
+   ],
+   "session": "sep09",
+   "source": "Arbaʿīn — Introduction, notes after the CLAUDE marker"
+  },
+  {
+   "type": "basic",
+   "tier": 1,
+   "id": "arb2-003",
+   "front": "What is the technical term for what أَمَّا بَعْدُ does?",
+   "back": "فَصْل الخِطَاب — the separation of speech",
+   "tags": [
+    "arbaeen",
+    "terminology"
+   ],
+   "session": "sep09",
+   "source": "Arbaʿīn — Introduction, notes after the CLAUDE marker"
+  },
+  {
+   "type": "basic",
+   "tier": 1,
+   "id": "arb2-004",
+   "front": "Where in an address does أَمَّا بَعْدُ come?",
+   "back": "After the ḥamd and the salām, before the body",
+   "tags": [
+    "arbaeen"
+   ],
+   "session": "sep09",
+   "source": "Arbaʿīn — Introduction, notes after the CLAUDE marker"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>From the Prophet ﷺ to the Arbaʿīn:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">what happened</th></tr><tr><th style=\"padding: 6px 8px\">the Companions</th><td style=\"padding: 6px 8px\">{{c1::they kept ṣaḥīfahs, personal ḥadīth collections}}</td></tr><tr><th style=\"padding: 6px 8px\">every generation after</th><td style=\"padding: 6px 8px\">each added to the work of preserving the Sunnah</td></tr><tr><th style=\"padding: 6px 8px\">the 3rd century AH, the golden age</th><td style=\"padding: 6px 8px\">{{c2::the six books were compiled: al-kutub al-sittah}}</td></tr><tr><th style=\"padding: 6px 8px\">after them</th><td style=\"padding: 6px 8px\">{{c3::nearly every later collection traces back to them}}</td></tr><tr><th style=\"padding: 6px 8px\">631–676 AH</th><td style=\"padding: 6px 8px\">{{c4::Imām al-Nawawī, who compiled the Arbaʿīn and Riyāḍ al-Ṣāliḥīn}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Arbaʿīn › Big picture",
+   "tags": [
+    "arbaeen",
+    "arbaeen-overview"
+   ],
+   "id": "arb-070"
   }
  ]
 }

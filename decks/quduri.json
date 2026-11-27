@@ -3,7 +3,7 @@
  "topic": "quduri",
  "session": "sep09",
  "source": "Qudūrī — Intro to Qudūrī, class notes 2026-09-09",
- "expected_count": 432,
+ "expected_count": 437,
  "cards": [
   {
    "type": "basic",
@@ -6011,6 +6011,71 @@
    "session": "nov03",
    "source": "Mukhtaṣar al-Qudūrī — Kitāb al-Ṣalāh: the prayer times — class notes 2026-11-03",
    "id": "qud-432"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Fiqh, and where the course is in it:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::<bdi>عِبَادَات</bdi>}}: acts of worship<ul style=\"display: block; padding-left: 1.1em\"><li>{{c2::<bdi>كِتَاب الطَّهَارَة</bdi>}}: water, wuḍūʾ, ghusl, tayammum, wiping over footgear, ḥayḍ and nifās, impurities</li><li>{{c3::<bdi>كِتَاب الصَّلَاة</bdi>}}: the times, the adhān, the conditions and arkān of prayer, and how to pray</li></ul></li><li><bdi>مُعَامَلَات</bdi>: dealings between people</li><li><bdi>جِنَايَات</bdi>: crimes and their penalties</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Qudūrī › Big picture",
+   "tags": [
+    "quduri",
+    "quduri-overview"
+   ],
+   "id": "qud-433"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Ṭahārah, and what removes each impurity:</div><ul style=\"padding-left: 1.3em\"><li>physical impurity (<bdi>حَقِيقِيَّة</bdi>): heavy (<bdi>مُغَلَّظَة</bdi>) or light (<bdi>مُخَفَّفَة</bdi>)</li><li>ritual impurity (<bdi>حُكْمِيَّة</bdi>):<ul style=\"display: block; padding-left: 1.1em\"><li><bdi>الحَدَث الأَصْغَر</bdi>: removed by {{c1::<bdi>الوُضُوء</bdi>}}, in which the feet may instead be wiped over {{c2::footgear (khuffs)}}</li><li><bdi>الحَدَث الأَكْبَر</bdi>, from intercourse, ejaculation, {{c3::ḥayḍ or nifās}}: removed by {{c4::<bdi>الغُسْل</bdi>}}</li><li>either one, when water can't be used: {{c5::<bdi>التَّيَمُّم</bdi>}}</li></ul></li><li>the water for all of it must be {{c6::<bdi>طَهُور</bdi>}}: pure, and purifying</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Qudūrī › Big picture",
+   "tags": [
+    "quduri",
+    "quduri-overview"
+   ],
+   "id": "qud-434"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The acts of prayer, by level:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">for example</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::shurūṭ}}</th><td style=\"padding: 6px 8px\">covering the ʿawrah; facing the qiblah; the time having entered</td></tr><tr><th style=\"padding: 6px 8px\">{{c2::arkān}}</th><td style=\"padding: 6px 8px\">standing; bowing; the final sitting</td></tr><tr><th style=\"padding: 6px 8px\">{{c3::wājib}}</th><td style=\"padding: 6px 8px\">reciting al-Fātiḥah; standing up straight after rukūʿ</td></tr><tr><th style=\"padding: 6px 8px\">{{c4::sunnah}}</th><td style=\"padding: 6px 8px\">raising the hands at the opening takbīr; the thanāʾ; saying āmīn</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Qudūrī › Big picture",
+   "tags": [
+    "quduri",
+    "quduri-overview"
+   ],
+   "id": "qud-435"
+  },
+  {
+   "type": "basic",
+   "front": "Which act of prayer do your notes list both among its shurūṭ and among its arkān?",
+   "back": "The taḥrīmah, the opening takbīr",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Qudūrī › Big picture",
+   "tags": [
+    "quduri",
+    "quduri-overview"
+   ],
+   "id": "qud-436"
+  },
+  {
+   "type": "basic",
+   "front": "Which of the prayer's shurūṭ does the whole of <bdi>كِتَاب الطَّهَارَة</bdi> serve?",
+   "back": "Purity from ritual and physical impurity",
+   "tier": 1,
+   "session": "bigpic-nov27",
+   "science": "Qudūrī › Big picture",
+   "tags": [
+    "quduri",
+    "quduri-overview"
+   ],
+   "id": "qud-437"
   }
  ]
 }
