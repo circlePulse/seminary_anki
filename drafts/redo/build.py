@@ -7,11 +7,15 @@ import sarf_spec, nahw_spec
 from redo_lib import OLD
 
 W = sys.argv[1] == "--write"
+# Ids are assigned by position below, so a second --write after any edit to a spec would renumber cards that are
+# already in Anki. Once the decks exist, edit decks/sarf2.json and decks/nahw2.json directly and append new ids.
+if W and any(os.path.exists(f"decks/{n}.json") for n in ("sarf2", "nahw2")):
+    sys.exit("sarf2/nahw2 were built on 2026-11-27; edit decks/*.json directly and append ids instead")
 SESSION = "redo-nov27"
 SPECS = [("sarf2", "srf", sarf_spec.d, "sarf", "IOK Arabic — Ṣarf, class notes to 2026-11-27 (rebuilt deck)"),
          ("nahw2", "nhw", nahw_spec.d, "tasheel", "IOK Arabic — Tasheel al-Naḥw, class notes to 2026-11-27 (rebuilt deck)")]
 
-decks = {}
+decks, idmap = {}, {}
 for name, pfx, d, topic, source in SPECS:
     cards, n = [], 0
     for s in d.sections:
@@ -22,6 +26,7 @@ for name, pfx, d, topic, source in SPECS:
     deck = {"course": "ARB-201", "topic": topic, "session": SESSION, "source": source,
             "expected_count": len(cards), "cards": cards}
     decks[name] = (d, deck)
+    idmap.update({c["_from"]: c["id"] for s in d.sections for c in s["cards"] if c.get("_from")})
     out = json.dumps(deck, ensure_ascii=False, indent=1) + "\n"
     if W:
         open(f"decks/{name}.json", "w").write(out)
@@ -30,6 +35,8 @@ for name, pfx, d, topic, source in SPECS:
         open(f"{sys.argv[1]}/x/{name}.json", "w").write(out)
     print(name, len(cards), "notes in", len(d.sections), "sections")
 
+# which old card each carried-over card came from (old id → new id), for notes that cite the retired ids
+json.dump(dict(sorted(idmap.items())), open("drafts/redo/id_map.json", "w"), indent=0)
 if W:
     sys.exit()
 
@@ -122,7 +129,7 @@ def show(v):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", v)).strip()
 
 L = ["# Draft — the rebuilt Ṣarf and Tasheel decks (2026-11-27)", "",
-     "Status: **awaiting approval.** Nothing is built yet.", "",
+     "Status: **approved by the user and built on 2026-11-27.**", "",
      "## What changed, and why", "",
      "- **Every card shows where it sits.** A small location line above each card names the science, the section "
      "and its title, for example “Ṣarf › 7 · The muḍāriʿ's three states”. It names the section, never the answer.",

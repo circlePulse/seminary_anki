@@ -37,21 +37,26 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **2,828 notes across 11 decks.**
+Current state: **2,873 notes across 11 decks.**
 
 | deck | notes | course |
 |---|---|---|
 | vocab | 500 | VOCAB |
 | quduri | 430 | HDT-201 |
 | arbaeen_ahadith | 394 | HDT-201 |
+| sarf2 | 371 | ARB-201 |
 | wrel | 355 | RELSTD-5B |
-| sarf | 346 | ARB-201 |
-| nahw | 327 | ARB-201 |
+| nahw2 | 347 | ARB-201 |
 | pyth | 293 | ICS-H32 |
-| arbaeen | 69 | HDT-201 |
 | hafs | 75 | QRN-HAFS |
+| arbaeen | 69 | HDT-201 |
 | riyad | 35 | HDT-202 |
 | arbaeen2 | 4 | HDT-201 |
+
+Retired, not counted: `sarf` (346) and `nahw` (327), replaced by `sarf2` and `nahw2` on 2026-11-27. Their files are in
+`decks/retired/`. `check_ids.py` still locks their ids, so none is ever reused, but nothing builds, indexes or
+direction-checks them. Older entries below that cite sarf-NNN or nahw-NNN mean those retired cards;
+`drafts/redo/id_map.json` gives the new id of each card that was carried over.
 
 ## The session loop
 
@@ -152,11 +157,24 @@ once, and both times was objecting to files that had no reason to exist.
 
 ## Pending
 
-- **Full redo of the Ṣarf and Tasheel decks: PAUSED (2026-11-26)** until the user finishes their next group of
-  notes (class recordings from 11/03 on aren't watched yet). The user accepts the review reset. Everything decided
-  so far is in `drafts/redo_arabic_plan.md`: the design (a location line on every card, learning-order ids, map
-  cards, a study guide), the outlines, the user's Notion requests, the cards to port, and how to retire the old
-  decks. Don't run the pending audit's sarf and nahw parts; the redo absorbs them.
+- **Ṣarf and Tasheel were rebuilt on 2026-11-27, and the user approved and was sent both packages.** `sarf2`
+  (srf-, 371 notes) and `nahw2` (nhw-, 347) replace `sarf` and `nahw`. The user asked for it because "cards were not
+  in the context of the whole subject". So:
+  - Every card carries a location line in `science`, such as "Ṣarf › 7 · The muḍāriʿ's three states".
+  - Ids follow the outline, so new cards arrive in learning order.
+  - Each fact is tested once.
+  - 19 big-picture cards (the user: "some more cards with an overview to see how all the pieces fit together"):
+    maps (a tree or table with one piece hidden per card), links between sections, and take-apart cards that place
+    one word on every map. They read "Big picture" and carry `sarf-overview` or `nahw-overview`. Each sits right
+    after the sections it ties together, never earlier, since a map is unanswerable before its pieces.
+  - In Anki the user deletes `tag:ARB-201 -tag:redo-nov27`: every old Ṣarf and Naḥw note, and nothing else. Not yet
+    confirmed done.
+  - **Add to these decks by editing `decks/sarf2.json` and `decks/nahw2.json`, appending new ids (srf-372, nhw-348,
+    …).** `drafts/redo/build.py` assigns ids by position, so it must never write again; it refuses once the decks
+    exist.
+  - Open: table 2.11 (p. 79) isn't in Notion. Four corrections are flagged in the draft
+    (`drafts/draft_2026-11-27_redo.md`): al-afʿāl al-khamsah, the iftiʿāl middle step, the six nouns, and which words
+    take a wazn.
 
 - **Ḥafṣ ijāzah (QRN-HAFS, deck `hafs`), new 2026-11-17.** The whole Notion page is carded
   (75 notes, to the al-jawf section). The user rejected the anatomical drawings (side view of
@@ -170,8 +188,8 @@ once, and both times was objecting to files that had no reason to exist.
 - **~400 fields still need `<bdi>` wrapping** — cards written before rule 4 was recorded.
   `skill/scripts/wrap_arabic.py decks/X.json` does it (report only; add `--write`), and
   refuses to write unless stripping the tags back out leaves the text byte-identical.
-  **Sarf is done** (139 fields, 2026-10-02, after the user hit a scrambled sarf-080). Still
-  to do, as of 2026-10-08: nahw 170, quduri 118, arbaeen 34, vocab 13 (voc-177 was wrapped on 2026-10-14 when a retag re-sent it), arbaeen_ahadith 10,
+  **Sarf is done** (139 fields, 2026-10-02, after the user hit a scrambled sarf-080); the old sarf and nahw were
+  retired on 2026-11-27, and their rebuilds are fully wrapped. Still to do, as of 2026-10-08: quduri 118, arbaeen 34, vocab 13 (voc-177 was wrapped on 2026-10-14 when a retag re-sent it), arbaeen_ahadith 10,
   arbaeen2 6, riyad 4. These are lower than first counted because a field whose only Arabic
   is ﷺ no longer counts. Each deck shows a large delta afterwards, which is correct.
   Offered to the user; do these only on their go-ahead.
@@ -185,17 +203,12 @@ once, and both times was objecting to files that had no reason to exist.
   date was never recorded.
 - **The 2026-09-30 batch carries placeholder session tags.** The Ḥadīth 2 body
   (arbh-111–158) and the repentance cards (riyad-005–010) are tagged `sep30`, but their
-  class dates are unknown. The user said this can be fixed later. Two more are best guesses: kāna
-  (nahw-191–208) is tagged `oct01`, and the 2026-10-08 ṣarf batch (sarf-170–192) is tagged `oct08`.
+  class dates are unknown. The user said this can be fixed later.
 - **Ḥadīth 3's cards (arbh-052–110) show Ḥadīth 1's source line.** The deck-level
   `source` was never updated when Ḥadīth 3 was added. Fixing it re-sends all 59 as
   changed, so it waits for the user's go-ahead.
 - **Gloss collision: "to write"** — صَنَّفَ (voc-007) and كَتَبَ (voc-186). Suggested
   fix: voc-007 becomes "to author, to compose (a book)". Awaiting the user.
-- **sarf-073's hints give its answers away.** "regularly" points to *present habitual* and
-  "right now" to *present continuous*, and each example sentence gives it away a second time.
-  arbh-041 had the same defect and was rewritten on 2026-10-02 to blank the content
-  instead of the labels. sarf-073 was flagged to the user and is awaiting their go-ahead.
 - **The vocabulary lists now follow the Riyāḍ class through the book.** The user confirmed on 2026-10-14
   that the 10-06 list (voc-193–230) is Bāb al-Ṣabr, tagged `riyad-sabr`. The 10-13 and 10-14 lists
   (voc-231–323) are Bāb al-Ṣidq, tagged `riyad-sidq`. The 10-21 lists are Bāb al-Murāqabah (`riyad-muraqabah`) and
@@ -308,9 +321,9 @@ once, and both times was objecting to files that had no reason to exist.
   hafs-061 (the mouth's four parts) and hafs-062 to hafs-070 (iʿjām, muḥaqqaq, muqaddar, qarʿ,
   qalʿ, the līn letters, madd ṭabīʿī, taqlīl, imālah). A sequence the notes give in order also
   gets one cloze testing the order, one deletion per item and no extra (hafs-071 to hafs-075:
-  throat, palate, middle of the tongue, edge of the tongue, teeth). Not applied retroactively: as of 2026-11-17, 364 older
-  clozes have extras (vocab 231, nahw 32, sarf 30, quduri 24, arbaeen_ahadith 15, wrel 15,
-  riyad 12, pyth 7; the true total is 366). An audit plan to clear them all and card what they held is in
+  throat, palate, middle of the tongue, edge of the tongue, teeth). Not applied retroactively: as of 2026-11-27, 302 older
+  clozes have extras (vocab 231, quduri 24, wrel 15, arbaeen_ahadith 13, riyad 12, pyth 7). The old sarf and nahw
+  are retired, and their rebuilds have none. An audit plan to clear them all and card what they held is in
   `drafts/draft_2026-11-17c_audit.md` (applied by `drafts/audit_2026-11-17.py --write`), awaiting approval.
 - **A visual source gets a visual card (the user, 2026-11-18).** Given a diagram of al-Shaykhān,
   al-Ṭarafān, al-Ṣāḥibān and al-Thalāthah, text answers drew "it should be visual, like what I gave

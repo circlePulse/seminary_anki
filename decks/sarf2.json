@@ -1,0 +1,4472 @@
+{
+ "course": "ARB-201",
+ "topic": "sarf",
+ "session": "redo-nov27",
+ "source": "IOK Arabic — Ṣarf, class notes to 2026-11-27 (rebuilt deck)",
+ "expected_count": 371,
+ "cards": [
+  {
+   "type": "basic",
+   "front": "In this course, what are both verbs and derived nouns built from?",
+   "back": "The maṣdar",
+   "tier": 1,
+   "science": "Ṣarf › 0 · The map",
+   "tags": [
+    "sarf",
+    "sarf-map"
+   ],
+   "id": "srf-001"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Everything that decides one exact verb form:</div><ul style=\"padding-left: 1.3em\"><li>its {{c1::root letters}}</li><li>its {{c2::bāb}}, which sets the vowels and any added letters</li><li>its {{c3::tense}}: māḍī, muḍāriʿ or amr</li><li>its {{c4::ṣīghah}}: person, gender and number</li><li>its {{c5::voice}}: maʿlūm or majhūl</li><li>and, for the muḍāriʿ only, its {{c6::state}}: marfūʿ, manṣūb or majzūm</li></ul><div>For example, <bdi>يُنْصَرُ</bdi> is <bdi>ن ص ر</bdi> · <bdi>نَصَرَ يَنْصُرُ</bdi> · muḍāriʿ · <bdi>هُوَ</bdi> · majhūl · marfūʿ.</div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-map",
+    "sarf-overview"
+   ],
+   "id": "srf-002"
+  },
+  {
+   "type": "cloze",
+   "text": "A root's letters are named after <bdi>فَعَلَ</bdi>: the first is the {{c1::fāʾ al-kalimah}}, the second the {{c2::ʿayn al-kalimah}}, and the third the {{c3::lām al-kalimah}}.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 1 · Root letters, wazn and ṣīghah",
+   "tags": [
+    "sarf",
+    "sarf-wazn"
+   ],
+   "id": "srf-003"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>وَزْن</bdi> (wazn)",
+   "meaning": "a word's pattern, written on the letters <bdi>ف ع ل</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 1 · Root letters, wazn and ṣīghah",
+   "tags": [
+    "sarf",
+    "sarf-wazn"
+   ],
+   "id": "srf-004"
+  },
+  {
+   "type": "basic",
+   "front": "Which words does ṣarf measure on <bdi>ف ع ل</bdi>?",
+   "back": "Inflected nouns and conjugated verbs (not ḥurūf, and not mabnī nouns)",
+   "tier": 1,
+   "science": "Ṣarf › 1 · Root letters, wazn and ṣīghah",
+   "tags": [
+    "sarf",
+    "sarf-wazn"
+   ],
+   "id": "srf-005"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>صِيغَة</bdi> (ṣīghah), plural <bdi>صِيَغ</bdi>",
+   "meaning": "one entry in a conjugation table: the verb with a particular pronoun",
+   "tier": 1,
+   "science": "Ṣarf › 1 · Root letters, wazn and ṣīghah",
+   "tags": [
+    "sarf",
+    "sarf-wazn"
+   ],
+   "id": "srf-006"
+  },
+  {
+   "type": "basic",
+   "front": "What is the difference between a <bdi>وَزْن</bdi> and a <bdi>صِيغَة</bdi>?",
+   "back": "The <bdi>وَزْن</bdi> is the pattern, on <bdi>ف ع ل</bdi>; the <bdi>صِيغَة</bdi> is the actual entry in the table",
+   "tier": 1,
+   "science": "Ṣarf › 1 · Root letters, wazn and ṣīghah",
+   "tags": [
+    "sarf",
+    "sarf-wazn"
+   ],
+   "id": "srf-007"
+  },
+  {
+   "type": "basic",
+   "front": "How many <bdi>صِيَغ</bdi> are there in a full conjugation?",
+   "back": "14",
+   "tier": 1,
+   "science": "Ṣarf › 1 · Root letters, wazn and ṣīghah",
+   "tags": [
+    "sarf",
+    "sarf-wazn"
+   ],
+   "id": "srf-008"
+  },
+  {
+   "type": "basic",
+   "front": "What are the two components of a verb?",
+   "back": "The <bdi>فِعْل</bdi> (the verb itself) and the <bdi>ضَمِير</bdi> (the pronoun)",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-009"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ضَمِير</bdi> (ḍamīr)",
+   "meaning": "the pronoun — the person, gender, and number of the one carrying out the action",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-010"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>غَائِب</bdi> (ghāʾib)",
+   "meaning": "third person",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-011"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُخَاطَب</bdi> (mukhāṭab)",
+   "meaning": "second person",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-012"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُتَكَلِّم</bdi> (mutakallim)",
+   "meaning": "first person",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-013"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُذَكَّر</bdi> (mudhakkar)",
+   "meaning": "masculine",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-014"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُؤَنَّث</bdi> (muʾannath)",
+   "meaning": "feminine",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-015"
+  },
+  {
+   "type": "basic",
+   "front": "What are the two terms for <b>singular</b>?",
+   "back": "<bdi>مُفْرَد</bdi> or <bdi>وَاحِد</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-016"
+  },
+  {
+   "type": "basic",
+   "front": "What are the two terms for <b>dual</b>?",
+   "back": "<bdi>مُثَنَّى</bdi> or <bdi>تَثْنِيَة</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-017"
+  },
+  {
+   "type": "basic",
+   "front": "What are the two terms for <b>plural</b>?",
+   "back": "<bdi>جَمْع</bdi> or <bdi>مَجْمُوع</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-018"
+  },
+  {
+   "type": "basic",
+   "front": "What does <bdi>مُفْرَد</bdi> mean in <bdi>صَرْف</bdi>, and how does that differ from its use in <bdi>نَحْو</bdi>?",
+   "back": "In <bdi>صَرْف</bdi> it means <b>singular</b> (number); in <bdi>نَحْو</bdi> it means <b>a single word</b> (= <bdi>كَلِمَة</bdi>)",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-019"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ضَمِير مُتَّصِل</bdi> (ḍamīr muttaṣil)",
+   "meaning": "an attached pronoun",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-020"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ضَمِير مُنْفَصِل</bdi> (ḍamīr munfaṣil)",
+   "meaning": "a separated, standalone pronoun",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-021"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ضَمِير الفَاعِل</bdi> (ḍamīr al-fāʿil)",
+   "meaning": "the pronoun in its role as doer of the action — one category of attached pronoun",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-022"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ضَمِير مُسْتَتِر</bdi> (ḍamīr mustatir)",
+   "meaning": "a hidden pronoun — contained within the verb, not written",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-023"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ضَمِير بَارِز</bdi> (ḍamīr bāriz)",
+   "meaning": "a visible pronoun — attached to the verb as a suffix",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-024"
+  },
+  {
+   "type": "basic",
+   "front": "In which two <bdi>صِيَغ</bdi> is the pronoun <bdi>مُسْتَتِر</bdi>?",
+   "back": "<bdi>هُوَ</bdi> and <bdi>هِيَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-025"
+  },
+  {
+   "type": "basic",
+   "front": "Why is the pronoun in <bdi>هُوَ</bdi> counted as <bdi>مُسْتَتِر</bdi>?",
+   "back": "Because nothing is added to the verb at all",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-026"
+  },
+  {
+   "type": "basic",
+   "front": "A <bdi>تاء</bdi> <i>is</i> added in <bdi>هِيَ</bdi> — so why is its pronoun still counted as <bdi>مُسْتَتِر</bdi>?",
+   "back": "Because that <bdi>تاء ساكنة</bdi> is a <bdi>عَلَامَة التَّأْنِيث</bdi>, a sign of femininity, not a <bdi>ضَمِير</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-027"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>عَلَامَة التَّأْنِيث</bdi> (ʿalāmat al-taʾnīth)",
+   "meaning": "a sign of femininity — not a pronoun",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-028"
+  },
+  {
+   "type": "basic",
+   "front": "How does the third person feminine <b>dual</b> differ from the feminine singular in what it adds?",
+   "back": "It keeps the <bdi>تاء</bdi> as a sign of femininity <b>and</b> adds the pronoun <bdi>أَلِف</bdi> on top of it",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-029"
+  },
+  {
+   "type": "basic",
+   "front": "Which parts of a conjugated verb count as <bdi>ضَمِير بَارِز</bdi>?",
+   "back": "The added suffixes — <bdi>أَلِف</bdi>, <bdi>وَاو</bdi>, <bdi>نُون</bdi>, and the rest",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-030"
+  },
+  {
+   "type": "basic",
+   "front": "How do person, gender and number add up to the 14 ṣiyagh?",
+   "back": "Six third-person forms, six second-person forms and two first-person forms",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-031"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>الغَائِبُ</bdi>}} — {{c2::third person, masculine, singular — “he / it”}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-032"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>الغَائِبَانِ</bdi>}} — {{c2::third person, masculine, dual — “they” (two males)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-033"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>الغَائِبُونَ</bdi>}} — {{c2::third person, masculine, plural — “they” (males)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-034"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>الغَائِبَةُ</bdi>}} — {{c2::third person, feminine, singular — “she / it”}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-035"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>الغَائِبَتَانِ</bdi>}} — {{c2::third person, feminine, dual — “they” (two females)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-036"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>الغَائِبَاتُ</bdi>}} — {{c2::third person, feminine, plural — “they” (females)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-037"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>المُخَاطَبُ</bdi>}} — {{c2::second person, masculine, singular — “you” (m/s)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-038"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>المُخَاطَبَانِ</bdi>}} — {{c2::second person, masculine, dual — “you” (m/d)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-039"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>المُخَاطَبُونَ</bdi>}} — {{c2::second person, masculine, plural — “you” (m/p)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-040"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>المُخَاطَبَةُ</bdi>}} — {{c2::second person, feminine, singular — “you” (f/s)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-041"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>المُخَاطَبَتَانِ</bdi>}} — {{c2::second person, feminine, dual — “you” (f/d)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-042"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>المُخَاطَبَاتُ</bdi>}} — {{c2::second person, feminine, plural — “you” (f/p)}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-043"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>المُتَكَلِّمُ</bdi>}} — {{c2::first person, singular, masculine or feminine — “I”}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-044"
+  },
+  {
+   "type": "cloze",
+   "text": "{{c1::<bdi>المُتَكَلِّمُونَ</bdi>}} — {{c2::first person, dual or plural, masculine or feminine — “we”}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-045"
+  },
+  {
+   "type": "basic",
+   "front": "Which person makes <b>no</b> gender distinction?",
+   "back": "The first — <bdi>المُتَكَلِّم</bdi> and <bdi>المُتَكَلِّمُونَ</bdi> each cover both",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-046"
+  },
+  {
+   "type": "basic",
+   "front": "Which <bdi>صِيغَة</bdi> covers both dual <b>and</b> plural?",
+   "back": "<bdi>المُتَكَلِّمُونَ</bdi> — “we”",
+   "tier": 1,
+   "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
+   "tags": [
+    "sarf",
+    "sarf-damir"
+   ],
+   "id": "srf-047"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مَاضِي</bdi> (māḍī)",
+   "meaning": "the past tense",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-048"
+  },
+  {
+   "type": "basic",
+   "front": "The conjugation tables use <bdi>فَتَحَ</bdi> as their model verb. What does it mean?",
+   "back": "To open",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-049"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>الغَائِبُ</bdi> — {{c1::<bdi>فَتَحَ</bdi>}} — ({{c2::<bdi>هُوَ</bdi>}}) — “he / it opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-050"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>الغَائِبَانِ</bdi> — {{c1::<bdi>فَتَحَا</bdi>}} — ({{c2::<bdi>ا</bdi>}}) — “they (m/d) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-051"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>الغَائِبُونَ</bdi> — {{c1::<bdi>فَتَحُوْا</bdi>}} — ({{c2::<bdi>و</bdi>}}) — “they (m/p) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-052"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>الغَائِبَةُ</bdi> — {{c1::<bdi>فَتَحَتْ</bdi>}} — ({{c2::<bdi>هِيَ</bdi>}}) — “she / it opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-053"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>الغَائِبَتَانِ</bdi> — {{c1::<bdi>فَتَحَتَا</bdi>}} — ({{c2::<bdi>ا</bdi>}}) — “they (f/d) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-054"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>الغَائِبَاتُ</bdi> — {{c1::<bdi>فَتَحْنَ</bdi>}} — ({{c2::<bdi>ن</bdi>}}) — “they (f/p) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-055"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُخَاطَبُ</bdi> — {{c1::<bdi>فَتَحْتَ</bdi>}} — ({{c2::<bdi>تَ</bdi>}}) — “you (m/s) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-056"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُخَاطَبَانِ</bdi> — {{c1::<bdi>فَتَحْتُمَا</bdi>}} — ({{c2::<bdi>تُمَا</bdi>}}) — “you (m/d) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-057"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُخَاطَبُونَ</bdi> — {{c1::<bdi>فَتَحْتُمْ</bdi>}} — ({{c2::<bdi>تُمْ</bdi>}}) — “you (m/p) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-058"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُخَاطَبَةُ</bdi> — {{c1::<bdi>فَتَحْتِ</bdi>}} — ({{c2::<bdi>تِ</bdi>}}) — “you (f/s) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-059"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُخَاطَبَتَانِ</bdi> — {{c1::<bdi>فَتَحْتُمَا</bdi>}} — ({{c2::<bdi>تُمَا</bdi>}}) — “you (f/d) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-060"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُخَاطَبَاتُ</bdi> — {{c1::<bdi>فَتَحْتُنَّ</bdi>}} — ({{c2::<bdi>تُنَّ</bdi>}}) — “you (f/p) opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-061"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُتَكَلِّمُ</bdi> — {{c1::<bdi>فَتَحْتُ</bdi>}} — ({{c2::<bdi>تُ</bdi>}}) — “I opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-062"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُتَكَلِّمُونَ</bdi> — {{c1::<bdi>فَتَحْنَا</bdi>}} — ({{c2::<bdi>نَا</bdi>}}) — “we opened”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-063"
+  },
+  {
+   "type": "basic",
+   "front": "Which two <bdi>صِيَغ</bdi> share an identical <bdi>مَاضِي</bdi> form?",
+   "back": "<bdi>المُخَاطَبَانِ</bdi> and <bdi>المُخَاطَبَتَانِ</bdi> — both <bdi>فَتَحْتُمَا</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-064"
+  },
+  {
+   "type": "basic",
+   "front": "Which four māḍī forms look identical without vowels?",
+   "back": "<div class=\"arabic\">فَعَلَتْ، فَعَلْتَ، فَعَلْتِ، فَعَلْتُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-065"
+  },
+  {
+   "type": "cloze",
+   "text": "Written bare, all four are <bdi>فعلت</bdi>: {{c1::<bdi>فَعَلَتْ</bdi>::sukūn}} is <i>she</i>; {{c2::<bdi>فَعَلْتَ</bdi>::fatḥah}} is <i>you (m/s)</i>; {{c3::<bdi>فَعَلْتِ</bdi>::kasrah}} is <i>you (f/s)</i>; {{c4::<bdi>فَعَلْتُ</bdi>::ḍammah}} is <i>I</i>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-066"
+  },
+  {
+   "type": "basic",
+   "front": "When a <bdi>وَاو</bdi> pronoun is the last letter of a word, what always follows it?",
+   "back": "A silent <bdi>أَلِف</bdi> — as in <bdi>فَتَحُوْا</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 3 · The māḍī",
+   "tags": [
+    "sarf",
+    "sarf-madi"
+   ],
+   "id": "srf-067"
+  },
+  {
+   "type": "basic",
+   "front": "Which two tenses does <bdi>المُضَارِع</bdi> cover?",
+   "back": "<bdi>الحَال</bdi> (present) and <bdi>المُسْتَقْبَل</bdi> (future)",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-068"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>الحَال</bdi> (al-ḥāl)",
+   "meaning": "the present tense",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-069"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>المُسْتَقْبَل</bdi> (al-mustaqbal)",
+   "meaning": "the future tense",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-070"
+  },
+  {
+   "type": "basic",
+   "front": "What does the <b>present habitual</b> express?",
+   "back": "An action that takes place regularly — “Zaid walks”",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-071"
+  },
+  {
+   "type": "basic",
+   "front": "What does the <b>present continuous</b> express?",
+   "back": "An action taking place right now — “Zaid is walking”",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-072"
+  },
+  {
+   "type": "cloze",
+   "text": "Each ṣīghah of the muḍāriʿ has four components, in order: {{c1::<bdi>الفِعْل</bdi>}}, {{c2::<bdi>الضَّمِير</bdi>}}, {{c3::<bdi>حَرْف المُضَارِع</bdi>}} and {{c4::<bdi>عَلَامَة الإِعْرَاب</bdi>}}.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-073"
+  },
+  {
+   "type": "basic",
+   "front": "A māḍī form has two components and a muḍāriʿ form has four. Which two does the muḍāriʿ add?",
+   "back": "Ḥarf al-muḍāriʿ, the prefix, and ʿalāmat al-iʿrāb, the sign of its state",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-mudari",
+    "sarf-overview"
+   ],
+   "id": "srf-074"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">حَرْف المُضَارِع</div>",
+   "meaning": "the prefix of a muḍāriʿ verb",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-075"
+  },
+  {
+   "type": "basic",
+   "front": "What is the other name for <bdi>حَرْف المُضَارِع</bdi>?",
+   "back": "<div class=\"arabic\">عَلَامَة المُضَارِع</div>",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-076"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">عَلَامَة الإِعْرَاب</div>",
+   "meaning": "a letter or ḥarakah which indicates the grammatical state",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-077"
+  },
+  {
+   "type": "cloze",
+   "text": "Breaking down <bdi>يَفْتَحُوْنَ</bdi>: {{c1::<bdi>يَ</bdi>::prefix}} is the <bdi>حَرْف المُضَارِع</bdi>, {{c2::<bdi>فْتَحُ</bdi>::verb}} is the <bdi>فِعْل</bdi>, {{c3::<bdi>وْ</bdi>::pronoun}} is the <bdi>ضَمِير</bdi>, and {{c4::<bdi>نَ</bdi>::marker}} is the <bdi>عَلَامَة الإِعْرَاب</bdi>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-078"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>الغَائِبُ</bdi> — {{c1::<bdi>يَفْتَحُ</bdi>}} — ({{c2::<bdi>هُوَ</bdi>}}) — “he opens / is opening / will open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-079"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>الغَائِبَانِ</bdi> — {{c1::<bdi>يَفْتَحَانِ</bdi>}} — ({{c2::<bdi>ا</bdi>}}) — “they (m/d) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-080"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>الغَائِبُونَ</bdi> — {{c1::<bdi>يَفْتَحُوْنَ</bdi>}} — ({{c2::<bdi>و</bdi>}}) — “they (m/p) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-081"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>الغَائِبَةُ</bdi> — {{c1::<bdi>تَفْتَحُ</bdi>}} — ({{c2::<bdi>هِيَ</bdi>}}) — “she opens”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-082"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>الغَائِبَتَانِ</bdi> — {{c1::<bdi>تَفْتَحَانِ</bdi>}} — ({{c2::<bdi>ا</bdi>}}) — “they (f/d) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-083"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>الغَائِبَاتُ</bdi> — {{c1::<bdi>يَفْتَحْنَ</bdi>}} — ({{c2::<bdi>نَ</bdi>}}) — “they (f/p) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-084"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>المُخَاطَبُ</bdi> — {{c1::<bdi>تَفْتَحُ</bdi>}} — ({{c2::<bdi>أَنْتَ</bdi>}}) — “you (m/s) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-085"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>المُخَاطَبَانِ</bdi> — {{c1::<bdi>تَفْتَحَانِ</bdi>}} — ({{c2::<bdi>ا</bdi>}}) — “you (m/d) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-086"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>المُخَاطَبُونَ</bdi> — {{c1::<bdi>تَفْتَحُوْنَ</bdi>}} — ({{c2::<bdi>و</bdi>}}) — “you (m/p) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-087"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>المُخَاطَبَةُ</bdi> — {{c1::<bdi>تَفْتَحِيْنَ</bdi>}} — ({{c2::<bdi>ي</bdi>}}) — “you (f/s) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-088"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>المُخَاطَبَتَانِ</bdi> — {{c1::<bdi>تَفْتَحَانِ</bdi>}} — ({{c2::<bdi>ا</bdi>}}) — “you (f/d) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-089"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>المُخَاطَبَاتُ</bdi> — {{c1::<bdi>تَفْتَحْنَ</bdi>}} — ({{c2::<bdi>نَ</bdi>}}) — “you (f/p) open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-090"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>المُتَكَلِّمُ</bdi> — {{c1::<bdi>أَفْتَحُ</bdi>}} — ({{c2::<bdi>أَنَا</bdi>}}) — “I open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-091"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>المُضَارِع</bdi> of <bdi>فَتَحَ</bdi> — <bdi>المُتَكَلِّمُونَ</bdi> — {{c1::<bdi>نَفْتَحُ</bdi>}} — ({{c2::<bdi>نَحْنُ</bdi>}}) — “we open”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-092"
+  },
+  {
+   "type": "basic",
+   "front": "By their endings, how do the 14 muḍāriʿ forms divide?",
+   "back": "Five have no suffix; two, the feminine plurals, end in nūn al-niswah; seven end in nūn al-iʿrāb",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-093"
+  },
+  {
+   "type": "basic",
+   "front": "Which five muḍāriʿ forms carry no pronoun suffix?",
+   "back": "<div class=\"arabic\">هُوَ، هِيَ، أَنْتَ، أَنَا، نَحْنُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-094"
+  },
+  {
+   "type": "basic",
+   "front": "In the grammar books, which five muḍāriʿ forms are called al-afʿāl al-khamsah?",
+   "back": "The five ending in nūn al-iʿrāb: <bdi>يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-095"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>نُون النِّسْوَة</bdi> (nūn al-niswah)",
+   "meaning": "the <bdi>نُون</bdi> of the two feminine plurals — it counts as the <bdi>ضَمِير</bdi> itself",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-096"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>نُون الإِعْرَاب</bdi> (nūn al-iʿrāb)",
+   "meaning": "the <bdi>نُون</bdi> that marks the grammatical state at the end of a <bdi>مُضَارِع</bdi> conjugation",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-097"
+  },
+  {
+   "type": "basic",
+   "front": "Which two conjugations carry <bdi>نُون النِّسْوَة</bdi>?",
+   "back": "The two feminine plurals — <bdi>الغَائِبَاتُ</bdi> (<bdi>يَفْتَحْنَ</bdi>) and <bdi>المُخَاطَبَاتُ</bdi> (<bdi>تَفْتَحْنَ</bdi>)",
+   "tier": 1,
+   "science": "Ṣarf › 4 · The muḍāriʿ",
+   "tags": [
+    "sarf",
+    "sarf-mudari"
+   ],
+   "id": "srf-098"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ثُلَاثِي مُجَرَّد</bdi> (thulāthī mujarrad)",
+   "meaning": "family one — the <bdi>هُوَ</bdi> form carries no extra letter; <bdi>مُجَرَّد</bdi> means “stripped”",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-099"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ثُلَاثِي مَزِيد فِيه</bdi> (thulāthī mazīd fīh)",
+   "meaning": "families two and above — the <bdi>هُوَ</bdi> form does carry extra letters",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-100"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>بَاب</bdi> (bāb), plural <bdi>أَبْوَاب</bdi>",
+   "meaning": "a category of verbs that share a pattern",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-101"
+  },
+  {
+   "type": "basic",
+   "front": "On what basis are verbs of family one divided into <bdi>أَبْوَاب</bdi>?",
+   "back": "The combinations of the vowel on the <bdi>عَيْن الكَلِمَة</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-102"
+  },
+  {
+   "type": "basic",
+   "front": "To what does <bdi>بَاب</bdi> refer, across the families?",
+   "back": "To families two and above, and also to the sub-combinations within family one",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-103"
+  },
+  {
+   "type": "cloze",
+   "text": "The six <bdi>أَبْوَاب</bdi> of <bdi>ثُلَاثِي مُجَرَّد</bdi>, in order of commonality: (1) {{c1::<bdi>نَصَرَ يَنْصُرُ</bdi>}} (2) {{c2::<bdi>ضَرَبَ يَضْرِبُ</bdi>}} (3) {{c3::<bdi>فَتَحَ يَفْتَحُ</bdi>}} (4) {{c4::<bdi>سَمِعَ يَسْمَعُ</bdi>}} (5) {{c5::<bdi>كَرُمَ يَكْرُمُ</bdi>}} (6) {{c6::<bdi>حَسِبَ يَحْسِبُ</bdi>}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-104"
+  },
+  {
+   "type": "basic",
+   "front": "Which <bdi>بَاب</bdi> has the vowel pattern <b>fatḥah → ḍammah</b> on the <bdi>عَيْن</bdi>?",
+   "back": "<div class=\"arabic\">نَصَرَ يَنْصُرُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-105"
+  },
+  {
+   "type": "basic",
+   "front": "Which <bdi>بَاب</bdi> has the vowel pattern <b>fatḥah → kasrah</b> on the <bdi>عَيْن</bdi>?",
+   "back": "<div class=\"arabic\">ضَرَبَ يَضْرِبُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-106"
+  },
+  {
+   "type": "basic",
+   "front": "Which <bdi>بَاب</bdi> has the vowel pattern <b>fatḥah → fatḥah</b> on the <bdi>عَيْن</bdi>?",
+   "back": "<div class=\"arabic\">فَتَحَ يَفْتَحُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-107"
+  },
+  {
+   "type": "basic",
+   "front": "Which <bdi>بَاب</bdi> has the vowel pattern <b>kasrah → fatḥah</b> on the <bdi>عَيْن</bdi>?",
+   "back": "<div class=\"arabic\">سَمِعَ يَسْمَعُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-108"
+  },
+  {
+   "type": "basic",
+   "front": "Which <bdi>بَاب</bdi> has the vowel pattern <b>ḍammah → ḍammah</b> on the <bdi>عَيْن</bdi>?",
+   "back": "<div class=\"arabic\">كَرُمَ يَكْرُمُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-109"
+  },
+  {
+   "type": "basic",
+   "front": "Which <bdi>بَاب</bdi> has the vowel pattern <b>kasrah → kasrah</b> on the <bdi>عَيْن</bdi>?",
+   "back": "<div class=\"arabic\">حَسِبَ يَحْسِبُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-110"
+  },
+  {
+   "type": "basic",
+   "front": "Of the nine possible mādī–muḍāriʿ vowel combinations, how many actually occur?",
+   "back": "Six",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-111"
+  },
+  {
+   "type": "basic",
+   "front": "Which is the only <bdi>بَاب</bdi> whose <bdi>مَاضِي</bdi> carries a ḍammah on the <bdi>عَيْن</bdi>?",
+   "back": "<div class=\"arabic\">كَرُمَ يَكْرُمُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-112"
+  },
+  {
+   "type": "basic",
+   "front": "What are a verb's two voices?",
+   "back": "Active and passive",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-113"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مَعْلُوم</bdi> (maʿlūm)",
+   "meaning": "the active voice — literally, the one whose doer is known",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-114"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مَجْهُول</bdi> (majhūl)",
+   "meaning": "the passive voice — literally, the one whose doer is unknown",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-115"
+  },
+  {
+   "type": "basic",
+   "front": "What makes a verb maʿlūm?",
+   "back": "Its doer (fāʿil) is mentioned",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-116"
+  },
+  {
+   "type": "basic",
+   "front": "What is the full name of the maʿlūm verb?",
+   "back": "<bdi>فِعْلٌ مَعْلُومٌ فَاعِلُهُ</bdi>: the verb whose doer is known",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-117"
+  },
+  {
+   "type": "basic",
+   "front": "What makes a verb majhūl?",
+   "back": "Its doer isn't mentioned, and the verb is attributed to the direct object",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-118"
+  },
+  {
+   "type": "basic",
+   "front": "What is the full name of the majhūl verb?",
+   "back": "<bdi>فِعْلٌ مَجْهُولٌ فَاعِلُهُ</bdi>: the verb whose doer is unknown",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-119"
+  },
+  {
+   "type": "cloze",
+   "text": "Forming the <b>past</b> passive, for all forms: {{c1::leave the last letter as it is}}; {{c2::change the penultimate letter to a kasrah}}; {{c3::change every remaining vowelled letter to a ḍammah — a sukūn stays a sukūn}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-120"
+  },
+  {
+   "type": "cloze",
+   "text": "Forming the <b>present</b> passive, for all forms: {{c1::change the first letter to a ḍammah}}; {{c2::give the penultimate a fatḥah}}; {{c3::leave every other letter alone}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-121"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the past passive, <bdi>هُوَ</bdi>.",
+   "back": "<bdi>فُتِحَ</bdi> <i>(penultimate → kasrah, the rest → ḍammah)</i>",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-122"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the past passive, <bdi>هُمَا</bdi> (m).",
+   "back": "<div class=\"arabic\">فُتِحَا</div>",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-123"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the past passive, <bdi>هِيَ</bdi>.",
+   "back": "<div class=\"arabic\">فُتِحَتْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-124"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present passive, <bdi>هُوَ</bdi>, <bdi>مَرْفُوع</bdi>.",
+   "back": "<bdi>يُفْتَحُ</bdi> <i>(first letter → ḍammah, penultimate → fatḥah)</i>",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-125"
+  },
+  {
+   "type": "basic",
+   "front": "Apply the past-passive rule to <bdi>كَتَبَ</bdi>.",
+   "back": "<div class=\"arabic\">كُتِبَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-126"
+  },
+  {
+   "type": "basic",
+   "front": "Apply the present-passive rule to <bdi>يَكْتُبُ</bdi>.",
+   "back": "<div class=\"arabic\">يُكْتَبُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-127"
+  },
+  {
+   "type": "basic",
+   "front": "Of the verb's tenses, which one is muʿrab?",
+   "back": "The muḍāriʿ",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-128"
+  },
+  {
+   "type": "cloze",
+   "text": "The muḍāriʿ has three states: {{c1::<bdi>مَرْفُوع</bdi>}}, the default; {{c2::<bdi>مَنْصُوب</bdi>}}, after a ḥarf nāṣib; and {{c3::<bdi>مَجْزُوم</bdi>}}, after a ḥarf jāzim.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-129"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>How the muḍāriʿ shows its state:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">the five with no suffix: the lām's vowel<br><bdi>يَفْتَحُ</bdi></th><th style=\"padding: 6px 8px\">the seven with nūn al-iʿrāb<br><bdi>يَفْتَحَانِ</bdi></th><th style=\"padding: 6px 8px\">the two feminine plurals<br><bdi>يَفْتَحْنَ</bdi></th></tr><tr><th style=\"padding: 6px 8px\">marfūʿ</th><td style=\"padding: 6px 8px\">{{c1::ḍammah}}</td><td style=\"padding: 6px 8px\">the nūn stays</td><td rowspan=\"3\" style=\"padding: 6px 8px\">{{c5::no change in any state}}</td></tr><tr><th style=\"padding: 6px 8px\">manṣūb</th><td style=\"padding: 6px 8px\">{{c2::fatḥah}}</td><td rowspan=\"2\" style=\"padding: 6px 8px\">{{c4::the nūn drops}}</td></tr><tr><th style=\"padding: 6px 8px\">majzūm</th><td style=\"padding: 6px 8px\">{{c3::sukūn}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-irab",
+    "sarf-overview"
+   ],
+   "id": "srf-130"
+  },
+  {
+   "type": "basic",
+   "front": "Why don't the two feminine plurals change with the muḍāriʿ's state?",
+   "back": "They are considered mabnī",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-131"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present active, <bdi>هُوَ</bdi>, <bdi>مَرْفُوع</bdi>.",
+   "back": "<div class=\"arabic\">يَفْتَحُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-132"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present active, <bdi>هُوَ</bdi>, <bdi>مَنْصُوب</bdi>.",
+   "back": "<bdi>يَفْتَحَ</bdi> <i>(no suffix, so the <bdi>لَام</bdi> takes a fatḥah)</i>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-133"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present active, <bdi>هُوَ</bdi>, <bdi>مَجْزُوم</bdi>.",
+   "back": "<bdi>يَفْتَحْ</bdi> <i>(no suffix, so the <bdi>لَام</bdi> takes a sukūn)</i>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-134"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present passive, <bdi>هُوَ</bdi>, <bdi>مَجْزُوم</bdi>.",
+   "back": "<div class=\"arabic\">يُفْتَحْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-135"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present active, <bdi>هُمَا</bdi> (m), <bdi>مَرْفُوع</bdi>.",
+   "back": "<div class=\"arabic\">يَفْتَحَانِ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-136"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present active, <bdi>هُمَا</bdi> (m), <bdi>مَنْصُوب</bdi>.",
+   "back": "<bdi>يَفْتَحَا</bdi> <i>(<bdi>نُون الإِعْرَاب</bdi> drops)</i>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-137"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present active, <bdi>هُمْ</bdi>, <bdi>مَرْفُوع</bdi>.",
+   "back": "<div class=\"arabic\">يَفْتَحُوْنَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-138"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present active, <bdi>هُمْ</bdi>, <bdi>مَجْزُوم</bdi>.",
+   "back": "<bdi>يَفْتَحُوا</bdi> <i>(<bdi>نُون الإِعْرَاب</bdi> drops)</i>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-139"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present active, <bdi>هُنَّ</bdi>, <bdi>مَنْصُوب</bdi>.",
+   "back": "<bdi>يَفْتَحْنَ</bdi> <i>(unchanged — the feminine plurals are <bdi>مَبْنِيّ</bdi>)</i>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-140"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>فَتَحَ</bdi> — give the present active, <bdi>أَنَا</bdi>, <bdi>مَجْزُوم</bdi>.",
+   "back": "<div class=\"arabic\">أَفْتَحْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 7 · The muḍāriʿ's three states",
+   "tags": [
+    "sarf",
+    "sarf-irab"
+   ],
+   "id": "srf-141"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُثْبَت</bdi> (muthbat)",
+   "meaning": "an affirmative verb — the action did take place",
+   "tier": 1,
+   "science": "Ṣarf › 8 · Negation",
+   "tags": [
+    "sarf",
+    "sarf-nafy"
+   ],
+   "id": "srf-142"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مَنْفِيّ</bdi> (manfī)",
+   "meaning": "a negated verb — the action did not take place",
+   "tier": 1,
+   "science": "Ṣarf › 8 · Negation",
+   "tags": [
+    "sarf",
+    "sarf-nafy"
+   ],
+   "id": "srf-143"
+  },
+  {
+   "type": "basic",
+   "front": "How is the māḍī negated?",
+   "back": "With <bdi>مَا</bdi> before it",
+   "tier": 1,
+   "science": "Ṣarf › 8 · Negation",
+   "tags": [
+    "sarf",
+    "sarf-nafy"
+   ],
+   "id": "srf-144"
+  },
+  {
+   "type": "cloze",
+   "text": "Negating the <bdi>مُضَارِع</bdi> — time: {{c1::<bdi>لَمْ</bdi>}} gives a past meaning, {{c2::<bdi>لَا</bdi>}} a future meaning, and {{c3::<bdi>لَنْ</bdi>}} an emphatic future negation",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 8 · Negation",
+   "tags": [
+    "sarf",
+    "sarf-nafy"
+   ],
+   "id": "srf-145"
+  },
+  {
+   "type": "basic",
+   "front": "Of the four particles that negate the muḍāriʿ, which two are ʿāmil?",
+   "back": "<bdi>لَمْ</bdi> and <bdi>لَنْ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 8 · Negation",
+   "tags": [
+    "sarf",
+    "sarf-nafy"
+   ],
+   "id": "srf-146"
+  },
+  {
+   "type": "basic",
+   "front": "For which person is the amr formed?",
+   "back": "Only the second person, the mukhāṭab",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-147"
+  },
+  {
+   "type": "cloze",
+   "text": "To form the <bdi>أَمْر</bdi> of a family-one verb from its <bdi>مُضَارِع</bdi>: {{c1::remove the <bdi>حَرْف المُضَارِع</bdi>}}; {{c2::add a <bdi>هَمْزَة الوَصْل</bdi>}}; {{c3::make the ending <bdi>مَجْزُوم</bdi>}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-148"
+  },
+  {
+   "type": "basic",
+   "front": "What is the amr of <bdi>تَنْصُرُ</bdi>?",
+   "back": "<div class=\"arabic\">اُنْصُرْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-149"
+  },
+  {
+   "type": "basic",
+   "front": "What is the amr of <bdi>تَنْصُرُونَ</bdi>?",
+   "back": "<div class=\"arabic\">اُنْصُرُوا</div>",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-150"
+  },
+  {
+   "type": "basic",
+   "front": "When does the <bdi>هَمْزَة الوَصْل</bdi> of the <bdi>أَمْر</bdi> take a ḍammah?",
+   "back": "When the verb's <bdi>عَيْن</bdi> has a ḍammah — <bdi>اُنْصُرْ</bdi>; otherwise it takes a kasrah — <bdi>اِضْرِبْ</bdi>, <bdi>اِفْتَحْ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-151"
+  },
+  {
+   "type": "basic",
+   "front": "How is a command given to a third person: “let him …”?",
+   "back": "With lām al-amr before the muḍāriʿ: <bdi>لِيَنْصُرْ</bdi>, “let him help”",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-152"
+  },
+  {
+   "type": "basic",
+   "front": "What vowel does lām al-amr normally take?",
+   "back": "A kasrah",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-153"
+  },
+  {
+   "type": "basic",
+   "front": "What vowel does <bdi>لَام الأَمْر</bdi> take after <bdi>وَ</bdi> or <bdi>فَـ</bdi>?",
+   "back": "A sukūn — <bdi>فَلْيَعْبُدُوا رَبَّ هَٰذَا البَيْتِ</bdi> (Quraysh 106:3)",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-154"
+  },
+  {
+   "type": "cloze",
+   "text": "<bdi>لَام الأَمْر</bdi> works with passive verbs too: from <bdi>لِيَنْصُرْ</bdi>, “let him help”, comes {{c1::<bdi>لِيُنْصَرْ</bdi>}}, “let him be helped”",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-155"
+  },
+  {
+   "type": "basic",
+   "front": "How is the <bdi>نَهْي</bdi>, the negative command, formed?",
+   "back": "Put <bdi>لَا النَّاهِيَة</bdi> before the <bdi>مُضَارِع</bdi> and make it <bdi>مَجْزُوم</bdi> — <bdi>لَا تَنْصُرْ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-156"
+  },
+  {
+   "type": "basic",
+   "front": "What do you call a <bdi>لَا</bdi> that makes the muḍāriʿ majzūm, as a prohibition?",
+   "back": "<div class=\"arabic\">لَا النَّاهِيَة</div>",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-157"
+  },
+  {
+   "type": "basic",
+   "front": "A <bdi>لَا</bdi> comes before a muḍāriʿ and leaves it unchanged. What kind of <bdi>لَا</bdi> is it?",
+   "back": "<bdi>لَا النَّافِيَة</bdi>: it only negates",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-158"
+  },
+  {
+   "type": "basic",
+   "front": "How do <bdi>لَا تَنْصُرْ</bdi> and <bdi>لَا تَنْصُرُ</bdi> differ in meaning?",
+   "back": "<bdi>لَا تَنْصُرْ</bdi>: “don't help”, a prohibition. <bdi>لَا تَنْصُرُ</bdi>: “you don't help” or “you won't help”, a negation",
+   "tier": 1,
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-159"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>What each particle does to the muḍāriʿ:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">meaning</th><th style=\"padding: 6px 8px\">the muḍāriʿ becomes</th></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَمْ</bdi></th><td style=\"padding: 6px 8px\">“did not”</td><td style=\"padding: 6px 8px\">{{c1::majzūm}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَنْ</bdi></th><td style=\"padding: 6px 8px\">“will never”</td><td style=\"padding: 6px 8px\">{{c2::manṣūb}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَا النَّافِيَة</bdi></th><td style=\"padding: 6px 8px\">“will not”</td><td style=\"padding: 6px 8px\">{{c3::unchanged: marfūʿ}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَا النَّاهِيَة</bdi></th><td style=\"padding: 6px 8px\">“don't!”</td><td style=\"padding: 6px 8px\">{{c1::majzūm}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَام الأَمْر</bdi></th><td style=\"padding: 6px 8px\">“let him …”</td><td style=\"padding: 6px 8px\">{{c1::majzūm}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-amr",
+    "sarf-overview"
+   ],
+   "id": "srf-160"
+  },
+  {
+   "type": "basic",
+   "front": "Which two abwāb of family one give an amr that begins with <bdi>اُ</bdi>?",
+   "back": "<bdi>نَصَرَ يَنْصُرُ</bdi> and <bdi>كَرُمَ يَكْرُمُ</bdi>: the ʿayn of their muḍāriʿ has a ḍammah, as in <bdi>اُنْصُرْ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-amr",
+    "sarf-overview"
+   ],
+   "id": "srf-161"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Taking apart <bdi>لَمْ يَكْتُبُوا</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root <bdi>ك ت ب</bdi>, bāb {{c1::<bdi>نَصَرَ يَنْصُرُ</bdi>}}</li><li>tense: muḍāriʿ, given a past meaning by <bdi>لَمْ</bdi></li><li>ṣīghah: {{c2::<bdi>هُمْ</bdi>}}</li><li>state: {{c3::majzūm}}, shown by {{c4::the dropped nūn}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-amr",
+    "sarf-overview"
+   ],
+   "id": "srf-162"
+  },
+  {
+   "type": "cloze",
+   "text": "Ṣarf's derived nouns, in the order taught: {{c1::ism al-fāʿil}} and {{c2::ism al-mafʿūl}}, {{c3::al-ṣifah al-mushabbahah}}, {{c4::ism al-mubālaghah}}, {{c5::ism al-tafḍīl}}, {{c6::ism al-ẓarf}} and {{c7::ism al-ālah}}.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-163"
+  },
+  {
+   "type": "basic",
+   "front": "Why are <bdi>اِسْم الفَاعِل</bdi> and <bdi>اِسْم المَفْعُول</bdi> <bdi>مُشْتَقّ</bdi>?",
+   "back": "They are derived from the <bdi>مَصْدَر</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-164"
+  },
+  {
+   "type": "basic",
+   "front": "In what sense are <bdi>اِسْم الفَاعِل</bdi> and <bdi>اِسْم المَفْعُول</bdi> each a <bdi>صِفَة</bdi>?",
+   "back": "As descriptive words — not the <bdi>صِفَة</bdi> of a <bdi>تَوْصِيفِيّ</bdi> phrase in naḥw",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-165"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>اِسْم الفَاعِل</bdi> (ism al-fāʿil)",
+   "meaning": "the active participle — a derived noun for the doer of the action, e.g. <bdi>نَاصِر</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-166"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>اِسْم المَفْعُول</bdi> (ism al-mafʿūl)",
+   "meaning": "the passive participle — a derived noun for the one the action is done to, e.g. <bdi>مَنْصُور</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-167"
+  },
+  {
+   "type": "basic",
+   "front": "How do <bdi>اِسْم الفَاعِل</bdi> and <bdi>اِسْم المَفْعُول</bdi> behave grammatically?",
+   "back": "Like any <bdi>اِسْم</bdi> — they follow its rules and are inflected like one",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-168"
+  },
+  {
+   "type": "basic",
+   "front": "How does the fāʿil differ from the ism al-fāʿil?",
+   "back": "The fāʿil is a naḥw role: the doer in a verbal sentence. The ism al-fāʿil is a ṣarf pattern: a derived noun that names the doer",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-169"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>الصِّفَة المُشَبَّهَة بِاسْم الفَاعِل</bdi> (al-ṣifah al-mushabbahah)",
+   "meaning": "the adjective resembling the active participle — a long-term or intrinsic quality; an emphatic way of being the doer",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-170"
+  },
+  {
+   "type": "cloze",
+   "text": "Common patterns of <bdi>الصِّفَة المُشَبَّهَة</bdi>: {{c1::<bdi>فَعِيل</bdi>}}, {{c2::<bdi>فَعُول</bdi>}}, and {{c3::<bdi>فَعْلَان</bdi>}}, feminine {{c4::<bdi>فَعْلَى</bdi>}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-171"
+  },
+  {
+   "type": "basic",
+   "front": "In some cases, what can <bdi>الصِّفَة المُشَبَّهَة</bdi> stand for?",
+   "back": "An <bdi>اِسْم المَفْعُول</bdi> — the one acted on, as a long-term or intrinsic quality",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-172"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>اِسْم المُبَالَغَة</bdi> (ism al-mubālaghah)",
+   "meaning": "the noun of exaggeration — a hyperbolic, emphatic adjective",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-173"
+  },
+  {
+   "type": "basic",
+   "front": "What is <bdi>اِسْم المُبَالَغَة</bdi> also called?",
+   "back": "<bdi>صِيغَة المُبَالَغَة</bdi> (ṣīghat al-mubālaghah)",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-174"
+  },
+  {
+   "type": "basic",
+   "front": "How does <bdi>اِسْم المُبَالَغَة</bdi> relate to <bdi>اِسْم الفَاعِل</bdi>?",
+   "back": "It is the ism fāʿil with more intensity — <bdi>عَالِم</bdi>, one who knows; <bdi>عَلَّام</bdi>, one who knows a great deal",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-175"
+  },
+  {
+   "type": "basic",
+   "front": "How many forms of <bdi>اِسْم المُبَالَغَة</bdi> can a single root yield?",
+   "back": "Sometimes several — <bdi>عَلِمَ</bdi> gives both <bdi>عَلَّام</bdi> and <bdi>عَلِيم</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-176"
+  },
+  {
+   "type": "cloze",
+   "text": "Some patterns of <bdi>اِسْم المُبَالَغَة</bdi>: {{c1::<bdi>فَعَّال</bdi>}}, {{c2::<bdi>مِفْعَال</bdi>}}, {{c3::<bdi>فَعُول</bdi>}}, {{c4::<bdi>فَعِيل</bdi>}} — and there are more",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-177"
+  },
+  {
+   "type": "basic",
+   "front": "A word on <bdi>فَعِيل</bdi> or <bdi>فَعُول</bdi> could be <bdi>الصِّفَة المُشَبَّهَة</bdi> or <bdi>اِسْم المُبَالَغَة</bdi>. What tells them apart?",
+   "back": "The meaning: a long-term, intrinsic quality makes it <bdi>الصِّفَة المُشَبَّهَة</bdi> — <bdi>كَرِيم</bdi>, generous by nature; the ism fāʿil's action with more intensity makes it <bdi>اِسْم المُبَالَغَة</bdi> — <bdi>غَفُور</bdi>, forgiving a great deal",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-178"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>اِسْم التَّفْضِيل</bdi> (ism al-tafḍīl)",
+   "meaning": "the noun of preference — the comparative and superlative, e.g. <bdi>أَكْبَر</bdi>, greater or greatest",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-179"
+  },
+  {
+   "type": "basic",
+   "front": "What is the pattern of <bdi>اِسْم التَّفْضِيل</bdi>?",
+   "back": "<bdi>أَفْعَلُ</bdi> — <bdi>أَكْبَرُ</bdi>, greater or greatest",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-180"
+  },
+  {
+   "type": "basic",
+   "front": "How is the comparative or superlative expressed for a <bdi>مَزِيد فِيه</bdi> verb?",
+   "back": "With <bdi>أَكْثَرُ</bdi> (more in number) or <bdi>أَشَدُّ</bdi> (more in intensity), followed by the verb's <bdi>مَصْدَر</bdi> — <bdi>أَكْثَرُ اسْتِغْفَارًا</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-181"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>اِسْم الظَّرْف</bdi> (ism al-ẓarf)",
+   "meaning": "the noun of time or place — names when or where an action happens",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-182"
+  },
+  {
+   "type": "basic",
+   "front": "What does <bdi>ظَرْف</bdi> literally mean?",
+   "back": "A container",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-183"
+  },
+  {
+   "type": "cloze",
+   "text": "Patterns of <bdi>اِسْم الظَّرْف</bdi>: {{c1::<bdi>مَفْعِل</bdi>}}, {{c2::<bdi>مَفْعَل</bdi>}}, {{c3::<bdi>مَفْعَلَة</bdi>}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-184"
+  },
+  {
+   "type": "basic",
+   "front": "What rule decides which pattern an <bdi>اِسْم الظَّرْف</bdi> takes?",
+   "back": "None that is hard and fast — each word's pattern is learned with the word",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-185"
+  },
+  {
+   "type": "basic",
+   "front": "From a verb that is not <bdi>ثُلَاثِيّ مُجَرَّد</bdi>, how is <bdi>اِسْم الظَّرْف</bdi> formed?",
+   "back": "On the pattern of its <bdi>اِسْم المَفْعُول</bdi> — <bdi>مُجْتَمَع</bdi>, a meeting place, from <bdi>اِجْتَمَعَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-186"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>اِسْم الآلَة</bdi> (ism al-ālah)",
+   "meaning": "the noun of instrument — a tool used for an action, e.g. <bdi>مِفْتَاح</bdi>, a tool for opening",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-187"
+  },
+  {
+   "type": "cloze",
+   "text": "Patterns of <bdi>اِسْم الآلَة</bdi>: {{c1::<bdi>مِفْعَل</bdi>}}, {{c2::<bdi>مِفْعَلَة</bdi>}}, {{c3::<bdi>مِفْعَال</bdi>}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-188"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><th class=\"arabic\" colspan=3>اِسْمُ الآلَةِ</th></tr><tr><th class=\"arabic\">مُفْرَدٌ</th><th class=\"arabic\">مُثَنًّى</th><th class=\"arabic\">جَمْعٌ</th></tr><tr><td class=\"arabic\">مِفْعَلٌ</td><td class=\"arabic\">{{c1::مِفْعَلَانِ}}</td><td class=\"arabic\">{{c2::مَفَاعِلُ}}</td></tr><tr><td class=\"arabic\">مِفْعَلَةٌ</td><td class=\"arabic\">{{c1::مِفْعَلَتَانِ}}</td><td class=\"arabic\">{{c2::مَفَاعِلُ}}</td></tr><tr><td class=\"arabic\">مِفْعَالٌ</td><td class=\"arabic\">{{c1::مِفْعَالَانِ}}</td><td class=\"arabic\">{{c2::مَفَاعِيلُ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-189"
+  },
+  {
+   "type": "basic",
+   "front": "Which two derived nouns share the pattern <bdi>مِفْعَال</bdi>?",
+   "back": "<bdi>اِسْم المُبَالَغَة</bdi>, as in <bdi>مِقْدَام</bdi>, very bold; and <bdi>اِسْم الآلَة</bdi>, as in <bdi>مِفْتَاح</bdi>, a key",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-190"
+  },
+  {
+   "type": "basic",
+   "front": "An unvowelled word fits both a place pattern and a tool pattern. Which reading should you try first, and why?",
+   "back": "The <bdi>اِسْم الظَّرْف</bdi>: it is more common than the <bdi>اِسْم الآلَة</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-191"
+  },
+  {
+   "type": "basic",
+   "front": "What do <bdi>الصِّفَة المُشَبَّهَة</bdi>, <bdi>اِسْم المُبَالَغَة</bdi>, <bdi>اِسْم التَّفْضِيل</bdi>, <bdi>اِسْم الظَّرْف</bdi> and <bdi>اِسْم الآلَة</bdi> have in common?",
+   "back": "Their own patterns come only from <bdi>ثُلَاثِيّ مُجَرَّد</bdi> verbs",
+   "tier": 1,
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-192"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>نُون التَّوْكِيد</bdi> (nūn al-tawkīd)",
+   "meaning": "the nūn of emphasis — added to a verb to make it emphatic",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-193"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">نُون التَّوْكِيد الثَّقِيلَة</div>",
+   "meaning": "the heavy nūn of emphasis, with a shaddah: <bdi>لَيَفْتَحَنَّ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-194"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">نُون التَّوْكِيد الخَفِيفَة</div>",
+   "meaning": "the light nūn of emphasis, without a shaddah: <bdi>لَيَفْتَحَنْ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-195"
+  },
+  {
+   "type": "basic",
+   "front": "What does <bdi>نُون التَّوْكِيد</bdi> do to the time a <bdi>مُضَارِع</bdi> refers to?",
+   "back": "Restricts it to the future",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-196"
+  },
+  {
+   "type": "basic",
+   "front": "What often comes with <bdi>نُون التَّوْكِيد</bdi>, though it isn't required?",
+   "back": "<bdi>لَام التَّوْكِيد</bdi>, the lām of emphasis — <bdi>لَيَفْتَحَنَّ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-197"
+  },
+  {
+   "type": "basic",
+   "front": "What is nūn al-tawkīd al-khafīfah mostly used for?",
+   "back": "Flow",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-198"
+  },
+  {
+   "type": "basic",
+   "front": "Where does <bdi>نُون التَّوْكِيد الخَفِيفَة</bdi> appear in the Qurʾān?",
+   "back": "Twice: <bdi>لَنَسْفَعًا بِالنَّاصِيَةِ</bdi> (96:15), and <bdi>وَلَيَكُونًا مِنَ الصَّاغِرِينَ</bdi> (12:32), right after <bdi>لَيُسْجَنَنَّ</bdi> with the heavy nūn",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-199"
+  },
+  {
+   "type": "basic",
+   "front": "Which forms cannot take <bdi>نُون التَّوْكِيد الخَفِيفَة</bdi>?",
+   "back": "The duals and the feminine plurals",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-200"
+  },
+  {
+   "type": "basic",
+   "front": "What problem does <bdi>نُون التَّوْكِيد</bdi> cause in pronunciation?",
+   "back": "<bdi>اِلْتِقَاء السَّاكِنَيْن</bdi> — two sukūns meeting",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-201"
+  },
+  {
+   "type": "basic",
+   "front": "With <bdi>نُون التَّوْكِيد</bdi>, what happens to the verb's lām in the forms with no suffix?",
+   "back": "Its ḍammah becomes a fatḥah — <bdi>يَفْتَحُ</bdi> → <bdi>يَفْتَحَنَّ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-202"
+  },
+  {
+   "type": "basic",
+   "front": "With <bdi>نُون التَّوْكِيد</bdi>, what happens to the <bdi>نُون الإِعْرَاب</bdi>?",
+   "back": "It drops — <bdi>يَفْتَحُونَ</bdi> → <bdi>يَفْتَحُنَّ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-203"
+  },
+  {
+   "type": "basic",
+   "front": "With <bdi>نُون التَّوْكِيد</bdi>, what happens to the pronouns wāw and yāʾ?",
+   "back": "They drop, and the vowel before them stays — <bdi>يَفْتَحُنَّ</bdi>, <bdi>تَفْتَحِنَّ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-204"
+  },
+  {
+   "type": "basic",
+   "front": "Why does the dual keep its alif before <bdi>نُون التَّوْكِيد</bdi>, despite the two sukūns meeting?",
+   "back": "So that it isn't confused with the singular — <bdi>يَفْتَحَانِّ</bdi>, not <bdi>يَفْتَحَنَّ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-205"
+  },
+  {
+   "type": "basic",
+   "front": "With <bdi>نُون التَّوْكِيد</bdi>, what is added to the feminine plural?",
+   "back": "An alif after its nūn — <bdi>يَفْتَحْنَانِّ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-206"
+  },
+  {
+   "type": "basic",
+   "front": "What vowel does <bdi>نُون التَّوْكِيد الثَّقِيلَة</bdi> take?",
+   "back": "A fatḥah — except after an alif (the dual and the feminine plural), where it takes a kasrah: <bdi>يَفْتَحَانِّ</bdi>, <bdi>يَفْتَحْنَانِّ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-207"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">يَفْتَحُ ← {{c1::يَفْتَحَنَّ}}<br>يَفْتَحَانِ ← {{c2::يَفْتَحَانِّ}}<br>يَفْتَحُونَ ← {{c3::يَفْتَحُنَّ}}<br>تَفْتَحِينَ ← {{c4::تَفْتَحِنَّ}}<br>يَفْتَحْنَ ← {{c5::يَفْتَحْنَانِّ}}</div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-208"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ثُلَاثِيّ</bdi> (thulāthī)",
+   "meaning": "having three root letters — the vast majority of verbs",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-209"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>رُبَاعِيّ</bdi> (rubāʿī)",
+   "meaning": "having four root letters — rare",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-210"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>حُرُوف زَائِدَة</bdi> (ḥurūf zāʾidah)",
+   "meaning": "the added letters in the <bdi>هُوَ</bdi> form of a <bdi>مَزِيد فِيه</bdi> verb",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-211"
+  },
+  {
+   "type": "basic",
+   "front": "What is each <bdi>بَاب</bdi> of the <bdi>مَزِيد فِيه</bdi> named after?",
+   "back": "Its <bdi>مَصْدَر</bdi>, put on the letters fāʾ, ʿayn, lām — as in <bdi>تَفْعِيل</bdi> and <bdi>مُفَاعَلَة</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-212"
+  },
+  {
+   "type": "basic",
+   "front": "Besides the <bdi>مَصْدَر</bdi> it's named after, how is each <bdi>بَاب</bdi> of the <bdi>مَزِيد فِيه</bdi> labelled?",
+   "back": "With a Roman numeral: <bdi>تَفْعِيل</bdi> is II, and <bdi>مُفَاعَلَة</bdi> is III",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-213"
+  },
+  {
+   "type": "cloze",
+   "text": "The mazīd abwāb taught, by number: II {{c1::<bdi>بَاب التَّفْعِيل</bdi>}}, III {{c2::<bdi>بَاب المُفَاعَلَة</bdi>}}, IV {{c3::<bdi>بَاب الإِفْعَال</bdi>}}, V {{c4::<bdi>بَاب التَّفَعُّل</bdi>}}, VI {{c5::<bdi>بَاب التَّفَاعُل</bdi>}}, VII {{c6::<bdi>بَاب الاِنْفِعَال</bdi>}}, VIII {{c7::<bdi>بَاب الاِفْتِعَال</bdi>}} and X {{c8::<bdi>بَاب الاِسْتِفْعَال</bdi>}}.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-214"
+  },
+  {
+   "type": "basic",
+   "front": "What do many <bdi>مَزِيد فِيه</bdi> abwāb lack in the <bdi>أَمْر</bdi>, unlike family one?",
+   "back": "A <bdi>هَمْزَة الوَصْل</bdi>: the <bdi>أَمْر</bdi> of <bdi>تَفْعِيل</bdi> is <bdi>فَعِّلْ</bdi>, and the <bdi>أَمْر</bdi> of <bdi>مُفَاعَلَة</bdi> is <bdi>فَاعِلْ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-215"
+  },
+  {
+   "type": "basic",
+   "front": "How are the <bdi>اِسْم الفَاعِل</bdi> and the <bdi>اِسْم المَفْعُول</bdi> of a <bdi>مَزِيد فِيه</bdi> verb formed?",
+   "back": "Change the <bdi>حَرْف المُضَارِع</bdi> to a mīm with a ḍammah. The letter before the last then takes a kasrah in the <bdi>اِسْم الفَاعِل</bdi> (<bdi>مُفَعِّلٌ</bdi>) and a fatḥah in the <bdi>اِسْم المَفْعُول</bdi> (<bdi>مُفَعَّلٌ</bdi>).",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-216"
+  },
+  {
+   "type": "basic",
+   "front": "Which verb forms already begin with a ḍammah, so the present-passive rule changes nothing there?",
+   "back": "Forms 2, 3 and 4",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-217"
+  },
+  {
+   "type": "basic",
+   "front": "Which verb forms already carry a fatḥah on the penultimate letter?",
+   "back": "Forms 5 and 6",
+   "tier": 1,
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-218"
+  },
+  {
+   "type": "cloze",
+   "text": "Built on the muḍāriʿ: {{c1::the amr}}, by dropping its prefix; {{c2::the nahy}}, with <bdi>لَا</bdi> before it and the ending majzūm; and, in the mazīd fīh, {{c3::the ism al-fāʿil and the ism al-mafʿūl}}, by turning its prefix into <bdi>مُ</bdi>.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-mazid",
+    "sarf-overview"
+   ],
+   "id": "srf-219"
+  },
+  {
+   "type": "basic",
+   "front": "Which two derived nouns have their own patterns in every verb family, not only family one?",
+   "back": "The ism al-fāʿil and the ism al-mafʿūl",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-mazid",
+    "sarf-overview"
+   ],
+   "id": "srf-220"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفْعِيل — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">فَعَّلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.1 · Mazīd › II · bāb al-tafʿīl",
+   "tags": [
+    "sarf",
+    "sarf-tafil"
+   ],
+   "id": "srf-221"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفْعِيل — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يُفَعِّلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.1 · Mazīd › II · bāb al-tafʿīl",
+   "tags": [
+    "sarf",
+    "sarf-tafil"
+   ],
+   "id": "srf-222"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفْعِيل — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُفَعِّلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.1 · Mazīd › II · bāb al-tafʿīl",
+   "tags": [
+    "sarf",
+    "sarf-tafil"
+   ],
+   "id": "srf-223"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفْعِيل — المَاضِي المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">فُعِّلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.1 · Mazīd › II · bāb al-tafʿīl",
+   "tags": [
+    "sarf",
+    "sarf-tafil"
+   ],
+   "id": "srf-224"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفْعِيل — المُضَارِع المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">يُفَعَّلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.1 · Mazīd › II · bāb al-tafʿīl",
+   "tags": [
+    "sarf",
+    "sarf-tafil"
+   ],
+   "id": "srf-225"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفْعِيل — اِسْم المَفْعُول وَالظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُفَعَّلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.1 · Mazīd › II · bāb al-tafʿīl",
+   "tags": [
+    "sarf",
+    "sarf-tafil"
+   ],
+   "id": "srf-226"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفْعِيل — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">فَعِّلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.1 · Mazīd › II · bāb al-tafʿīl",
+   "tags": [
+    "sarf",
+    "sarf-tafil"
+   ],
+   "id": "srf-227"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفْعِيل — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تُفَعِّلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.1 · Mazīd › II · bāb al-tafʿīl",
+   "tags": [
+    "sarf",
+    "sarf-tafil"
+   ],
+   "id": "srf-228"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">صَرَّفَ</td><td class=\"arabic\">{{c1::يُصَرِّفُ}}</td><td class=\"arabic\">{{c2::تَصْرِيفًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُصَرِّفٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">وَ</span>{{c4::صُرِّفَ}}</td><td class=\"arabic\">{{c5::يُصَرَّفُ}}</td><td class=\"arabic\">{{c2::تَصْرِيفًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c6::مُصَرَّفٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::صَرِّفْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تُصَرِّفْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c6::مُصَرَّفٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 12.1 · Mazīd › II · bāb al-tafʿīl",
+   "tags": [
+    "sarf",
+    "sarf-tafil"
+   ],
+   "id": "srf-229"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب المُفَاعَلَة — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">فَاعَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-230"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب المُفَاعَلَة — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يُفَاعِلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-231"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب المُفَاعَلَة — المَصْدَرَان</div>",
+   "meaning": "<div class=\"arabic\">مُفَاعَلَةٌ وَفِعَالٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-232"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب المُفَاعَلَة — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُفَاعِلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-233"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب المُفَاعَلَة — المَاضِي المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">فُوعِلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-234"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب المُفَاعَلَة — المُضَارِع المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">يُفَاعَلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-235"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب المُفَاعَلَة — اِسْم المَفْعُول وَالظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُفَاعَلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-236"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب المُفَاعَلَة — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">فَاعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-237"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب المُفَاعَلَة — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تُفَاعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-238"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">قَاتَلَ</td><td class=\"arabic\">{{c1::يُقَاتِلُ}}</td><td class=\"arabic\">{{c2::مُقَاتَلَةً}} <span style=\"color: var(--muted)\">وَ</span>{{c10::قِتَالًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُقَاتِلٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">وَ</span>{{c4::قُوتِلَ}}</td><td class=\"arabic\">{{c5::يُقَاتَلُ}}</td><td class=\"arabic\">{{c2::مُقَاتَلَةً}} <span style=\"color: var(--muted)\">وَ</span>{{c10::قِتَالًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c6::مُقَاتَلٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::قَاتِلْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تُقَاتِلْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c6::مُقَاتَلٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 12.2 · Mazīd › III · bāb al-mufāʿalah",
+   "tags": [
+    "sarf",
+    "sarf-mufaala"
+   ],
+   "id": "srf-239"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الإِفْعَال — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">أَفْعَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.3 · Mazīd › IV · bāb al-ifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-ifaal"
+   ],
+   "id": "srf-240"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الإِفْعَال — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يُفْعِلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.3 · Mazīd › IV · bāb al-ifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-ifaal"
+   ],
+   "id": "srf-241"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الإِفْعَال — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُفْعِلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.3 · Mazīd › IV · bāb al-ifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-ifaal"
+   ],
+   "id": "srf-242"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الإِفْعَال — المَاضِي المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">أُفْعِلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.3 · Mazīd › IV · bāb al-ifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-ifaal"
+   ],
+   "id": "srf-243"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الإِفْعَال — المُضَارِع المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">يُفْعَلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.3 · Mazīd › IV · bāb al-ifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-ifaal"
+   ],
+   "id": "srf-244"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الإِفْعَال — اِسْم المَفْعُول وَالظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُفْعَلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.3 · Mazīd › IV · bāb al-ifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-ifaal"
+   ],
+   "id": "srf-245"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الإِفْعَال — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">أَفْعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.3 · Mazīd › IV · bāb al-ifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-ifaal"
+   ],
+   "id": "srf-246"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الإِفْعَال — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تُفْعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.3 · Mazīd › IV · bāb al-ifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-ifaal"
+   ],
+   "id": "srf-247"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">أَكْرَمَ</td><td class=\"arabic\">{{c1::يُكْرِمُ}}</td><td class=\"arabic\">{{c2::إِكْرَامًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُكْرِمٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">وَ</span>{{c4::أُكْرِمَ}}</td><td class=\"arabic\">{{c5::يُكْرَمُ}}</td><td class=\"arabic\">{{c2::إِكْرَامًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c6::مُكْرَمٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::أَكْرِمْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تُكْرِمْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c6::مُكْرَمٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 12.3 · Mazīd › IV · bāb al-ifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-ifaal"
+   ],
+   "id": "srf-248"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعُّل — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">تَفَعَّلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.4 · Mazīd › V · bāb al-tafaʿʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaul"
+   ],
+   "id": "srf-249"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعُّل — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يَتَفَعَّلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.4 · Mazīd › V · bāb al-tafaʿʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaul"
+   ],
+   "id": "srf-250"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعُّل — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُتَفَعِّلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.4 · Mazīd › V · bāb al-tafaʿʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaul"
+   ],
+   "id": "srf-251"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعُّل — المَاضِي المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">تُفُعِّلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.4 · Mazīd › V · bāb al-tafaʿʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaul"
+   ],
+   "id": "srf-252"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعُّل — المُضَارِع المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">يُتَفَعَّلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.4 · Mazīd › V · bāb al-tafaʿʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaul"
+   ],
+   "id": "srf-253"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعُّل — اِسْم المَفْعُول وَالظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُتَفَعَّلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.4 · Mazīd › V · bāb al-tafaʿʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaul"
+   ],
+   "id": "srf-254"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعُّل — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">تَفَعَّلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.4 · Mazīd › V · bāb al-tafaʿʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaul"
+   ],
+   "id": "srf-255"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعُّل — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تَتَفَعَّلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.4 · Mazīd › V · bāb al-tafaʿʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaul"
+   ],
+   "id": "srf-256"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">تَقَبَّلَ</td><td class=\"arabic\">{{c1::يَتَقَبَّلُ}}</td><td class=\"arabic\">{{c2::تَقَبُّلًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُتَقَبِّلٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">وَ</span>{{c4::تُقُبِّلَ}}</td><td class=\"arabic\">{{c5::يُتَقَبَّلُ}}</td><td class=\"arabic\">{{c2::تَقَبُّلًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c6::مُتَقَبَّلٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::تَقَبَّلْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تَتَقَبَّلْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c6::مُتَقَبَّلٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 12.4 · Mazīd › V · bāb al-tafaʿʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaul"
+   ],
+   "id": "srf-257"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَاعُل — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">تَفَاعَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.5 · Mazīd › VI · bāb al-tafāʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaaul"
+   ],
+   "id": "srf-258"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَاعُل — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يَتَفَاعَلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.5 · Mazīd › VI · bāb al-tafāʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaaul"
+   ],
+   "id": "srf-259"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَاعُل — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُتَفَاعِلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.5 · Mazīd › VI · bāb al-tafāʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaaul"
+   ],
+   "id": "srf-260"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَاعُل — المَاضِي المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">تُفُوعِلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.5 · Mazīd › VI · bāb al-tafāʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaaul"
+   ],
+   "id": "srf-261"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَاعُل — المُضَارِع المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">يُتَفَاعَلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.5 · Mazīd › VI · bāb al-tafāʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaaul"
+   ],
+   "id": "srf-262"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَاعُل — اِسْم المَفْعُول وَالظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُتَفَاعَلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.5 · Mazīd › VI · bāb al-tafāʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaaul"
+   ],
+   "id": "srf-263"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَاعُل — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">تَفَاعَلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.5 · Mazīd › VI · bāb al-tafāʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaaul"
+   ],
+   "id": "srf-264"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَاعُل — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تَتَفَاعَلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.5 · Mazīd › VI · bāb al-tafāʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaaul"
+   ],
+   "id": "srf-265"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">تَقَابَلَ</td><td class=\"arabic\">{{c1::يَتَقَابَلُ}}</td><td class=\"arabic\">{{c2::تَقَابُلًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُتَقَابِلٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">وَ</span>{{c4::تُقُوبِلَ}}</td><td class=\"arabic\">{{c5::يُتَقَابَلُ}}</td><td class=\"arabic\">{{c2::تَقَابُلًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c6::مُتَقَابَلٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::تَقَابَلْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تَتَقَابَلْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c6::مُتَقَابَلٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 12.5 · Mazīd › VI · bāb al-tafāʿul",
+   "tags": [
+    "sarf",
+    "sarf-tafaaul"
+   ],
+   "id": "srf-266"
+  },
+  {
+   "type": "basic",
+   "front": "In <bdi>بَاب التَّفَعُّل</bdi> and <bdi>بَاب التَّفَاعُل</bdi>, which <bdi>مُضَارِع</bdi> forms can drop a <bdi>تَاء</bdi>?",
+   "back": "Those that begin with <bdi>تَـ</bdi>: the two <bdi>تَاء</bdi>s can become one, so <bdi>تَتَقَبَّلُ</bdi> becomes <bdi>تَقَبَّلُ</bdi>, as in <bdi>تَنَزَّلُ المَلَائِكَةُ</bdi> (97:4). The <bdi>يَـ</bdi> forms, like <bdi>يَتَقَبَّلُ</bdi>, keep both letters.",
+   "tier": 1,
+   "science": "Ṣarf › 12.6 · Mazīd › V and VI: the two tāʾ rules",
+   "tags": [
+    "sarf",
+    "sarf-taa-rules"
+   ],
+   "id": "srf-267"
+  },
+  {
+   "type": "basic",
+   "front": "In <bdi>بَاب التَّفَعُّل</bdi> and <bdi>بَاب التَّفَاعُل</bdi>, what happens to the <bdi>تَاء</bdi> when the <bdi>فَاء</bdi> of the verb is a letter like <bdi>ز</bdi> or <bdi>د</bdi>?",
+   "back": "It merges into the <bdi>فَاء</bdi>, which is doubled. The word now starts with a sākin letter, so a <bdi>هَمْزَة الوَصْل</bdi> is added: <bdi>تَزَمَّلَ</bdi> becomes <bdi>اِزَّمَّلَ</bdi>. So <bdi>المُزَّمِّل</bdi> is <bdi>المُتَزَمِّل</bdi>, and <bdi>المُدَّثِّر</bdi> is <bdi>المُتَدَثِّر</bdi>.",
+   "tier": 1,
+   "science": "Ṣarf › 12.6 · Mazīd › V and VI: the two tāʾ rules",
+   "tags": [
+    "sarf",
+    "sarf-taa-rules"
+   ],
+   "id": "srf-268"
+  },
+  {
+   "type": "basic",
+   "front": "Why does <bdi>بَاب الاِنْفِعَال</bdi> have no <bdi>مَجْهُول</bdi>?",
+   "back": "It's intransitive: it means undergoing an action, as in <bdi>اِنْكَسَرَ</bdi>, “it broke”. There's no object to become the subject.",
+   "tier": 1,
+   "science": "Ṣarf › 12.7 · Mazīd › VII · bāb al-infiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-infiaal"
+   ],
+   "id": "srf-269"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِنْفِعَال — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">اِنْفَعَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.7 · Mazīd › VII · bāb al-infiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-infiaal"
+   ],
+   "id": "srf-270"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِنْفِعَال — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يَنْفَعِلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.7 · Mazīd › VII · bāb al-infiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-infiaal"
+   ],
+   "id": "srf-271"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِنْفِعَال — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُنْفَعِلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.7 · Mazīd › VII · bāb al-infiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-infiaal"
+   ],
+   "id": "srf-272"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِنْفِعَال — الظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُنْفَعَلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.7 · Mazīd › VII · bāb al-infiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-infiaal"
+   ],
+   "id": "srf-273"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِنْفِعَال — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">اِنْفَعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.7 · Mazīd › VII · bāb al-infiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-infiaal"
+   ],
+   "id": "srf-274"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِنْفِعَال — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تَنْفَعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.7 · Mazīd › VII · bāb al-infiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-infiaal"
+   ],
+   "id": "srf-275"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">اِنْفَطَرَ</td><td class=\"arabic\">{{c1::يَنْفَطِرُ}}</td><td class=\"arabic\">{{c2::اِنْفِطَارًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُنْفَطِرٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::اِنْفَطِرْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تَنْفَطِرْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c9::مُنْفَطَرٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 12.7 · Mazīd › VII · bāb al-infiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-infiaal"
+   ],
+   "id": "srf-276"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِفْتِعَال — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">اِفْتَعَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.8 · Mazīd › VIII · bāb al-iftiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-iftiaal"
+   ],
+   "id": "srf-277"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِفْتِعَال — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يَفْتَعِلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.8 · Mazīd › VIII · bāb al-iftiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-iftiaal"
+   ],
+   "id": "srf-278"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِفْتِعَال — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُفْتَعِلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.8 · Mazīd › VIII · bāb al-iftiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-iftiaal"
+   ],
+   "id": "srf-279"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِفْتِعَال — المَاضِي المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">اُفْتُعِلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.8 · Mazīd › VIII · bāb al-iftiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-iftiaal"
+   ],
+   "id": "srf-280"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِفْتِعَال — المُضَارِع المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">يُفْتَعَلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.8 · Mazīd › VIII · bāb al-iftiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-iftiaal"
+   ],
+   "id": "srf-281"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِفْتِعَال — اِسْم المَفْعُول وَالظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُفْتَعَلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.8 · Mazīd › VIII · bāb al-iftiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-iftiaal"
+   ],
+   "id": "srf-282"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِفْتِعَال — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">اِفْتَعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.8 · Mazīd › VIII · bāb al-iftiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-iftiaal"
+   ],
+   "id": "srf-283"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِفْتِعَال — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تَفْتَعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.8 · Mazīd › VIII · bāb al-iftiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-iftiaal"
+   ],
+   "id": "srf-284"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">اِجْتَنَبَ</td><td class=\"arabic\">{{c1::يَجْتَنِبُ}}</td><td class=\"arabic\">{{c2::اِجْتِنَابًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُجْتَنِبٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">وَ</span>{{c4::اُجْتُنِبَ}}</td><td class=\"arabic\">{{c5::يُجْتَنَبُ}}</td><td class=\"arabic\">{{c2::اِجْتِنَابًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c6::مُجْتَنَبٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::اِجْتَنِبْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تَجْتَنِبْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c6::مُجْتَنَبٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 12.8 · Mazīd › VIII · bāb al-iftiʿāl",
+   "tags": [
+    "sarf",
+    "sarf-iftiaal"
+   ],
+   "id": "srf-285"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِسْتِفْعَال — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">اِسْتَفْعَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.9 · Mazīd › X · bāb al-istifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-istifaal"
+   ],
+   "id": "srf-286"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِسْتِفْعَال — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يَسْتَفْعِلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.9 · Mazīd › X · bāb al-istifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-istifaal"
+   ],
+   "id": "srf-287"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِسْتِفْعَال — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُسْتَفْعِلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.9 · Mazīd › X · bāb al-istifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-istifaal"
+   ],
+   "id": "srf-288"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِسْتِفْعَال — المَاضِي المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">اُسْتُفْعِلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.9 · Mazīd › X · bāb al-istifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-istifaal"
+   ],
+   "id": "srf-289"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِسْتِفْعَال — المُضَارِع المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">يُسْتَفْعَلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.9 · Mazīd › X · bāb al-istifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-istifaal"
+   ],
+   "id": "srf-290"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِسْتِفْعَال — اِسْم المَفْعُول وَالظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُسْتَفْعَلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.9 · Mazīd › X · bāb al-istifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-istifaal"
+   ],
+   "id": "srf-291"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِسْتِفْعَال — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">اِسْتَفْعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.9 · Mazīd › X · bāb al-istifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-istifaal"
+   ],
+   "id": "srf-292"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الاِسْتِفْعَال — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تَسْتَفْعِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 12.9 · Mazīd › X · bāb al-istifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-istifaal"
+   ],
+   "id": "srf-293"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">اِسْتَنْصَرَ</td><td class=\"arabic\">{{c1::يَسْتَنْصِرُ}}</td><td class=\"arabic\">{{c2::اِسْتِنْصَارًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُسْتَنْصِرٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">وَ</span>{{c4::اُسْتُنْصِرَ}}</td><td class=\"arabic\">{{c5::يُسْتَنْصَرُ}}</td><td class=\"arabic\">{{c2::اِسْتِنْصَارًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c6::مُسْتَنْصَرٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::اِسْتَنْصِرْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تَسْتَنْصِرْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c6::مُسْتَنْصَرٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 12.9 · Mazīd › X · bāb al-istifʿāl",
+   "tags": [
+    "sarf",
+    "sarf-istifaal"
+   ],
+   "id": "srf-294"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Taking apart <bdi>لَا تُكْرِمُوا</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root <bdi>ك ر م</bdi>, {{c1::<bdi>بَاب الإِفْعَال</bdi>, IV}}</li><li>ṣīghah: {{c2::<bdi>أَنْتُمْ</bdi>}}</li><li>voice: maʿlūm. In bāb IV the prefix takes a ḍammah in both voices; the kasrah before the last letter shows it is active</li><li>state: majzūm, shown by the dropped nūn, so this <bdi>لَا</bdi> is {{c3::<bdi>لَا النَّاهِيَة</bdi>: “don’t honour”}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-istifaal",
+    "sarf-overview"
+   ],
+   "id": "srf-295"
+  },
+  {
+   "type": "basic",
+   "front": "In a <bdi>رُبَاعِيّ</bdi> verb, what is the fourth root letter counted as?",
+   "back": "A second <bdi>لَام الكَلِمَة</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-296"
+  },
+  {
+   "type": "basic",
+   "front": "What are the two kinds of <bdi>رُبَاعِيّ</bdi> verb?",
+   "back": "One repeats a pair of letters, like <bdi>زَلْزَلَ</bdi> and <bdi>دَمْدَمَ</bdi>; the other has four different letters, like <bdi>بَعْثَرَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-297"
+  },
+  {
+   "type": "basic",
+   "front": "Which bāb is the rubāʿī mujarrad?",
+   "back": "<div class=\"arabic\">بَاب الفَعْلَلَة: فَعْلَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-298"
+  },
+  {
+   "type": "basic",
+   "front": "Which bāb of the rubāʿī mazīd fīh is taught in class?",
+   "back": "<div class=\"arabic\">بَاب التَّفَعْلُل: تَفَعْلَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-299"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الفَعْلَلَة — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">فَعْلَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-300"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الفَعْلَلَة — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يُفَعْلِلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-301"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الفَعْلَلَة — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُفَعْلِلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-302"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الفَعْلَلَة — المَاضِي المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">فُعْلِلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-303"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الفَعْلَلَة — المُضَارِع المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">يُفَعْلَلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-304"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الفَعْلَلَة — اِسْم المَفْعُول وَالظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُفَعْلَلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-305"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الفَعْلَلَة — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">فَعْلِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-306"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب الفَعْلَلَة — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تُفَعْلِلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-307"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">بَعْثَرَ</td><td class=\"arabic\">{{c1::يُبَعْثِرُ}}</td><td class=\"arabic\">{{c2::بَعْثَرَةً}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُبَعْثِرٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">وَ</span>{{c4::بُعْثِرَ}}</td><td class=\"arabic\">{{c5::يُبَعْثَرُ}}</td><td class=\"arabic\">{{c2::بَعْثَرَةً}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c6::مُبَعْثَرٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::بَعْثِرْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تُبَعْثِرْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c6::مُبَعْثَرٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-308"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعْلُل — المَاضِي</div>",
+   "meaning": "<div class=\"arabic\">تَفَعْلَلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-309"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعْلُل — المُضَارِع</div>",
+   "meaning": "<div class=\"arabic\">يَتَفَعْلَلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-310"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعْلُل — اِسْم الفَاعِل</div>",
+   "meaning": "<div class=\"arabic\">مُتَفَعْلِلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-311"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعْلُل — المَاضِي المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">تُفُعْلِلَ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-312"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعْلُل — المُضَارِع المَجْهُول</div>",
+   "meaning": "<div class=\"arabic\">يُتَفَعْلَلُ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-313"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعْلُل — اِسْم المَفْعُول وَالظَّرْف</div>",
+   "meaning": "<div class=\"arabic\">مُتَفَعْلَلٌ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-314"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعْلُل — الأَمْر</div>",
+   "meaning": "<div class=\"arabic\">تَفَعْلَلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-315"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">بَاب التَّفَعْلُل — النَّهْي</div>",
+   "meaning": "<div class=\"arabic\">لَا تَتَفَعْلَلْ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-316"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><td class=\"arabic\">تَسَرْبَلَ</td><td class=\"arabic\">{{c1::يَتَسَرْبَلُ}}</td><td class=\"arabic\">{{c2::تَسَرْبُلًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c3::مُتَسَرْبِلٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">وَ</span>{{c4::تُسُرْبِلَ}}</td><td class=\"arabic\">{{c5::يُتَسَرْبَلُ}}</td><td class=\"arabic\">{{c2::تَسَرْبُلًا}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">فَهُوَ</span> {{c6::مُتَسَرْبَلٌ}}</td></tr><tr><td class=\"arabic\"><span style=\"color: var(--muted)\">الأَمْرُ مِنْهُ</span> {{c7::تَسَرْبَلْ}}</td><td class=\"arabic\"><span style=\"color: var(--muted)\">وَالنَّهْيُ عَنْهُ</span> {{c8::لَا تَتَسَرْبَلْ}}</td><td class=\"arabic\" colspan=2><span style=\"color: var(--muted)\">وَالظَّرْفُ مِنْهُ</span> {{c6::مُتَسَرْبَلٌ}}</td></tr></table></div>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 13 · Rubāʿī verbs",
+   "tags": [
+    "sarf",
+    "sarf-rubai"
+   ],
+   "id": "srf-317"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The families of verbs:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">no added letters<br>(mujarrad)</th><th style=\"padding: 6px 8px\">added letters<br>(mazīd fīh)</th></tr><tr><th style=\"padding: 6px 8px\">three root letters<br>(thulāthī)</th><td style=\"padding: 6px 8px\">{{c1::family one: the six abwāb}}</td><td style=\"padding: 6px 8px\">{{c2::the numbered abwāb, II to X}}</td></tr><tr><th style=\"padding: 6px 8px\">four root letters<br>(rubāʿī)</th><td style=\"padding: 6px 8px\">{{c3::<bdi>بَاب الفَعْلَلَة</bdi>}}</td><td style=\"padding: 6px 8px\">{{c4::<bdi>بَاب التَّفَعْلُل</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-rubai",
+    "sarf-overview"
+   ],
+   "id": "srf-318"
+  },
+  {
+   "type": "cloze",
+   "text": "For ṣarf, the Arabic letters fall into three groups: {{c1::the hamzah}}, {{c2::the weak letters, <bdi>حُرُوف العِلَّة</bdi>}} and {{c3::the sound letters, <bdi>حُرُوف صَحِيحَة</bdi> — all the rest}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-319"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>حَرْف العِلَّة</bdi> (ḥarf al-ʿillah)",
+   "meaning": "a weak letter: <bdi>ا</bdi>, <bdi>و</bdi> or <bdi>ي</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-320"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>صَحِيح</bdi> (ṣaḥīḥ), of a verb",
+   "meaning": "a regular, “sound” verb — no hamzah, no doubled letter and no weak letter among its roots",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-321"
+  },
+  {
+   "type": "basic",
+   "front": "How do some grammarians use <bdi>صَحِيح</bdi> and <bdi>سَالِم</bdi> differently from the class?",
+   "back": "For them <bdi>صَحِيح</bdi> is any verb that isn't <bdi>مُعْتَلّ</bdi>, and <bdi>سَالِم</bdi> is the sub-type that matches the class's <bdi>صَحِيح</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-322"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مَهْمُوز</bdi> (mahmūz)",
+   "meaning": "a verb with a hamzah among its root letters, such as <bdi>أَكَلَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-323"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُضَاعَف</bdi> (muḍāʿaf), also <bdi>مُضَعَّف</bdi>",
+   "meaning": "a doubled verb: its second and third root letters are the same, such as <bdi>مَدَّ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-324"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُعْتَلّ</bdi> (muʿtall)",
+   "meaning": "a weak verb: one with a weak letter among its roots",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-325"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مِثَال</bdi> (mithāl)",
+   "meaning": "an assimilated verb: its first root letter is weak, such as <bdi>وَعَدَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-326"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>أَجْوَف</bdi> (ajwaf)",
+   "meaning": "a hollow verb: its second root letter is weak, such as <bdi>قَالَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-327"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>نَاقِص</bdi> (nāqiṣ)",
+   "meaning": "a defective verb: its third root letter is weak, such as <bdi>دَعَا</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-328"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>لَفِيف مَقْرُون</bdi> (lafīf maqrūn)",
+   "meaning": "a verb with two weak letters side by side: the ʿayn and the lām, such as <bdi>طَوَى</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-329"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>لَفِيف مَفْرُوق</bdi> (lafīf mafrūq)",
+   "meaning": "a verb with two weak letters apart: the fāʾ and the lām, such as <bdi>وَقَى</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-330"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Verbs by their root letters:</div><ul style=\"padding-left: 1.3em\"><li><bdi>صَحِيح</bdi>: all sound, as in <bdi>نَصَرَ</bdi></li><li>irregular:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c1::<bdi>مَهْمُوز</bdi>}}: a hamzah, as in <bdi>أَكَلَ</bdi></li><li>{{c2::<bdi>مُضَاعَف</bdi>}}: the second and third the same, as in <bdi>مَدَّ</bdi></li><li>{{c3::<bdi>مُعْتَلّ</bdi>}}: a weak letter<ul style=\"display: block; padding-left: 1.1em\"><li>{{c4::<bdi>مِثَال</bdi>}}: first, as in <bdi>وَعَدَ</bdi></li><li>{{c5::<bdi>أَجْوَف</bdi>}}: in the middle, as in <bdi>قَالَ</bdi></li><li>{{c6::<bdi>نَاقِص</bdi>}}: last, as in <bdi>دَعَا</bdi></li><li>{{c7::<bdi>لَفِيف مَقْرُون</bdi>}}: two, side by side, as in <bdi>طَوَى</bdi></li><li>{{c8::<bdi>لَفِيف مَفْرُوق</bdi>}}: two, apart, as in <bdi>وَقَى</bdi></li></ul></li></ul></li></ul>",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-irregular",
+    "sarf-overview"
+   ],
+   "id": "srf-331"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>نَاقِص</bdi> means one thing of a verb in ṣarf and another in naḥw. What are they?",
+   "back": "In ṣarf, a verb whose third root letter is weak, like <bdi>دَعَا</bdi>. In naḥw, an incomplete verb — <bdi>كَانَ</bdi> and her sisters — which needs a khabar.",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-332"
+  },
+  {
+   "type": "basic",
+   "front": "Which weak letter is never a root letter?",
+   "back": "The alif",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-333"
+  },
+  {
+   "type": "basic",
+   "front": "An alif stands where a root letter should be. What is it really?",
+   "back": "A wāw or yāʾ that has changed into an alif, as in <bdi>قَالَ</bdi> (from <bdi>ق و ل</bdi>)",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-334"
+  },
+  {
+   "type": "basic",
+   "front": "How is the <bdi>مَهْمُوز</bdi> divided?",
+   "back": "By which root letter is the hamzah: the fāʾ, as in <bdi>أَكَلَ</bdi>; the ʿayn, as in <bdi>سَأَلَ</bdi>; or the lām, as in <bdi>قَرَأَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-335"
+  },
+  {
+   "type": "basic",
+   "front": "Which two changes can apply to the hamzah of a <bdi>مَهْمُوز</bdi> verb?",
+   "back": "<bdi>تَخْفِيف</bdi> (takhfīf), lightening it, and <bdi>حَذْف</bdi> (ḥadhf), dropping it",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-336"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>تَخْفِيف</bdi> (takhfīf) or <bdi>تَسْهِيل</bdi> (tashīl), of the hamzah",
+   "meaning": "lightening the hamzah: changing it to <bdi>ا</bdi>, <bdi>و</bdi> or <bdi>ي</bdi> to match the vowel before it",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-337"
+  },
+  {
+   "type": "basic",
+   "front": "When must a hamzah be lightened?",
+   "back": "When two hamzahs meet and the second is sākin: <bdi>أَأْمَنَ</bdi> becomes <bdi>آمَنَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-338"
+  },
+  {
+   "type": "basic",
+   "front": "What is the ruling on lightening a single sākin hamzah?",
+   "back": "It is optional: <bdi>رَأْس</bdi> can be read <bdi>رَاس</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-339"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>حَذْف</bdi> (ḥadhf)",
+   "meaning": "dropping a letter from a word",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-340"
+  },
+  {
+   "type": "cloze",
+   "text": "The amr of <bdi>أَكَلَ</bdi> is {{c1::<bdi>كُلْ</bdi>}}; of <bdi>أَخَذَ</bdi>, {{c2::<bdi>خُذْ</bdi>}}; of <bdi>أَمَرَ</bdi>, {{c3::<bdi>مُرْ</bdi>}}; of <bdi>سَأَلَ</bdi>, {{c4::<bdi>سَلْ</bdi>}}",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-341"
+  },
+  {
+   "type": "basic",
+   "front": "For which of <bdi>كُلْ</bdi>, <bdi>خُذْ</bdi>, <bdi>مُرْ</bdi> and <bdi>سَلْ</bdi> does the hamzah stay dropped everywhere, and for which only at the start of speech?",
+   "back": "Everywhere for <bdi>كُلْ</bdi> and <bdi>خُذْ</bdi>. For <bdi>مُرْ</bdi> and <bdi>سَلْ</bdi> only at the start: after <bdi>وَ</bdi> or <bdi>فَ</bdi> the hamzah usually returns, as in <bdi>وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ</bdi> (20:132) and <bdi>وَاسْأَلِ القَرْيَةَ</bdi> (12:82).",
+   "tier": 1,
+   "science": "Ṣarf › 14 · Irregular verbs",
+   "tags": [
+    "sarf",
+    "sarf-irregular"
+   ],
+   "id": "srf-342"
+  },
+  {
+   "type": "basic",
+   "front": "What is the alif, as opposed to the hamzah?",
+   "back": "A lengthened fatḥah, not a letter of its own: it always follows a fatḥah and never carries a vowel",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-343"
+  },
+  {
+   "type": "basic",
+   "front": "A letter shaped like an alif carries a vowel. What is it really?",
+   "back": "A hamzah",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-344"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>هَمْزَة الوَصْل</bdi> (hamzat al-waṣl)",
+   "meaning": "the connecting hamzah: pronounced at the start of speech, silent when another letter comes before it",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-345"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>هَمْزَة القَطْع</bdi> (hamzat al-qaṭʿ)",
+   "meaning": "the cutting hamzah: the regular hamzah, always pronounced",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-346"
+  },
+  {
+   "type": "cloze",
+   "text": "A hamzah can be written {{c1::on its own, on the line}}, {{c2::on an alif}}, {{c3::on a wāw}} or {{c4::on a dotless yāʾ}}.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-347"
+  },
+  {
+   "type": "basic",
+   "front": "Where is a hamzah at the start of a word written?",
+   "back": "On an alif: above it, or below it when the hamzah has a kasrah (<bdi>إ</bdi>)",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-348"
+  },
+  {
+   "type": "cloze",
+   "text": "For a middle hamzah, its own vowel and the vowel before it compete. From strongest to weakest: {{c1::kasrah}}, {{c2::ḍammah}}, {{c3::fatḥah}}, {{c4::sukūn}}.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-349"
+  },
+  {
+   "type": "cloze",
+   "text": "The winning vowel decides a middle hamzah's seat: kasrah, {{c1::a yāʾ}}; ḍammah, {{c2::a wāw}}; fatḥah, {{c3::an alif}}; sukūn, {{c4::on its own}}.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-350"
+  },
+  {
+   "type": "basic",
+   "front": "Where does the hamzah of <bdi>سُئِلَ</bdi> sit, and why?",
+   "back": "On a yāʾ: its own kasrah beats the ḍammah before it",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-351"
+  },
+  {
+   "type": "basic",
+   "front": "Where does the hamzah of <bdi>يَسْأَلُ</bdi> sit, and why?",
+   "back": "On an alif: its own fatḥah beats the sukūn before it",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-352"
+  },
+  {
+   "type": "basic",
+   "front": "Where does the hamzah of <bdi>مُؤْمِن</bdi> sit, and why?",
+   "back": "On a wāw: the ḍammah before it beats its own sukūn",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-353"
+  },
+  {
+   "type": "basic",
+   "front": "How is a hamzah at the end of a word written?",
+   "back": "By the vowel of the letter before it: <bdi>قَرَأَ</bdi>, <bdi>جَرُؤَ</bdi>, <bdi>شَاطِئ</bdi>; on the line after a sukūn, as in <bdi>جُزْء</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-354"
+  },
+  {
+   "type": "basic",
+   "front": "A middle hamzah follows an alif or wāw of madd. Where is it written?",
+   "back": "On its own, on the line, as in <bdi>تَسَاءَلُونَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-355"
+  },
+  {
+   "type": "basic",
+   "front": "A middle hamzah after an alif of madd has a kasrah. Where is it written?",
+   "back": "On a yāʾ, as in <bdi>قَائِل</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-356"
+  },
+  {
+   "type": "basic",
+   "front": "A middle hamzah comes right after a yāʾ. Where is it written?",
+   "back": "On a yāʾ, as in <bdi>هَيْئَة</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 15 · The hamzah",
+   "tags": [
+    "sarf",
+    "sarf-hamzah"
+   ],
+   "id": "srf-357"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مِثَال وَاوِيّ</bdi> (mithāl wāwī)",
+   "meaning": "a mithāl whose first root letter is a wāw, such as <bdi>وَعَدَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-358"
+  },
+  {
+   "type": "cloze",
+   "text": "Three things can happen to the wāw of a mithāl wāwī: {{c1::ḥadhf}}, {{c2::qalb}} and {{c3::idghām}}.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-359"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>قَلْب</bdi> (qalb)",
+   "meaning": "changing one letter into another",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-360"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>إِدْغَام</bdi> (idghām)",
+   "meaning": "merging one letter into the one after it",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-361"
+  },
+  {
+   "type": "basic",
+   "front": "In the muḍāriʿ maʿlūm of a mithāl wāwī with a kasrah on its ʿayn, what happens to the wāw?",
+   "back": "It drops: <bdi>يَوْعِدُ</bdi> becomes <bdi>يَعِدُ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-362"
+  },
+  {
+   "type": "basic",
+   "front": "Which two abwāb put a kasrah on the ʿayn of the muḍāriʿ?",
+   "back": "<bdi>ضَرَبَ يَضْرِبُ</bdi> and <bdi>حَسِبَ يَحْسِبُ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-363"
+  },
+  {
+   "type": "basic",
+   "front": "In a mithāl wāwī from bāb fataḥa or samiʿa, what makes the wāw drop from the muḍāriʿ?",
+   "back": "A throat letter as its ʿayn or lām: <bdi>يَوْضَعُ</bdi> becomes <bdi>يَضَعُ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-364"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>حَرْف حَلْقِيّ</bdi> (ḥarf ḥalqī)",
+   "meaning": "a throat letter: one whose makhraj is in the throat",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-365"
+  },
+  {
+   "type": "basic",
+   "front": "Which letters are the throat letters?",
+   "back": "<div class=\"arabic\">ء ه ع ح غ خ</div>",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-366"
+  },
+  {
+   "type": "basic",
+   "front": "What happens to the wāw in some maṣādir of a mithāl wāwī?",
+   "back": "It drops, a tāʾ marbūṭah is added at the end, and the ʿayn takes a kasrah",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-367"
+  },
+  {
+   "type": "cloze",
+   "text": "Maṣādir that drop their wāw: {{c1::<bdi>صِلَة</bdi>}} from <bdi>وَصْل</bdi>; {{c2::<bdi>عِدَة</bdi>}} from <bdi>وَعْد</bdi>; {{c3::<bdi>جِهَة</bdi>}} from <bdi>وَجْه</bdi>.",
+   "extra": "",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-368"
+  },
+  {
+   "type": "basic",
+   "front": "When does the wāw of a mithāl wāwī change into a yāʾ?",
+   "back": "When it is sākin after a kasrah: <bdi>اِوْجَلْ</bdi> becomes <bdi>اِيجَلْ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-369"
+  },
+  {
+   "type": "basic",
+   "front": "When does a sākin yāʾ change into a wāw?",
+   "back": "When it comes after a ḍammah: <bdi>يُيْقِنُ</bdi> becomes <bdi>يُوقِنُ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-370"
+  },
+  {
+   "type": "basic",
+   "front": "In bāb al-iftiʿāl, what happens to a first root letter that is a wāw or yāʾ?",
+   "back": "It changes into a tāʾ, which merges with the bāb's tāʾ: <bdi>اِوْتَسَعَ</bdi> → <bdi>اِتْتَسَعَ</bdi> → <bdi>اِتَّسَعَ</bdi>",
+   "tier": 1,
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-371"
+  }
+ ]
+}

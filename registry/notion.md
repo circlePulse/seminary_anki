@@ -20,7 +20,7 @@ ancestor path shows several untitled parents. Ignore them.
 
 | Page | Id | Deck |
 |---|---|---|
-| IOK Arabic | `3cd737ec4b8a80e8b1f0e33ad63d1837` | ARB-201 → `nahw`, `sarf` |
+| IOK Arabic | `3cd737ec4b8a80e8b1f0e33ad63d1837` | ARB-201 → `nahw2`, `sarf2` (rebuilt 2026-11-27; old `nahw`, `sarf` retired) |
 | Arba’in/Quduri | `3cd737ec4b8a80b7839fe066e0ed33c9` | HDT-201 → `arbaeen*`, `quduri` |
 | Riyadh | `3cd737ec4b8a80f5896fd2e0daaead1f` | HDT-202 → `riyad` |
 | Tazkiyah | `3df737ec4b8a8043893cd7bb8daf6bc1` | none |
@@ -110,6 +110,13 @@ the teeth one survived review. Carded in full on 2026-11-17 (page last edited 21
   ("don't do … tazkiya yet"), along with Calculus II.
 - Buddhism "spread along …" (World Religions 09/29) breaks off in the notes. It gets
   carded once the user supplies the rest.
+
+Rebuilt on 2026-11-27: IOK Arabic in full, as two new decks, `sarf2` (srf-, 371 notes) and `nahw2` (nhw-, 347), which
+replace `sarf` and `nahw` (now in `decks/retired/`). The rebuild takes in the notes up to 2026-11-27, including three
+topics not carded before: the hamzah and the mithāl wāwī (Ṣarf), and muʿrab isms by their ending (Tasheel). Table 2.11
+(p. 79), which the notes point to for the remaining categories, isn't in Notion. Corrections on the cards only, flagged
+to the user: al-afʿāl al-khamsah (the book usage), the iftiʿāl middle step (اِتْتَسَعَ), the six nouns (ذُو is the
+sixth; أُولُو is its plural), and which words take a wazn. Draft: `drafts/draft_2026-11-27_redo.md`.
 
 Carded on 2026-11-21, from a scan of every page (version-changes from each page's last carding):
 Arbaʿīn Ḥadīth 11 and 12 (arbh-368–394; translations Claude's, in `texts/arbaeen_h11.md` and `h12.md`), Qudūrī

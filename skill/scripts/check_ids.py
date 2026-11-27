@@ -22,6 +22,12 @@ frees nothing — its id is burned.
 
 This script fails the build if any previously recorded id is missing, if an id
 has moved to a different deck, or if any deck contains a duplicate.
+
+A deck that is replaced wholesale is RETIRED, not deleted: its file moves to
+decks/retired/. Retired decks are no longer built, delivered, indexed or
+direction-checked (those all read decks/*.json), but they still take part here,
+in the lock and the duplicate check, so none of their ids can vanish from the
+lock or ever be reused. The rebuilt deck gets a new file name and a new prefix.
 Run: python3 skill/scripts/check_ids.py [--update]
 """
 
@@ -53,15 +59,21 @@ def fingerprint(card):
 
 
 def load_decks():
-    out = {}
-    for f in sorted(glob.glob("decks/*.json")):
-        out[os.path.basename(f)[:-5]] = json.load(open(f, encoding="utf-8"))
-    return out
+    """Active decks (decks/*.json) and retired ones (decks/retired/*.json), and the names of the retired."""
+    out, retired = {}, set()
+    for f in sorted(glob.glob("decks/*.json")) + sorted(glob.glob("decks/retired/*.json")):
+        name = os.path.basename(f)[:-5]
+        if name in out:
+            sys.exit(f"deck name {name} is both active and retired")
+        out[name] = json.load(open(f, encoding="utf-8"))
+        if os.path.dirname(f).endswith("retired"):
+            retired.add(name)
+    return out, retired
 
 
 def main():
     update = "--update" in sys.argv
-    decks = load_decks()
+    decks, retired = load_decks()
     if not decks:
         sys.exit("no decks found — run from the repo root")
 
@@ -148,7 +160,7 @@ def main():
         for name, d in decks.items():
             out["decks"][name] = {"course": d["course"], "topic": d["topic"],
                                   "count": len(d["cards"]), "ids": current[name],
-                                  "fp": fps[name]}
+                                  "fp": fps[name], **({"retired": True} if name in retired else {})}
         json.dump(out, open(LOCK, "w"), indent=1)
         print(f"  lockfile updated ({sum(len(v) for v in current.values())} ids)")
     else:

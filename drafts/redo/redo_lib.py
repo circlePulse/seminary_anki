@@ -8,8 +8,8 @@ sys.path.insert(0, "skill/scripts")
 from wrap_arabic import wrap_field
 
 OLD = {}
-for _n in ("sarf", "nahw"):
-    for _c in json.load(open(f"decks/{_n}.json"))["cards"]:
+for _n in ("sarf", "nahw"):   # the old decks, retired to decks/retired/ when the rebuild was delivered (2026-11-27)
+    for _c in json.load(open(f"decks/retired/{_n}.json"))["cards"]:
         OLD[_c["id"]] = _c
 
 ar = lambda s: f'<div class="arabic">{s}</div>'

@@ -1,6 +1,6 @@
 # Draft — the rebuilt Ṣarf and Tasheel decks (2026-11-27)
 
-Status: **awaiting approval.** Nothing is built yet.
+Status: **approved by the user and built on 2026-11-27.**
 
 The rebuilt decks have **718 notes**: 371 Ṣarf and 347 Tasheel.
 

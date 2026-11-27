@@ -1,9 +1,7 @@
 # Plan — full redo of the Ṣarf and Tasheel al-Naḥw decks (paused 2026-11-26)
 
-Status: **paused by the user** until they finish their next group of notes. The IOK Arabic Todos show the class
-recordings of 11/03, 11/05, 11/10, 11/12, 11/17 and 11/19 not yet watched, and the Notion notes stop at the 11/10
-naḥw clarification. **On resuming:** re-fetch the IOK Arabic page (`3cd737ec4b8a80e8b1f0e33ad63d1837`), fold any new
-material into the outlines below, then draft.
+Status: **done.** Resumed, drafted and built on 2026-11-27 as `decks/sarf2.json` and `decks/nahw2.json`; see
+`drafts/draft_2026-11-27_redo.md` and the HANDOFF entry. This plan is kept as the record of what was decided.
 
 ## What the user asked for, in their words
 

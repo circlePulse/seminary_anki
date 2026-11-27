@@ -2,7 +2,9 @@
  "_comment": "Course registry. Maps a course to its notes, its id prefix, and which domain pack to read. The skill reads this instead of relying on memory of where a course's notes live.",
  "courses": {
   "ARB-201":    {"name": "Tasheel al-Nahw / Sarf", "institution": "IOK Seminary",
-                 "decks": ["nahw", "sarf"], "id_prefixes": ["nahw", "sarf"],
+                 "decks": ["nahw2", "sarf2"], "id_prefixes": ["nhw", "srf"],
+                 "retired": {"decks": ["nahw", "sarf"], "id_prefixes": ["nahw", "sarf"],
+                             "note": "Rebuilt as nahw2 and sarf2 on 2026-11-27. The old files are in decks/retired/: their ids stay locked and are never reused, and nothing builds them."},
                  "packs": ["arabic", "shared-terms"],
                  "notion": "IOK Seminary Dashboard > Year 2 Classes > IOK Arabic",
                  "notion_id": "3cd737ec4b8a80e8b1f0e33ad63d1837"},

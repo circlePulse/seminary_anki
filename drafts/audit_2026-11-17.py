@@ -8,7 +8,10 @@ AR = lambda s: f'<div class="arabic">{s}</div>'
 B = lambda s: f"<bdi>{s}</bdi>"
 strip = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s or "")).strip()
 
-decks = {f[6:-5]: (f, open(f).read()) for f in sorted(glob.glob("decks/*.json")) if not f.endswith("hafs.json")}
+# hafs, sarf2 and nahw2 were written to the 2026-11-17 rules. The old sarf and nahw decks were retired on 2026-11-27
+# (decks/retired/), and their part of this audit was dropped: the rebuilt decks absorbed it.
+NEWER = ("hafs.json", "sarf2.json", "nahw2.json")
+decks = {f[6:-5]: (f, open(f).read()) for f in sorted(glob.glob("decks/*.json")) if not f.endswith(NEWER)}
 D = {}
 for k, (f, raw) in decks.items():
     d = json.loads(raw); assert json.dumps(d, ensure_ascii=False, indent=1) == raw.rstrip("\n"); D[k] = d
@@ -36,7 +39,6 @@ for k, ids in cleared.items():
 EDITS = [("arbh-053", '<div class="arabic">', 'The opening of Ḥadīth 3:<div class="arabic">'),
          ("arbh-141", '<div class="arabic">', 'The Kalām definition of īmān:<div class="arabic">'),
          ("arbh-213", "enters the fetus: ", "enters the fetus include: "),
-         ("sarf-219", '<div class="arabic">', f'With {B("نُون التَّوْكِيد الثَّقِيلَة")}:<div class="arabic">'),
          ("wrel-192", "sayings about women: ", "sayings about women (Analects 17.25): "),
          ("wrel-221", "The Daodejing: ", "The Daodejing (ch. 3): "),
          ("wrel-225", "The Daodejing on where", "The Daodejing (ch. 8) on where"),
@@ -86,17 +88,9 @@ bid("arbh-329", "أَهْل الصُّفَّة", "the poor Companions who lived 
 bid("arbh-262", "حِمَى", "a private pasture")
 bid("arbh-174", "الصَّادِقُ المَصْدُوقُ", "the truthful, the one believed — said of the Prophet ﷺ")
 bid("arbh-302", "أَخْلَاق", "character, conduct")
-bid("nahw-224", "الشَّبَه الافْتِقَارِيّ", "resembling a ḥarf in dependence: needing other words to complete the meaning")
-bid("nahw-225", "الشَّبَه الوَضْعِيّ", "resembling a ḥarf in form: being built of fewer than three letters")
-bas("nahw-235", "Which relative pronouns are muʿrab?",
-    f"Only the duals: {B('اللَّذَانِ')} and {B('اللَّتَانِ')} in rafʿ, {B('اللَّذَيْنِ')} and {B('اللَّتَيْنِ')} in naṣb and jarr. The rest are mabnī.")
-bas("nahw-239", "Which demonstratives are muʿrab?",
-    f"Only the duals: {B('هٰذَانِ')} and {B('هَاتَانِ')} in rafʿ, {B('هٰذَيْنِ')} and {B('هَاتَيْنِ')} in naṣb and jarr, and the far ones likewise. The rest are mabnī.")
 bid("qud-349", "الفَجْر الصَّادِق", "true dawn (the second dawn)")
 bid("qud-350", "الفَجْر الكَاذِب", "false dawn (the first dawn)")
 bas("wrel-299", "In the Eightfold Path, what is right intention also translated as?", "Right thought.")
-bas("sarf-204", "An unvowelled word fits both a place pattern and a tool pattern. Which reading should you try first, and why?",
-    f"The {B('اِسْم الظَّرْف')}: it is more common than the {B('اِسْم الآلَة')}.")
 for i in ("riyad-011", "riyad-013", "riyad-015", "riyad-017", "riyad-019", "riyad-021", "riyad-023", "riyad-025",
           "riyad-027", "riyad-029", "riyad-031", "riyad-033"):
     o = C[i][1]
@@ -108,7 +102,7 @@ for i in ("riyad-011", "riyad-013", "riyad-015", "riyad-017", "riyad-019", "riya
 bas("riyad-025", f"In Ibn ʿAbbās's ḥadīth, al-Tirmidhī's narration (Arbaʿīn 19) has a different word for {B('أَمَامَكَ')} in {B('احْفَظِ اللهَ تَجِدْهُ أَمَامَكَ')}. What is it?",
     B("تُجَاهَكَ"))
 
-PFX = {"vocab": "voc", "arbaeen_ahadith": "arbh", "nahw": "nahw", "quduri": "qud", "riyad": "riyad", "wrel": "wrel", "sarf": "sarf"}
+PFX = {"vocab": "voc", "arbaeen_ahadith": "arbh", "quduri": "qud", "riyad": "riyad", "wrel": "wrel"}
 for k, origin, card in NEW:
     p = PFX[k]; n = max(int(c["id"].split("-")[1]) for c in D[k]["cards"] if c["id"].startswith(p + "-"))
     card["id"] = f"{p}-{n + 1:03d}"; D[k]["cards"].append(card)
