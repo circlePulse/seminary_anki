@@ -113,7 +113,7 @@ open(f"{sys.argv[1]}/x/sarf2.json", "w").write(out)
 
 show = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s)).strip()
 L = ["# Draft — Ṣarf: the mithāl yāʾī and the ajwaf (2026-11-27)", "",
-     "Status: **awaiting approval.** Nothing is built yet.", "",
+     "Status: **approved by the user and built on 2026-11-27.**", "",
      "From your notes of 2026-11-27, which follow the 11/10 class recording. The 11/12 recording is still unwatched.", ""]
 L += open("drafts/ajwaf_guide.md").read().rstrip("\n").split("\n") + [""]
 L += ["## The cards", "", f"{len(NEW)} new notes, appended as srf-{n + 1:03d} to srf-{n + len(NEW):03d}. Cards marked "

@@ -1,6 +1,6 @@
 # Draft — Ṣarf: the mithāl yāʾī and the ajwaf (2026-11-27)
 
-Status: **awaiting approval.** Nothing is built yet.
+Status: **approved by the user and built on 2026-11-27.**
 
 From your notes of 2026-11-27, which follow the 11/10 class recording. The 11/12 recording is still unwatched.
 

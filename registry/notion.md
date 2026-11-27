@@ -111,6 +111,12 @@ the teeth one survived review. Carded in full on 2026-11-17 (page last edited 21
 - Buddhism "spread along …" (World Religions 09/29) breaks off in the notes. It gets
   carded once the user supplies the rest.
 
+Carded on 2026-11-27, evening: IOK Arabic, Ṣarf, the new *Mithal yaa'iy* and *Ajwaf* toggles (from the 11/10
+recording; the user struck it off the Todos), as srf-372–397. The notes misfile the yakhafna example under the ism
+al-mafʿūl, state "all majhool" and the alif rule's "or sakinah" too broadly, and break off in the ḥadhf line for the
+muḍāriʿ; the cards follow the corrected rules, and the draft (`drafts/draft_2026-11-27_ajwaf.md`) explains each.
+"See tables" points to the book's tables, not in Notion. Next pass: start from these toggles.
+
 Rebuilt on 2026-11-27: IOK Arabic in full, as two new decks, `sarf2` (srf-, 371 notes) and `nahw2` (nhw-, 347), which
 replace `sarf` and `nahw` (now in `decks/retired/`). The rebuild takes in the notes up to 2026-11-27, including three
 topics not carded before: the hamzah and the mithāl wāwī (Ṣarf), and muʿrab isms by their ending (Tasheel). Table 2.11

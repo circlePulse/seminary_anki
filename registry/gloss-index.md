@@ -55,6 +55,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | a letter or ḥarakah which indicates the grammatical state | عَلَامَة الإِعْرَاب | a letter or ḥarakah which indicates the grammatical state | ARB-201 | srf-077 |
 | a mine | مَعْدِن | a mine, a source — of people, their stock: the metal they're made of | VOCAB | voc-421 |
 | a mithāl whose first root letter is a wāw | مِثَال وَاوِيّ (mithāl wāwī) | a mithāl whose first root letter is a wāw, such as وَعَدَ | ARB-201 | srf-358 |
+| a mithāl whose first root letter is a yāʾ | مِثَال يَائِيّ (mithāl yāʾī) | a mithāl whose first root letter is a yāʾ, such as يَقِنَ, the root of | ARB-201 | srf-372 |
 | a monk | رَاهِب | a monk | VOCAB | voc-114 |
 | a need | إِرْب | a need, a want | VOCAB | voc-108 |
 | a negated verb | مَنْفِيّ (manfī) | a negated verb — the action did not take place | ARB-201 | srf-143 |
@@ -132,6 +133,8 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | an added alif and nūn at the end | الأَلِف وَالنُّون الزَّائِدَتَان | an added alif and nūn at the end, as a weak cause of form | ARB-201 | nhw-314 |
 | an affirmative verb | مُثْبَت (muthbat) | an affirmative verb — the action did take place | ARB-201 | srf-142 |
 | an aim | مَأْرَبَة | an aim, a purpose | VOCAB | voc-241 |
+| an ajwaf whose ʿayn is a wāw | أَجْوَف وَاوِيّ (ajwaf wāwī) | an ajwaf whose ʿayn is a wāw, such as قَالَ, from ق و ل | ARB-201 | srf-375 |
+| an ajwaf whose ʿayn is a yāʾ | أَجْوَف يَائِيّ (ajwaf yāʾī) | an ajwaf whose ʿayn is a yāʾ, such as بَاعَ, from ب ي ع | ARB-201 | srf-376 |
 | an angry spirit that must be appeased | onryō | an angry spirit that must be appeased, or it will wreak havoc | RELSTD-5B | wrel-346 |
 | an appetite | شَهْوَة | an appetite, a craving — a desire of the body or the senses | VOCAB | voc-369 |
 | an assignment that is also an expression | The walrus operator | an assignment that is also an expression — it returns the value assign | ICS-H32 | pyth-104 |
@@ -153,7 +156,10 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | an utterance to which a meaning has been assigned | مَوْضُوع (mawḍūʿ) | an utterance to which a meaning has been assigned | ARB-201 | nhw-013 |
 | an utterance to which no meaning has been assigned | مُهْمَل (muhmal) | an utterance to which no meaning has been assigned | ARB-201 | nhw-014 |
 | analogical reasoning | قِيَاس (qiyās) | analogical reasoning | HDT-201 | qud-019 |
+| another name for qalb: changing one letter into another | إِبْدَال (ibdāl) | another name for qalb: changing one letter into another | ARB-201 | srf-378 |
 | another name for tantric or mantrayāna buddhism | Esoteric Buddhism | another name for Tantric or Mantrayāna Buddhism | RELSTD-5B | wrel-306 |
+| another name for the ajwaf: a verb whose ʿayn is a weak letter | مُعْتَلّ العَيْن (muʿtall al-ʿayn) | another name for the ajwaf: a verb whose ʿayn is a weak letter | ARB-201 | srf-374 |
+| another name for ḥadhf: dropping a letter | إِسْقَاط (isqāṭ) | another name for ḥadhf: dropping a letter | ARB-201 | srf-380 |
 | answer (our prayer)! | آمِينَ | answer (our prayer)! — like اِسْتَجِبْ; also said أَمِينَ, with a shor | ARB-201 | nhw-240 |
 | any sound produced by a human | لَفْظ (lafẓ) | any sound produced by a human | ARB-201 | nhw-012 |
 | approximate (of an articulation point): the sound hits no particular organ | مُقَدَّر | approximate (of an articulation point): the sound hits no particular o | QRN-HAFS | hafs-064 |
@@ -307,6 +313,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | misgiving | رِيبَة | misgiving, what unsettles the heart | VOCAB | voc-508 |
 | mixed water | المَاءُ المَخْلُوطُ بِشَيْءٍ | mixed water — water with another substance in it | HDT-201 | qud-221 |
 | moderation | قَصْد | moderation, the middle course; also, intention, aim | VOCAB | voc-475 |
+| moving a weak letter's vowel back onto the sākin letter before it | نَقْل (naql) | moving a weak letter's vowel back onto the sākin letter before it | ARB-201 | srf-379 |
 | nearer or nearest | أَدْنَى | nearer or nearest; lower or lowest — the least | VOCAB | voc-231 |
 | neediness | اِفْتِقَار | neediness — utter dependence (on — إِلَى) | VOCAB | voc-234 |
 | negligence | تَفْرِيط | negligence, falling short (in — فِي) | VOCAB | voc-371 |

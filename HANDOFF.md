@@ -37,14 +37,14 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **2,937 notes across 10 decks.**
+Current state: **2,963 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
 | vocab | 520 | VOCAB |
 | quduri | 437 | HDT-201 |
 | arbaeen_ahadith | 405 | HDT-201 |
-| sarf2 | 371 | ARB-201 |
+| sarf2 | 397 | ARB-201 |
 | wrel | 360 | RELSTD-5B |
 | nahw2 | 347 | ARB-201 |
 | pyth | 296 | ICS-H32 |
@@ -182,7 +182,11 @@ once, and both times was objecting to files that had no reason to exist.
   - **Add to these decks by editing `decks/sarf2.json` and `decks/nahw2.json`, appending new ids (srf-372, nhw-348,
     …).** `drafts/redo/build.py` assigns ids by position, so it must never write again; it refuses once the decks
     exist.
-  - Open: table 2.11 (p. 79) isn't in Notion. Four corrections are flagged in the draft
+  - Carded since (2026-11-27, evening): the mithāl yāʾī and the ajwaf, srf-372–397, from the 11/10 recording
+    (`drafts/draft_2026-11-27_ajwaf.md`). The user said they were confused by the section; the draft opens with a
+    one-page explanation (`drafts/ajwaf_guide.md`). Five cards fill gaps in the notes and are marked as Claude's.
+  - Open: table 2.11 (p. 79) isn't in Notion, nor are the book's ajwaf/mithāl tables ("See tables"). The notes' ḥadhf
+    line for the muḍāriʿ is cut off. The 11/12 recording is still unwatched. Four corrections are flagged in the draft
     (`drafts/draft_2026-11-27_redo.md`): al-afʿāl al-khamsah, the iftiʿāl middle step, the six nouns, and which words
     take a wazn.
 

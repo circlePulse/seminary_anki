@@ -3,7 +3,7 @@
  "topic": "sarf",
  "session": "redo-nov27",
  "source": "IOK Arabic — Ṣarf, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 371,
+ "expected_count": 397,
  "cards": [
   {
    "type": "basic",
@@ -3977,7 +3977,7 @@
   },
   {
    "type": "cloze",
-   "text": "<div>Verbs by their root letters:</div><ul style=\"padding-left: 1.3em\"><li><bdi>صَحِيح</bdi>: all sound, as in <bdi>نَصَرَ</bdi></li><li>irregular:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c1::<bdi>مَهْمُوز</bdi>}}: a hamzah, as in <bdi>أَكَلَ</bdi></li><li>{{c2::<bdi>مُضَاعَف</bdi>}}: the second and third the same, as in <bdi>مَدَّ</bdi></li><li>{{c3::<bdi>مُعْتَلّ</bdi>}}: a weak letter<ul style=\"display: block; padding-left: 1.1em\"><li>{{c4::<bdi>مِثَال</bdi>}}: first, as in <bdi>وَعَدَ</bdi></li><li>{{c5::<bdi>أَجْوَف</bdi>}}: in the middle, as in <bdi>قَالَ</bdi></li><li>{{c6::<bdi>نَاقِص</bdi>}}: last, as in <bdi>دَعَا</bdi></li><li>{{c7::<bdi>لَفِيف مَقْرُون</bdi>}}: two, side by side, as in <bdi>طَوَى</bdi></li><li>{{c8::<bdi>لَفِيف مَفْرُوق</bdi>}}: two, apart, as in <bdi>وَقَى</bdi></li></ul></li></ul></li></ul>",
+   "text": "<div>Verbs by their root letters:</div><ul style=\"padding-left: 1.3em\"><li><bdi>صَحِيح</bdi>: all sound, as in <bdi>نَصَرَ</bdi></li><li>irregular:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c1::<bdi>مَهْمُوز</bdi>}}: a hamzah, as in <bdi>أَكَلَ</bdi></li><li>{{c2::<bdi>مُضَاعَف</bdi>}}: the second and third the same, as in <bdi>مَدَّ</bdi></li><li>{{c3::<bdi>مُعْتَلّ</bdi>}}: a weak letter<ul style=\"display: block; padding-left: 1.1em\"><li>{{c4::<bdi>مِثَال</bdi>}}: first, as in <bdi>وَعَدَ</bdi> (wāwī) or <bdi>يَقِنَ</bdi> (yāʾī)</li><li>{{c5::<bdi>أَجْوَف</bdi>}}: in the middle, as in <bdi>قَالَ</bdi> (wāwī) or <bdi>بَاعَ</bdi> (yāʾī)</li><li>{{c6::<bdi>نَاقِص</bdi>}}: last, as in <bdi>دَعَا</bdi></li><li>{{c7::<bdi>لَفِيف مَقْرُون</bdi>}}: two, side by side, as in <bdi>طَوَى</bdi></li><li>{{c8::<bdi>لَفِيف مَفْرُوق</bdi>}}: two, apart, as in <bdi>وَقَى</bdi></li></ul></li></ul></li></ul>",
    "extra": "",
    "tier": 1,
    "science": "Ṣarf › Big picture",
@@ -4467,6 +4467,346 @@
     "sarf-mithal"
    ],
    "id": "srf-371"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مِثَال يَائِيّ</bdi> (mithāl yāʾī)",
+   "meaning": "a mithāl whose first root letter is a yāʾ, such as <bdi>يَقِنَ</bdi>, the root of <bdi>يُوقِنُ</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 16.1 · The mithāl yāʾī",
+   "tags": [
+    "sarf",
+    "sarf-mithal-yai"
+   ],
+   "id": "srf-372"
+  },
+  {
+   "type": "basic",
+   "front": "Give the muḍāriʿ of <bdi>يَسَرَ</bdi>, from bāb ḍaraba.",
+   "back": "<bdi>يَيْسِرُ</bdi>. The yāʾ stays, where a wāw in its place drops: <bdi>وَعَدَ</bdi> gives <bdi>يَعِدُ</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 16.1 · The mithāl yāʾī",
+   "tags": [
+    "sarf",
+    "sarf-mithal-yai"
+   ],
+   "id": "srf-373"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُعْتَلّ العَيْن</bdi> (muʿtall al-ʿayn)",
+   "meaning": "another name for the ajwaf: a verb whose ʿayn is a weak letter",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-374"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>أَجْوَف وَاوِيّ</bdi> (ajwaf wāwī)",
+   "meaning": "an ajwaf whose ʿayn is a wāw, such as <bdi>قَالَ</bdi>, from <bdi>ق و ل</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-375"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>أَجْوَف يَائِيّ</bdi> (ajwaf yāʾī)",
+   "meaning": "an ajwaf whose ʿayn is a yāʾ, such as <bdi>بَاعَ</bdi>, from <bdi>ب ي ع</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-376"
+  },
+  {
+   "type": "cloze",
+   "text": "The three changes to the weak letter of an ajwaf: {{c1::<bdi>قَلْب</bdi>}}, {{c2::<bdi>نَقْل</bdi>}} and {{c3::<bdi>حَذْف</bdi>}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-377"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>إِبْدَال</bdi> (ibdāl)",
+   "meaning": "another name for qalb: changing one letter into another",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-378"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>نَقْل</bdi> (naql)",
+   "meaning": "moving a weak letter's vowel back onto the sākin letter before it",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-379"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>إِسْقَاط</bdi> (isqāṭ)",
+   "meaning": "another name for ḥadhf: dropping a letter",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-380"
+  },
+  {
+   "type": "basic",
+   "front": "When does the weak letter of an ajwaf become an alif?",
+   "back": "When it has a vowel and a fatḥah comes before it: <bdi>قَوَلَ</bdi> becomes <bdi>قَالَ</bdi>, and <bdi>بَيَعَ</bdi> becomes <bdi>بَاعَ</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-381"
+  },
+  {
+   "type": "cloze",
+   "text": "In the muḍāriʿ, naql turns <bdi>يَقْوُلُ</bdi> into {{c1::<bdi>يَقُولُ</bdi>}}, and <bdi>يَبْيِعُ</bdi> into {{c2::<bdi>يَبِيعُ</bdi>}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-382"
+  },
+  {
+   "type": "basic",
+   "front": "Once naql leaves the weak letter sākin, what does it become?",
+   "back": "The madd letter that matches the vowel before it: a wāw after a ḍammah (<bdi>يَقُولُ</bdi>), a yāʾ after a kasrah (<bdi>يَبِيعُ</bdi>), an alif after a fatḥah (<bdi>يَخَافُ</bdi>)",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-383"
+  },
+  {
+   "type": "cloze",
+   "text": "In bāb samiʿa, qalb follows the naql: <bdi>يَخْوَفُ</bdi>, then by naql {{c1::<bdi>يَخَوْفُ</bdi>}}, then by qalb {{c2::<bdi>يَخَافُ</bdi>}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-384"
+  },
+  {
+   "type": "basic",
+   "front": "In the māḍī majhūl of an ajwaf, what happens to the weak letter and the fāʾ?",
+   "back": "The weak letter becomes a yāʾ, and the fāʾ takes a kasrah: <bdi>قُوِلَ</bdi> becomes <bdi>قِيلَ</bdi>, and <bdi>بُيِعَ</bdi> becomes <bdi>بِيعَ</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-385"
+  },
+  {
+   "type": "basic",
+   "front": "What does the weak letter become in the muḍāriʿ majhūl of an ajwaf?",
+   "back": "An alif: <bdi>يُقَالُ</bdi>, <bdi>يُبَاعُ</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-386"
+  },
+  {
+   "type": "basic",
+   "front": "What does the weak letter of an ajwaf become in the ism al-fāʿil?",
+   "back": "A hamzah: <bdi>خَاوِف</bdi> becomes <bdi>خَائِف</bdi>, and <bdi>قَاوِل</bdi> becomes <bdi>قَائِل</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-387"
+  },
+  {
+   "type": "basic",
+   "front": "Give the ism al-mafʿūl of <bdi>قَالَ</bdi>.",
+   "back": "<bdi>مَقُول</bdi>, on the pattern <bdi>مَفُول</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-388"
+  },
+  {
+   "type": "basic",
+   "front": "Give the ism al-mafʿūl of <bdi>بَاعَ</bdi>.",
+   "back": "<bdi>مَبِيع</bdi>, on the pattern <bdi>مَفِيل</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-389"
+  },
+  {
+   "type": "basic",
+   "front": "In the ism al-mafʿūl of an ajwaf, what follows the naql?",
+   "back": "Ḥadhf: two sākins meet, and one drops: <bdi>مَقْوُول</bdi> becomes <bdi>مَقُول</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-390"
+  },
+  {
+   "type": "basic",
+   "front": "In which forms of the māḍī does the weak letter of an ajwaf drop?",
+   "back": "From <bdi>هُنَّ</bdi> on, where the lām is sākin: <bdi>قُلْنَ</bdi>, <bdi>قُلْتَ</bdi>, <bdi>قُلْتُ</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-391"
+  },
+  {
+   "type": "basic",
+   "front": "When the weak letter drops from the māḍī of an ajwaf, when does the fāʾ take a ḍammah?",
+   "back": "When the verb is wāwī from bāb naṣara: <bdi>قُلْتُ</bdi>. Otherwise it takes a kasrah: <bdi>بِعْتُ</bdi>, <bdi>خِفْتُ</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-392"
+  },
+  {
+   "type": "basic",
+   "front": "In which two forms of the muḍāriʿ does the weak letter of an ajwaf drop?",
+   "back": "The feminine plurals: <bdi>يَقُلْنَ</bdi> for <bdi>هُنَّ</bdi>, and <bdi>تَقُلْنَ</bdi> for <bdi>أَنْتُنَّ</bdi>",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-393"
+  },
+  {
+   "type": "cloze",
+   "text": "The muḍāriʿ of <bdi>خَافَ</bdi> for <bdi>هُنَّ</bdi>: <bdi>يَخْوَفْنَ</bdi>, by naql {{c1::<bdi>يَخَوْفْنَ</bdi>}}, by qalb {{c2::<bdi>يَخَافْنَ</bdi>}}, by ḥadhf {{c3::<bdi>يَخَفْنَ</bdi>}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-394"
+  },
+  {
+   "type": "basic",
+   "front": "Give the amr of <bdi>قَالَ يَقُولُ</bdi>.",
+   "back": "<bdi>قُلْ</bdi>: with the lām sākin, the wāw drops",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-395"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The ajwaf, form by form:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">from</th><th style=\"padding: 6px 8px\">to</th><th style=\"padding: 6px 8px\">by</th></tr><tr><th style=\"padding: 6px 8px\">māḍī</th><td style=\"padding: 6px 8px\"><bdi>قَوَلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَالَ</bdi></td><td style=\"padding: 6px 8px\">{{c1::qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُولُ</bdi></td><td style=\"padding: 6px 8px\">{{c2::naql}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī, <bdi>هُنَّ</bdi> on</th><td style=\"padding: 6px 8px\"><bdi>قَوَلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c3::qalb, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, feminine plural</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī majhūl</th><td style=\"padding: 6px 8px\"><bdi>قُوِلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قِيلَ</bdi></td><td style=\"padding: 6px 8px\">{{c5::qalb, into a yāʾ}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-fāʿil</th><td style=\"padding: 6px 8px\"><bdi>قَاوِل</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَائِل</bdi></td><td style=\"padding: 6px 8px\">{{c6::qalb, into a hamzah}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-mafʿūl</th><td style=\"padding: 6px 8px\"><bdi>مَقْوُول</bdi></td><td style=\"padding: 6px 8px\"><bdi>مَقُول</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf",
+    "sarf-overview"
+   ],
+   "id": "srf-396"
+  },
+  {
+   "type": "basic",
+   "front": "Which rule from nūn al-tawkīd explains why <bdi>قَالَ</bdi> loses its alif in <bdi>قُلْتُ</bdi>?",
+   "back": "Iltiqāʾ al-sākinayn: two sākins can't meet, so one gives way",
+   "tier": 1,
+   "session": "nov10",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf",
+    "sarf-overview"
+   ],
+   "id": "srf-397"
   }
  ]
 }

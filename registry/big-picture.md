@@ -30,7 +30,9 @@ since `drafts/bigpicture_2026-11-27.py`). A new course gets its first set with i
 | srf-220 | link | The two derived nouns that every verb family has | Stable |
 | srf-295 | take-apart | The phrase لَا تُكْرِمُوا (don't honour) | Stable |
 | srf-318 | map (table) | The families of verbs: three or four root letters, with or without added letters | Any further abwāb taught, such as IX or more rubāʿī mazīd abwāb |
-| srf-331 | map (tree) | Verbs by their root letters: ṣaḥīḥ, mahmūz, muḍāʿaf and the five kinds of muʿtall | Sub-branches as taught, such as wāwī and yāʾī |
+| srf-331 | map (tree) | Verbs by their root letters: ṣaḥīḥ, mahmūz, muḍāʿaf and the five kinds of muʿtall, with wāwī and yāʾī examples for the mithāl and the ajwaf (added 2026-11-27) | Wāwī and yāʾī examples for the nāqiṣ and lafīf as they are taught |
+| srf-396 | map (table) | The ajwaf, form by form on قَالَ: which change (qalb, naql, ḥadhf) makes each form | Rows for the muḍāriʿ majhūl, the amr and the majzūm when class covers them |
+| srf-397 | link | The ajwaf's ḥadhf has the same cause as nūn al-tawkīd's: iltiqāʾ al-sākinayn | Stable |
 
 ## Tasheel al-Naḥw (`nahw2`)
 
