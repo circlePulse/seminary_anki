@@ -1,5 +1,7 @@
 """Tasheel al-Naḥw, rebuilt in outline order (2026-11-27). P() ports an old nahw-NNN (or sarf-NNN) card."""
-from redo_lib import Deck, ar, bd
+from redo_lib import Deck, ar, bd, ul, table
+
+k = lambda n, s: "{{c%d::%s}}" % (n, s)   # a cloze deletion, safe inside f-strings
 
 d = Deck("Naḥw", "nahw")
 P, B, D, C = d.P, d.B, d.D, d.C
@@ -110,6 +112,11 @@ P("nahw-071"); P("nahw-072")
 P("nahw-146")
 for n in range(147, 160):
     P(f"nahw-{n:03d}")
+C("<div>The three kinds of kalimah:</div>" + table(
+    ["", bd("اِسْم"), bd("فِعْل"), bd("حَرْف")],
+    ["meaning", "by itself", "by itself", "{{c1::only with another word}}"],
+    ["tense", "{{c2::none}}", "{{c3::past, present or future}}", "—"],
+    ["signs", "twelve", "nine", "{{c4::neither one's}}"]), ov=True)
 
 # ------------------------------------------------------------------------------------------------ 6
 d.section("6", "Inna and her sisters", "inna",
@@ -128,9 +135,12 @@ P("nahw-168")
 for n in range(169, 175):
     P(f"nahw-{n:03d}")
 P("nahw-175")
-B("How do the effects of kāna and inna on a nominal sentence mirror each other?",
-  "Kāna keeps the mubtadaʾ in rafʿ and puts the khabar in naṣb; inna puts the mubtadaʾ in naṣb and keeps the "
-  "khabar in rafʿ")
+C("<div>What kāna and inna do to a nominal sentence:</div>" + table(
+    ["", "the mubtadaʾ", "the khabar"],
+    ["on its own", "marfūʿ", "marfūʿ"],
+    [f"after {bd('كَانَ')} or a sister (verbs)", "{{c1::marfūʿ, as kāna's ism}}", "{{c1::manṣūb, as kāna's khabar}}"],
+    [f"after {bd('إِنَّ')} or a sister (particles)", "{{c2::manṣūb, as inna's ism}}", "{{c2::marfūʿ, as inna's khabar}}"]),
+  ov=True)
 
 # ------------------------------------------------------------------------------------------------ 7
 d.section("7", "The murakkab: incomplete phrases", "murakkab",
@@ -176,6 +186,16 @@ for n in range(94, 102):
     P(f"nahw-{n:03d}")
 P("nahw-103")
 P("nahw-104")
+C("<div>From a sound to a sentence:</div>" + ul(
+    ("lafẓ: any sound a person utters", [
+        f"{bd('مُهْمَل')}: no meaning assigned",
+        (f"{k(1, bd('مَوْضُوع'))}: a meaning assigned", [
+            f"{bd('مُفْرَد')}, the kalimah: ism, fiʿl or ḥarf",
+            (f"{k(2, bd('مُرَكَّب'))}: two or more words", [
+                f"{bd('نَاقِص')}: a phrase, such as tawṣīfī, iḍāfī or ishārī",
+                (f"{k(3, bd('تَامّ'))}: a sentence, the jumlah", [
+                    f"{bd('خَبَرِيَّة')}: can be true or false; ismiyyah or fiʿliyyah",
+                    f"{k(4, bd('إِنْشَائِيَّة'))}: can't be; ten kinds"])])])])), ov=True)
 
 # ------------------------------------------------------------------------------------------------ 9
 d.section("9", "Side note: the ḥurūf qamariyyah", "qamariyyah",
@@ -204,7 +224,8 @@ B("Which topic does Tasheel call the core of naḥw?", "Al-muʿrab wa-l-mabnī: 
 P("sarf-134"); P("sarf-133")
 B("What causes iʿrāb, the change at the end of a muʿrab word?", "External factors: the words that govern it, its ʿawāmil")
 B("Iʿrāb is the maṣdar of which verb?", "أَعْرَبَ يُعْرِبُ")
-P("sarf-132")
+P("sarf-132", text="{{c1::All}} أَسْمَاء have إِعْرَاب (a mabnī one only by its position); {{c2::no}} حُرُوف do; "
+  "and {{c3::some but not all}} أَفْعَال do")
 B("What are the four anwāʿ al-bināʾ, the endings a mabnī word can be fixed on?", "Sukūn, fatḥah, kasrah and ḍammah")
 B("What are the four anwāʿ al-iʿrāb?", "Rafʿ, naṣb, jarr and jazm")
 C("The sign of each state: rafʿ, {{c1::a ḍammah}}; naṣb, {{c2::a fatḥah}}; jarr, {{c3::a kasrah}}; jazm, "
@@ -215,7 +236,11 @@ B("Which iʿrāb state belongs only to the ism?", "Jarr")
 B("Which iʿrāb state belongs only to the fiʿl?", "Jazm")
 P("nahw-215"); P("nahw-216"); P("nahw-217")
 P("nahw-218"); P("nahw-219")
-P("nahw-226")
+C("<div>Every ism has a grammatical state, held in one of two ways:</div>" + ul(
+    (f"{k(1, bd('إِعْرَاب لَفْظِيّ'))}: on a muʿrab word's own ending", [
+        f"{k(2, bd('ظَاهِر'))}: the ending shows it, as in {bd('جَاءَ زَيْدٌ')}",
+        f"{k(3, bd('مُقَدَّر'))}: the ending can't show it, as in {bd('جَاءَ الفَتَى')}"]),
+    f"{k(4, bd('إِعْرَاب مَحَلِّيّ'))}: by its position only, for a mabnī word, as in {bd('جَاءَ هٰذَا')}"), ov=True)
 P("nahw-227")
 P("nahw-220"); P("nahw-221")
 P("nahw-222")
@@ -311,6 +336,13 @@ D(bd("كَمِ الخَبَرِيَّة"), f"kam that exclaims: {bd('كَمْ ك
 P("nahw-289"); P("nahw-290")
 B("What do kam and kadhā stand in for?", "An unnamed amount")
 B("What do kayta and dhayta stand in for?", "Unnamed words or events")
+C("<div>Which words are mabnī:</div>" + ul(
+    "every ḥarf",
+    "of the verbs: the māḍī, the amr, and a muḍāriʿ with nūn al-niswah or a directly joined nūn al-tawkīd",
+    ("of the isms, those that resemble a ḥarf:", [
+        "{{c1::pronouns}}", "{{c2::relatives}}", "{{c3::demonstratives}}",
+        "{{c4::verb-nouns and sound-words}}", "{{c5::some ẓurūf}}", "{{c6::kināyāt}}"]))
+  + "<div>Every other ism is muʿrab.</div>", ov=True)
 
 # ------------------------------------------------------------------------------------------------ 17
 d.section("17", "Munṣarif and ghayr munṣarif", "munsarif",
@@ -373,3 +405,18 @@ B("When is the yāʾ of an ism manqūṣ written and kept?", f"When the word is 
 B("In the rule for the manqūṣ's yāʾ, what does maʿrifah mean?", "Having al-, or being muḍāf")
 B("What happens to the yāʾ of an indefinite manqūṣ in rafʿ and jarr?", f"It drops, and the tanwīn goes on the letter before it: {bd('قَاضٍ')}")
 B("In which state does an indefinite manqūṣ get its yāʾ back?", f"Naṣb, with an alif after it: {bd('قَاضِيًا')}")
+C("<div>How a muʿrab ism's ending carries its state:</div>" + table(
+    ["", "example", "its state shows"],
+    ["ṣaḥīḥ, and the ism treated as ṣaḥīḥ", bd("كِتَابٌ، دَلْوٌ"), "in its vowels, all visible"],
+    ["the six nouns, muḍāf (not to the speaker's yāʾ)", bd("أَبُوكَ"), "{{c1::in long letters: و، ا، ي}}"],
+    ["maqṣūr", bd("الفَتَى"), "{{c2::never: all three states are hidden}}"],
+    ["manqūṣ", bd("القَاضِي"), "{{c3::only in naṣb: rafʿ and jarr are hidden}}"]), ov=True)
+C(f"<div>Placing {bd('القَاضِي')} in {bd('مَرَرْتُ بِالقَاضِي')}:</div>" + ul(
+    f"after {bd('بِ')}, its state is {k(1, 'jarr')}",
+    f"it ends in a yāʾ after a kasrah, so it is {k(2, bd('مَنْقُوص'))}",
+    f"so its iʿrāb is {k(3, bd('مُقَدَّر'))}"), ov=True)
+C(f"<div>Placing {bd('أَحْمَدَ')} in {bd('مَرَرْتُ بِأَحْمَدَ')}:</div>" + ul(
+    f"after {bd('بِ')}, its state is jarr",
+    f"two weak causes: it is a name, and it is {k(1, 'on a verb’s pattern, ' + bd('أَفْعَلُ'))}; so it is "
+    f"{k(2, 'ghayr munṣarif')}",
+    f"so its jarr shows as {k(3, 'a fatḥah')}, and it has no tanwīn"), ov=True)

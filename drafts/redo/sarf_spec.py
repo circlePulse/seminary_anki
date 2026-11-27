@@ -1,5 +1,7 @@
 """Ṣarf, rebuilt in outline order (2026-11-27). P() ports an old sarf-NNN card; B/D/C are new or rewritten."""
-from redo_lib import Deck, ar, bd
+from redo_lib import Deck, ar, bd, ul, table
+
+k = lambda n, s: "{{c%d::%s}}" % (n, s)   # a cloze deletion, safe inside f-strings
 
 d = Deck("Ṣarf", "sarf")
 P, B, D, C = d.P, d.B, d.D, d.C
@@ -13,8 +15,15 @@ d.section("0", "The map", "map",
           "rest), the bigger verb families (mazīd fīh, rubāʿī), and verbs whose roots hold a hamzah, a doubled letter "
           "or a weak letter.")
 B("In this course, what are both verbs and derived nouns built from?", "The maṣdar")
-C("A verb's form changes to show {{c1::who does the action: person, gender and number}}, {{c2::when: its tense}}, "
-  "{{c3::whether the doer is named: its voice}}, and {{c4::its grammatical state}}.")
+C("<div>Everything that decides one exact verb form:</div>" + ul(
+    "its {{c1::root letters}}",
+    "its {{c2::bāb}}, which sets the vowels and any added letters",
+    "its {{c3::tense}}: māḍī, muḍāriʿ or amr",
+    "its {{c4::ṣīghah}}: person, gender and number",
+    "its {{c5::voice}}: maʿlūm or majhūl",
+    "and, for the muḍāriʿ only, its {{c6::state}}: marfūʿ, manṣūb or majzūm")
+  + f"<div>For example, {bd('يُنْصَرُ')} is {bd('ن ص ر')} · {bd('نَصَرَ يَنْصُرُ')} · muḍāriʿ · {bd('هُوَ')} · majhūl · "
+    "marfūʿ.</div>", ov=True)
 
 # ------------------------------------------------------------------------------------------------ 1
 d.section("1", "Root letters, wazn and ṣīghah", "wazn",
@@ -82,6 +91,8 @@ P("sarf-071"); P("sarf-072")
 P("sarf-074"); P("sarf-075")
 P("sarf-076", text="Each ṣīghah of the muḍāriʿ has four components, in order: {{c1::الفِعْل}}, {{c2::الضَّمِير}}, "
   "{{c3::حَرْف المُضَارِع}} and {{c4::عَلَامَة الإِعْرَاب}}.")
+B("A māḍī form has two components and a muḍāriʿ form has four. Which two does the muḍāriʿ add?",
+  "Ḥarf al-muḍāriʿ, the prefix, and ʿalāmat al-iʿrāb, the sign of its state", ov=True)
 P("sarf-077", meaning="the prefix of a muḍāriʿ verb")
 P("sarf-078")
 P("sarf-079")
@@ -139,9 +150,12 @@ d.section("7", "The muḍāriʿ's three states", "irab",
 B("Of the verb's tenses, which one is muʿrab?", "The muḍāriʿ")
 C("The muḍāriʿ has three states: {{c1::مَرْفُوع}}, the default; {{c2::مَنْصُوب}}, after a ḥarf nāṣib; and "
   "{{c3::مَجْزُوم}}, after a ḥarf jāzim.")
-C("How the muḍāriʿ shows its state: the five with no suffix {{c1::change the vowel on the lām}}; the two feminine "
-  "plurals {{c2::don't change at all}}; and the seven ending in nūn al-iʿrāb {{c3::drop the nūn}} when not marfūʿ.")
-P("sarf-142")
+C("<div>How the muḍāriʿ shows its state:</div>" + table(
+    ["", f"the five with no suffix: the lām's vowel<br>{bd('يَفْتَحُ')}", f"the seven with nūn al-iʿrāb<br>{bd('يَفْتَحَانِ')}",
+     f"the two feminine plurals<br>{bd('يَفْتَحْنَ')}"],
+    ["marfūʿ", "{{c1::ḍammah}}", "the nūn stays", ("{{c5::no change in any state}}", 3, "rows")],
+    ["manṣūb", "{{c2::fatḥah}}", ("{{c4::the nūn drops}}", 2, "rows")],
+    ["majzūm", "{{c3::sukūn}}"]), ov=True)
 B("Why don't the two feminine plurals change with the muḍāriʿ's state?", "They are considered mabnī")
 for n in (148, 150, 151, 152, 153, 154, 155, 156, 157, 158):
     P(f"sarf-{n:03d}")
@@ -155,8 +169,6 @@ P("sarf-161"); P("sarf-162")
 B("How is the māḍī negated?", "With مَا before it")
 P("sarf-165")
 B("Of the four particles that negate the muḍāriʿ, which two are ʿāmil?", "لَمْ and لَنْ")
-B("What state does لَمْ put the muḍāriʿ in?", "Majzūm: it is a ḥarf jāzim")
-B("What state does لَنْ put the muḍāriʿ in?", "Manṣūb: it is a ḥarf nāṣib")
 
 # ------------------------------------------------------------------------------------------------ 9
 d.section("9", "Command and prohibition", "amr",
@@ -171,13 +183,27 @@ P("sarf-172")
 B("How is a command given to a third person: “let him …”?", f"With lām al-amr before the muḍāriʿ: {bd('لِيَنْصُرْ')}, “let him help”")
 B("What vowel does lām al-amr normally take?", "A kasrah")
 P("sarf-174")
-B("What state does lām al-amr put the muḍāriʿ in?", "Majzūm")
 P("sarf-175")
 P("sarf-176")
 B("What do you call a لَا that makes the muḍāriʿ majzūm, as a prohibition?", "لَا النَّاهِيَة")
 B("A لَا comes before a muḍāriʿ and leaves it unchanged. What kind of لَا is it?", f"{bd('لَا النَّافِيَة')}: it only negates")
 B("How do لَا تَنْصُرْ and لَا تَنْصُرُ differ in meaning?",
   f"{bd('لَا تَنْصُرْ')}: “don't help”, a prohibition. {bd('لَا تَنْصُرُ')}: “you don't help” or “you won't help”, a negation")
+C("<div>What each particle does to the muḍāriʿ:</div>" + table(
+    ["", "meaning", "the muḍāriʿ becomes"],
+    [bd("لَمْ"), "“did not”", "{{c1::majzūm}}"],
+    [bd("لَنْ"), "“will never”", "{{c2::manṣūb}}"],
+    [bd("لَا النَّافِيَة"), "“will not”", "{{c3::unchanged: marfūʿ}}"],
+    [bd("لَا النَّاهِيَة"), "“don't!”", "{{c1::majzūm}}"],
+    [bd("لَام الأَمْر"), "“let him …”", "{{c1::majzūm}}"]), ov=True)
+B("Which two abwāb of family one give an amr that begins with اُ?",
+  f"{bd('نَصَرَ يَنْصُرُ')} and {bd('كَرُمَ يَكْرُمُ')}: the ʿayn of their muḍāriʿ has a ḍammah, as in {bd('اُنْصُرْ')}",
+  ov=True)
+C(f"<div>Taking apart {bd('لَمْ يَكْتُبُوا')}:</div>" + ul(
+    f"root {bd('ك ت ب')}, bāb {k(1, bd('نَصَرَ يَنْصُرُ'))}",
+    f"tense: muḍāriʿ, given a past meaning by {bd('لَمْ')}",
+    f"ṣīghah: {k(2, bd('هُمْ'))}",
+    f"state: {k(3, 'majzūm')}, shown by {k(4, 'the dropped nūn')}"), ov=True)
 
 # ------------------------------------------------------------------------------------------------ 10
 d.section("10", "Derived nouns", "mushtaqq",
@@ -252,19 +278,23 @@ C("The mazīd abwāb taught, by number: II {{c1::بَاب التَّفْعِيل
   "VIII {{c7::بَاب الاِفْتِعَال}} and X {{c8::بَاب الاِسْتِفْعَال}}.")
 P("sarf-226"); P("sarf-227")
 P("sarf-130"); P("sarf-131")
+C("Built on the muḍāriʿ: {{c1::the amr}}, by dropping its prefix; {{c2::the nahy}}, with لَا before it and the ending "
+  "majzūm; and, in the mazīd fīh, {{c3::the ism al-fāʿil and the ism al-mafʿūl}}, by turning its prefix into مُ.", ov=True)
+B("Which two derived nouns have their own patterns in every verb family, not only family one?",
+  "The ism al-fāʿil and the ism al-mafʿūl", ov=True)
 
 BAB = [("12.1", "II · bāb al-tafʿīl", "tafil", "صَرَّفَ", "تَصْرِيف", range(228, 236), [245]),
        ("12.2", "III · bāb al-mufāʿalah", "mufaala", "قَاتَلَ", "مُقَاتَلَة and قِتَال", range(236, 245), [246]),
        ("12.3", "IV · bāb al-ifʿāl", "ifaal", "أَكْرَمَ", "إِكْرَام", range(254, 262), [262]),
        ("12.4", "V · bāb al-tafaʿʿul", "tafaul", "تَقَبَّلَ", "تَقَبُّل", range(263, 271), [271]),
        ("12.5", "VI · bāb al-tafāʿul", "tafaaul", "تَقَابَلَ", "تَقَابُل", range(272, 280), [280])]
-for num, title, slug, model, masdar, pats, table in BAB:
+for num, title, slug, model, masdar, pats, tbl in BAB:
     d.section(num, f"Mazīd › {title}", slug,
               f"Every derived pattern of this bāb, drilled both ways, then its ṣarf ṣaghīr table with the model verb "
               f"{model} (maṣdar {masdar}).")
     for n in pats:
         P(f"sarf-{n:03d}")
-    for n in table:
+    for n in tbl:
         P(f"sarf-{n:03d}")
 
 d.section("12.6", "Mazīd › V and VI: the two tāʾ rules", "taa-rules",
@@ -273,7 +303,7 @@ d.section("12.6", "Mazīd › V and VI: the two tāʾ rules", "taa-rules",
           "د, the tāʾ can merge into it.")
 P("sarf-249"); P("sarf-250")
 
-for num, title, slug, model, masdar, pats, table, pre in [
+for num, title, slug, model, masdar, pats, tbl, pre in [
         ("12.7", "VII · bāb al-infiʿāl", "infiaal", "اِنْفَطَرَ", "اِنْفِطَار", range(281, 287), [287], [251]),
         ("12.8", "VIII · bāb al-iftiʿāl", "iftiaal", "اِجْتَنَبَ", "اِجْتِنَاب", range(288, 296), [296], []),
         ("12.9", "X · bāb al-istifʿāl", "istifaal", "اِسْتَنْصَرَ", "اِسْتِنْصَار", range(297, 305), [305], [])]:
@@ -284,8 +314,15 @@ for num, title, slug, model, masdar, pats, table, pre in [
         P(f"sarf-{n:03d}")
     for n in pats:
         P(f"sarf-{n:03d}")
-    for n in table:
+    for n in tbl:
         P(f"sarf-{n:03d}")
+C(f"<div>Taking apart {bd('لَا تُكْرِمُوا')}:</div>" + ul(
+    f"root {bd('ك ر م')}, {k(1, bd('بَاب الإِفْعَال') + ', IV')}",
+    f"ṣīghah: {k(2, bd('أَنْتُمْ'))}",
+    "voice: maʿlūm. In bāb IV the prefix takes a ḍammah in both voices; the kasrah before the last letter shows it "
+    "is active",
+    f"state: majzūm, shown by the dropped nūn, so this {bd('لَا')} is {k(3, bd('لَا النَّاهِيَة') + ': “don’t honour”')}"),
+  ov=True)
 
 # ------------------------------------------------------------------------------------------------ 13
 d.section("13", "Rubāʿī verbs", "rubai",
@@ -298,6 +335,10 @@ B("Which bāb is the rubāʿī mujarrad?", f"{bd('بَاب الفَعْلَلَ�
 B("Which bāb of the rubāʿī mazīd fīh is taught in class?", f"{bd('بَاب التَّفَعْلُل')}: {bd('تَفَعْلَلَ')}")
 for n in list(range(306, 314)) + [314] + list(range(315, 323)) + [323]:
     P(f"sarf-{n:03d}")
+C("<div>The families of verbs:</div>" + table(
+    ["", "no added letters<br>(mujarrad)", "added letters<br>(mazīd fīh)"],
+    ["three root letters<br>(thulāthī)", "{{c1::family one: the six abwāb}}", "{{c2::the numbered abwāb, II to X}}"],
+    ["four root letters<br>(rubāʿī)", f"{k(3, bd('بَاب الفَعْلَلَة'))}", f"{k(4, bd('بَاب التَّفَعْلُل'))}"]), ov=True)
 
 # ------------------------------------------------------------------------------------------------ 14
 d.section("14", "Irregular verbs", "irregular",
@@ -310,10 +351,19 @@ P("sarf-324")
 P("sarf-325")
 P("sarf-326")
 P("sarf-327")
-P("sarf-328")
 P("sarf-329"); P("sarf-331"); P("sarf-332")
-P("sarf-333")
 P("sarf-334"); P("sarf-335"); P("sarf-336"); P("sarf-337"); P("sarf-338")
+C("<div>Verbs by their root letters:</div>" + ul(
+    f"{bd('صَحِيح')}: all sound, as in {bd('نَصَرَ')}",
+    ("irregular:", [
+        f"{k(1, bd('مَهْمُوز'))}: a hamzah, as in {bd('أَكَلَ')}",
+        f"{k(2, bd('مُضَاعَف'))}: the second and third the same, as in {bd('مَدَّ')}",
+        (f"{k(3, bd('مُعْتَلّ'))}: a weak letter", [
+            f"{k(4, bd('مِثَال'))}: first, as in {bd('وَعَدَ')}",
+            f"{k(5, bd('أَجْوَف'))}: in the middle, as in {bd('قَالَ')}",
+            f"{k(6, bd('نَاقِص'))}: last, as in {bd('دَعَا')}",
+            f"{k(7, bd('لَفِيف مَقْرُون'))}: two, side by side, as in {bd('طَوَى')}",
+            f"{k(8, bd('لَفِيف مَفْرُوق'))}: two, apart, as in {bd('وَقَى')}"])])), ov=True)
 P("sarf-339")
 B("Which weak letter is never a root letter?", "The alif")
 B("An alif stands where a root letter should be. What is it really?",

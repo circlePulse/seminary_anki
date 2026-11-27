@@ -14,6 +14,32 @@ for _n in ("sarf", "nahw"):
 
 ar = lambda s: f'<div class="arabic">{s}</div>'
 bd = lambda s: f"<bdi>{s}</bdi>"
+
+
+def ul(*items, top=True):
+    """A tree for a map card: each item is a string, or a (string, [children]) pair. Nested lists are blocks, so the
+    tree keeps its shape inside the card's centred, inline-block outer list."""
+    lis = "".join(f"<li>{i[0]}{ul(*i[1], top=False)}</li>" if isinstance(i, tuple) else f"<li>{i}</li>" for i in items)
+    # a narrow indent per level, so a deep tree still fits a phone screen
+    return (f'<ul style="padding-left: 1.3em">{lis}</ul>' if top
+            else f'<ul style="display: block; padding-left: 1.1em">{lis}</ul>')
+
+
+_PAD = ' style="padding: 6px 8px"'
+
+
+def table(head, *rows):
+    """A grid for a map card: the first row and the first cell of every row are headers. A cell given as (text, n)
+    spans n columns, and (text, n, "rows") spans n rows. Smaller type and padding than the ṣarf ṣaghīr tables, so a
+    four-column map fits a phone. The table inherits the text colour, as those tables do: some clients don't pass the
+    card's colour into a table, which leaves dark text on the dark-mode background."""
+    def td(c):
+        if not isinstance(c, tuple):
+            return f"<td{_PAD}>{c}</td>"
+        return f'<td {"rowspan" if c[2:] else "colspan"}="{c[1]}"{_PAD}>{c[0]}</td>'
+    th = "".join(f"<th{_PAD}>{h}</th>" for h in head)
+    body = "".join(f"<tr><th{_PAD}>{r[0]}</th>" + "".join(td(c) for c in r[1:]) + "</tr>" for r in rows)
+    return f'<table style="color: inherit; font-size: .85em"><tr>{th}</tr>{body}</table>'
 _AR = re.compile(r"[؀-ۿ]")
 _LAT = re.compile(r"[A-Za-zĀ-ſḀ-ỿ]")
 FIELDS = {"basic": ("front", "back"), "bidir": ("term", "meaning"), "cloze": ("text",)}
@@ -39,24 +65,29 @@ class Deck:
                     "crumb": f"{self.science} › {num} · {title}"}
         self.sections.append(self.cur)
 
-    def _add(self, c, origin=None):
+    def _add(self, c, origin=None, ov=False):
         for k in FIELDS[c["type"]]:
             c[k] = _finish(c[k])
         if c["type"] == "cloze":
             c["extra"] = ""
-        c.update(tier=1, science=self.cur["crumb"], tags=[self.tag, f"{self.tag}-{self.cur['slug']}"])
+        tags = [self.tag, f"{self.tag}-{self.cur['slug']}"] + ([f"{self.tag}-overview"] if ov else [])
+        c.update(tier=1, science=f"{self.science} › Big picture" if ov else self.cur["crumb"], tags=tags)
         if origin:
             c["_from"] = origin
+        if ov:
+            c["_ov"] = True
         self.cur["cards"].append(c)
 
-    def B(self, front, back):
-        self._add({"type": "basic", "front": front, "back": back})
+    # ov=True marks a big-picture card: a map or a link between sections. Its location line reads "Big picture",
+    # and the extra tag <deck>-overview lets the user gather every map in a filtered deck.
+    def B(self, front, back, ov=False):
+        self._add({"type": "basic", "front": front, "back": back}, ov=ov)
 
     def D(self, term, meaning):
         self._add({"type": "bidir", "term": term, "meaning": meaning})
 
-    def C(self, text):
-        self._add({"type": "cloze", "text": text})
+    def C(self, text, ov=False):
+        self._add({"type": "cloze", "text": text}, ov=ov)
 
     def P(self, old, **ov):
         o = OLD[old]

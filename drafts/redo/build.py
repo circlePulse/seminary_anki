@@ -34,6 +34,85 @@ if W:
     sys.exit()
 
 # ---------------------------------------------------------------- the draft
+from html.parser import HTMLParser
+
+
+class _MD(HTMLParser):
+    """Turn a map card's HTML into markdown that keeps its shape: lists become nested bullets, tables become tables.
+    Each line and cell opens with a left-to-right mark, so a line that starts with Arabic still reads left to right."""
+    def __init__(self):
+        super().__init__()
+        self.out, self.line, self.depth, self.rows, self.cell = [], "", 0, None, None
+
+    def flush(self):
+        if self.line.strip():
+            self.out.append(self.line.rstrip())
+        self.line = ""
+
+    def handle_starttag(self, t, a):
+        if t == "div":
+            self.flush()
+        elif t == "ul":
+            self.flush(); self.depth += 1
+        elif t == "li":
+            self.flush(); self.line = "  " * (self.depth - 1) + "- \u200e"
+        elif t == "table":
+            self.flush(); self.out.append(""); self.rows, self.down = [], {}
+        elif t == "tr":
+            self.rows.append([])
+        elif t in ("td", "th"):
+            a = dict(a)
+            self.cell, self.cspan, self.rspan = "", int(a.get("colspan", 1)), int(a.get("rowspan", 1))
+        elif t == "br":
+            if self.cell is not None:
+                self.cell += " "
+            else:
+                self.line += " / "
+
+    def handle_endtag(self, t):
+        if t in ("div", "ul"):
+            self.flush()
+            self.depth -= t == "ul"
+            if t == "ul" and not self.depth:
+                self.out.append("")   # end the list, so a line after it isn't read as part of the last item
+        elif t in ("td", "th"):
+            text = "\u200e" + (re.sub(r"\s+", " ", self.cell).strip() or " ")
+            self.fill()
+            for _ in range(self.cspan):
+                if self.rspan > 1:
+                    self.down[len(self.rows[-1])] = (self.rspan - 1, text)
+                self.rows[-1].append(text)
+            self.cell = None
+        elif t == "tr":
+            self.fill()
+        elif t == "table":
+            r, self.rows = self.rows, None
+            self.out += ["| " + " | ".join(r[0]) + " |", "|" + "---|" * len(r[0])]
+            self.out += ["| " + " | ".join(row) + " |" for row in r[1:]] + [""]
+
+    def fill(self):
+        """Put in the cells that a rowspan above carries down into this row, up to the next free column."""
+        row = self.rows[-1]
+        while len(row) in self.down:
+            n, text = self.down.pop(len(row))
+            if n > 1:
+                self.down[len(row)] = (n - 1, text)
+            row.append(text)
+
+    def handle_data(self, x):
+        if self.cell is not None:
+            self.cell += x
+        else:
+            self.line += x if self.line.strip() else "\u200e" + x.lstrip()
+
+
+def md(v):
+    v = re.sub(r'<div class="science">.*?</div>', "", v or "")
+    v = re.sub(r"\{\{c(\d+)::(.*?)\}\}", r"[c\1: \2]", v)
+    p = _MD(); p.feed(v); p.flush()
+    return p.out
+
+
 def show(v):
     v = re.sub(r'<div class="science">.*?</div>', "", v or "")
     v = re.sub(r"\{\{c\d+::(.*?)(?:::[^}]*)?\}\}", r"[\1]", v)
@@ -49,8 +128,14 @@ L = ["# Draft — the rebuilt Ṣarf and Tasheel decks (2026-11-27)", "",
      "and its title, for example “Ṣarf › 7 · The muḍāriʿ's three states”. It names the section, never the answer.",
      "- **Cards arrive in learning order.** The ids follow the outline, so Anki introduces each section's map and "
      "definitions before its rules and drills.",
+     "- **Big-picture cards show how the pieces fit together.** Each one puts a whole structure on a single card, a "
+     "tree or a table, and hides one piece of it; or it asks how one section connects to another. Their location "
+     "line reads “Big picture”, and they carry a tag of their own (sarf-overview, nahw-overview), so you can gather "
+     "them in a filtered deck. Each comes right after the sections it ties together. They are listed in full under "
+     "“The big-picture cards” below.",
      "- **Each fact is tested once.** The old decks often tested a term three ways: a two-way card, a basic card and "
-     "a cloze. Those duplicates are gone.",
+     "a cloze. Those duplicates are gone. The big-picture cards are the exception, on purpose: they reuse facts to "
+     "show where each one sits.",
      "- **Every rule applies:** one fact per card; no binary fronts or giveaway pairs; no cloze extras; every term "
      "tested; short deletions; look-alikes told apart.",
      "- **Your Notion requests are kept:**",
@@ -92,6 +177,21 @@ L = ["# Draft — the rebuilt Ṣarf and Tasheel decks (2026-11-27)", "",
      "   - دَلْو and ظَبْي for the ism treated as ṣaḥīḥ.",
      "   - قَاضٍ and قَاضِيًا for the indefinite manqūṣ.", ""]
 
+L += ["## The big-picture cards", "",
+      "In each map below, [c1: …] marks what the first card hides, [c2: …] the second, and so on. Cells with the same "
+      "number are hidden together.", ""]
+for name, (d, deck) in decks.items():
+    for s in d.sections:
+        for c in s["cards"]:
+            if not c.get("_ov"):
+                continue
+            L.append(f"**{c['id']}**, after {d.science} {s['num']} · {s['title']}:")
+            L.append("")
+            if c["type"] == "basic":
+                L += [f"- \u200e{show(c['front'])} → {show(c['back'])}", ""]
+            else:
+                L += md(c["text"]) + [""]
+
 total = 0
 for name, (d, deck) in decks.items():
     total += len(deck["cards"])
@@ -101,6 +201,10 @@ for name, (d, deck) in decks.items():
         L += [f"## {d.science} {s['num']} · {s['title']}", "", s["guide"], ""]
         for c in s["cards"]:
             tag = "" if c.get("_from") else " *(new)*"
+            if c.get("_ov") and c["type"] == "cloze":
+                L.append(f"- **{c['id']}** *(big picture)*: {md(c['text'])[0]} (in full under “The big-picture cards”)")
+                continue
+            tag = " *(big picture)*" if c.get("_ov") else tag
             if c["type"] == "basic":
                 L.append(f"- **{c['id']}**{tag}: {show(c['front'])} → {show(c['back'])}")
             elif c["type"] == "bidir":
