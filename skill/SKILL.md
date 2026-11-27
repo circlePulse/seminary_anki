@@ -28,7 +28,7 @@ changes between courses is which **domain pack** gets read. Read this file fully
 0. **Identify the course** in `registry/courses.json` — it gives the deck file, the id prefix, the Notion page, and which domain packs to read. Read those packs before drafting.
 1. **Ingest.** Read the source. Find inline `{{ CLAUDE: ... }}` notes first — they are instructions, never content, and they override defaults here.
 2. **Decompose.** Pass 1 sentence-level, pass 2 section-level. `references/card-design.md` §1.
-3. **Check the working files.** Gloss index for collisions; forward-reference log for anything this session resolves. `references/working-files.md`.
+3. **Check the working files.** Gloss index for collisions; forward-reference log for anything this session resolves. `references/working-files.md`. Then `registry/big-picture.md`: which maps this batch extends, and whether it completes a new structure worth a map, a link or a take-apart card (`references/card-design.md` §7). The draft lists these under "Big-picture updates".
 4. **Draft to `/home/claude/draft_{COURSE}_{topic}.md`** — always, before showing anything in chat. Format in `references/working-files.md`.
 5. **Present for review.** Lead with blocking questions. Paste the table or use `present_files`.
 6. **Revise in place** with `str_replace`. The file is authoritative; never regenerate the whole draft in chat.
@@ -52,6 +52,7 @@ Every deck lands in the staging deck `Seminary::_Inbox` for manual sorting. Afte
 | `references/working-files.md` | Reading class notes; draft file, gloss index, forward-reference log formats. |
 | `references/notetypes.md` | Generating a deck, or touching CSS/templates. |
 | `registry/courses.json` | **First, every time.** Which course this is, where its notes live, its id prefix, and which packs to read. |
+| `registry/big-picture.md` | Every batch. The big-picture cards (maps, links, take-aparts), and what each is waiting to grow with. |
 | `registry/notion.md` | Before fetching a course page. Page ids, how each page is laid out, where new material appears, and the `START HERE` marker rule. |
 | `references/domain-cs.md` | Programming courses (ICS-H32). |
 | `references/domain-humanities.md` | Humanities / social science (RELSTD-5B). |

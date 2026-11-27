@@ -224,6 +224,23 @@ Pass 2 of §1 produces relations that span sentences. These have no natural bare
 
 The critical property: **it is not a per-lecture artifact.** When مُفْرَد gets subdivided three weeks later, you *edit this note* rather than creating a new one. Anki keeps the review history on the existing deletions and only the new cloze enters as new material. A lecture-by-lecture pipeline structurally cannot produce this — it has to be maintained as a standing note per topic.
 
+### Big-picture cards: the spine idea, kept current for every course
+
+The user, 2026-11-27: "I love the 'big picture' cards. These should be things that are also continuously updated and
+added to as I progress in the course." A big-picture card shows how the pieces of a subject fit together, and like
+the spine note it is a standing note, edited as the course grows rather than replaced. There are three kinds:
+
+- **Map:** a whole structure on one cloze note, as a tree or a table, with one piece hidden per card. Every review
+  shows the whole structure.
+- **Link:** one question that joins two sections ("what is the amr built from?").
+- **Take-apart:** one real word or phrase placed on every map at once, with one dimension hidden per card.
+
+A big-picture card reads "<Science> › Big picture" on its location line, carries the tag `<deck>-overview`, and comes
+right after the sections it ties together, never before its pieces are taught. When a later batch extends a
+structure, edit the map in place: new deletions take the next unused cloze number, and existing ones are never
+renumbered or removed. `registry/big-picture.md` lists every big-picture card and what it is waiting to grow with;
+`scripts/maps.py` has the HTML helpers and the full conventions.
+
 ### Criterion contrast notes
 
 Where two divisions have similar-sounding criteria — the main interference source in manṭiq — cloze the criterion and leave the contrasting case visible:

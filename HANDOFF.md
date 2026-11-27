@@ -64,7 +64,8 @@ direction-checks them. Older entries below that cite sarf-NNN or nahw-NNN mean t
    Hadith 3". That means: fetch that Notion page, work out what is new since the last
    pass, and card it.
 2. Read the domain packs for that course before drafting.
-3. Edit `decks/X.json`. Ids are append-only — see below.
+3. Edit `decks/X.json`. Ids are append-only — see below. **Then update the big-picture cards** the batch touches,
+   and add any it completes (`registry/big-picture.md`; the user wants them kept current as the course goes on).
 4. `python3 skill/scripts/generate_deck.py decks/X.json --delta`
 5. **Deliver the delta `.apkg`, and only that.** In a cloud session anything left in
    `build/` is discarded, so it must be handed over explicitly or it does not exist.
@@ -157,6 +158,12 @@ once, and both times was objecting to files that had no reason to exist.
 
 ## Pending
 
+- **Big-picture cards are standing notes, kept current (the user, 2026-11-27):** "I love the 'big picture' cards.
+  These should be things that are also continuously updated and added to as I progress in the course." With every
+  batch, extend the maps it touches (edit in place; new deletions take the next unused cloze number, existing ones
+  never change) and add maps, links or take-apart cards for what it completes. The list of cards and what each is
+  waiting for is `registry/big-picture.md`; the conventions and HTML helpers are in `skill/scripts/maps.py`. Only
+  Ṣarf and Tasheel have them so far: propose a first set for any other course with its next batch.
 - **Ṣarf and Tasheel were rebuilt on 2026-11-27, and the user approved and was sent both packages.** `sarf2`
   (srf-, 371 notes) and `nahw2` (nhw-, 347) replace `sarf` and `nahw`. The user asked for it because "cards were not
   in the context of the whole subject". So:
