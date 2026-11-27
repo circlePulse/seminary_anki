@@ -51,3 +51,85 @@ def table(head, *rows):
     th = "".join(f"<th{_PAD}>{h}</th>" for h in head)
     body = "".join(f"<tr><th{_PAD}>{r[0]}</th>" + "".join(td(c) for c in r[1:]) + "</tr>" for r in rows)
     return f'<table style="color: inherit; font-size: .85em"><tr>{th}</tr>{body}</table>'
+
+
+# ---------------------------------------------------------------- showing maps in a draft
+import re as _re
+from html.parser import HTMLParser as _HTMLParser
+
+
+class _MD(_HTMLParser):
+    """Turn a map's HTML into markdown that keeps its shape: lists become nested bullets, tables become tables (a
+    spanned cell is repeated in each place it covers). Each line and cell opens with a left-to-right mark, so a line
+    that starts with Arabic still reads left to right in the draft."""
+    def __init__(self):
+        super().__init__()
+        self.out, self.line, self.depth, self.rows, self.cell, self.down = [], "", 0, None, None, {}
+
+    def flush(self):
+        if self.line.strip():
+            self.out.append(self.line.rstrip())
+        self.line = ""
+
+    def fill(self):
+        row = self.rows[-1]
+        while len(row) in self.down:
+            n, text = self.down.pop(len(row))
+            if n > 1:
+                self.down[len(row)] = (n - 1, text)
+            row.append(text)
+
+    def handle_starttag(self, t, a):
+        if t == "div":
+            self.flush()
+        elif t == "ul":
+            self.flush(); self.depth += 1
+        elif t == "li":
+            self.flush(); self.line = "  " * (self.depth - 1) + "- ‎"
+        elif t == "table":
+            self.flush(); self.out.append(""); self.rows, self.down = [], {}
+        elif t == "tr":
+            self.rows.append([])
+        elif t in ("td", "th"):
+            a = dict(a)
+            self.cell, self.cspan, self.rspan = "", int(a.get("colspan", 1)), int(a.get("rowspan", 1))
+        elif t == "br":
+            if self.cell is not None:
+                self.cell += " / "
+            else:
+                self.line += " / "
+
+    def handle_endtag(self, t):
+        if t in ("div", "ul"):
+            self.flush()
+            self.depth -= t == "ul"
+            if t == "ul" and not self.depth:
+                self.out.append("")
+        elif t in ("td", "th"):
+            text = "‎" + (_re.sub(r"\s+", " ", self.cell).strip() or " ")
+            self.fill()
+            for _ in range(self.cspan):
+                if self.rspan > 1:
+                    self.down[len(self.rows[-1])] = (self.rspan - 1, text)
+                self.rows[-1].append(text)
+            self.cell = None
+        elif t == "tr":
+            self.fill()
+        elif t == "table":
+            r, self.rows = self.rows, None
+            self.out += ["| " + " | ".join(r[0]) + " |", "|" + "---|" * len(r[0])]
+            self.out += ["| " + " | ".join(row) + " |" for row in r[1:]] + [""]
+
+    def handle_data(self, x):
+        if self.cell is not None:
+            self.cell += x
+        else:
+            self.line += x if self.line.strip() else "‎" + x.lstrip()
+
+
+def to_md(html):
+    """A map card's text as markdown lines for a draft: deletions show as [c1: …]."""
+    html = _re.sub(r'<div class="science">.*?</div>', "", html or "")
+    html = _re.sub(r"\{\{c(\d+)::(.*?)\}\}", r"[c\1: \2]", html)
+    p = _MD(); p.feed(html); p.flush()
+    return p.out
