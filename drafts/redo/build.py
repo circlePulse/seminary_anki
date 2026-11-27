@@ -1,0 +1,118 @@
+"""Build the redone Ṣarf and Tasheel decks.
+  python3 drafts/redo/build.py OUTDIR     scratch decks in OUTDIR/x/ (sarf2.json, nahw2.json) and the draft report
+  python3 drafts/redo/build.py --write    write decks/sarf2.json and decks/nahw2.json (after approval)"""
+import json, os, re, sys
+sys.path.insert(0, "drafts/redo")
+import sarf_spec, nahw_spec
+from redo_lib import OLD
+
+W = sys.argv[1] == "--write"
+SESSION = "redo-nov27"
+SPECS = [("sarf2", "srf", sarf_spec.d, "sarf", "IOK Arabic — Ṣarf, class notes to 2026-11-27 (rebuilt deck)"),
+         ("nahw2", "nhw", nahw_spec.d, "tasheel", "IOK Arabic — Tasheel al-Naḥw, class notes to 2026-11-27 (rebuilt deck)")]
+
+decks = {}
+for name, pfx, d, topic, source in SPECS:
+    cards, n = [], 0
+    for s in d.sections:
+        for c in s["cards"]:
+            n += 1
+            c["id"] = f"{pfx}-{n:03d}"
+            cards.append({k: v for k, v in c.items() if not k.startswith("_")} | {"id": c["id"]})
+    deck = {"course": "ARB-201", "topic": topic, "session": SESSION, "source": source,
+            "expected_count": len(cards), "cards": cards}
+    decks[name] = (d, deck)
+    out = json.dumps(deck, ensure_ascii=False, indent=1) + "\n"
+    if W:
+        open(f"decks/{name}.json", "w").write(out)
+    else:
+        os.makedirs(f"{sys.argv[1]}/x", exist_ok=True)
+        open(f"{sys.argv[1]}/x/{name}.json", "w").write(out)
+    print(name, len(cards), "notes in", len(d.sections), "sections")
+
+if W:
+    sys.exit()
+
+# ---------------------------------------------------------------- the draft
+def show(v):
+    v = re.sub(r'<div class="science">.*?</div>', "", v or "")
+    v = re.sub(r"\{\{c\d+::(.*?)(?:::[^}]*)?\}\}", r"[\1]", v)
+    v = re.sub(r"</t[dh]>\s*<t[dh][^>]*>", " · ", v)
+    v = re.sub(r"</tr>\s*<tr>", " / ", v)
+    v = re.sub(r"<br\s*/?>", " / ", v)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", v)).strip()
+
+L = ["# Draft — the rebuilt Ṣarf and Tasheel decks (2026-11-27)", "",
+     "Status: **awaiting approval.** Nothing is built yet.", "",
+     "## What changed, and why", "",
+     "- **Every card shows where it sits.** A small location line above each card names the science, the section "
+     "and its title, for example “Ṣarf › 7 · The muḍāriʿ's three states”. It names the section, never the answer.",
+     "- **Cards arrive in learning order.** The ids follow the outline, so Anki introduces each section's map and "
+     "definitions before its rules and drills.",
+     "- **Each fact is tested once.** The old decks often tested a term three ways: a two-way card, a basic card and "
+     "a cloze. Those duplicates are gone.",
+     "- **Every rule applies:** one fact per card; no binary fronts or giveaway pairs; no cloze extras; every term "
+     "tested; short deletions; look-alikes told apart.",
+     "- **Your Notion requests are kept:**",
+     "  - The bāb patterns are two-way cards, plus a ṣarf ṣaghīr table cloze for each bāb.",
+     "  - The charts to memorise are clozes: nūn al-tawkīd, ism al-ālah, the pronouns, the relative pronouns and "
+     "the demonstratives.",
+     "  - Kāna's sisters are grouped by meaning, so the list isn't a leech.",
+     "  - The ḥurūf al-jarr are meanings only; inna's sisters are the full list.",
+     "- **This study guide:** the paragraph under each section heading explains the section in plain English. Read it "
+     "top to bottom for the whole subject.", "",
+     "## Replacing the old decks in Anki (after approval)", "",
+     f"1. In the Browser, search `tag:ARB-201 -tag:{SESSION}`. This finds every old Ṣarf and Naḥw note and nothing else.",
+     "2. Select all, and delete them.",
+     "3. Import the two new packages.", "",
+     "The search leaves the new cards out, so the order of deleting and importing doesn't matter. The old decks stay "
+     "archived in the repo, with their ids burned, so nothing old can come back by accident.", "",
+     "## Corrections and flags", "",
+     "1. **Al-afʿāl al-khamsah.** Your notes give the name to the five muḍāriʿ forms with no suffix. In the grammar "
+     "books it names the five forms ending in nūn al-iʿrāb (yafʿalāni, tafʿalāni, yafʿalūna, tafʿalūna, tafʿalīna). "
+     "The card follows the books. Worth checking with your teacher.",
+     "2. **Lam and lan.** These cards say lam makes the muḍāriʿ majzūm and lan makes it manṣūb. Your notes say only "
+     "that both are ʿāmil.",
+     "3. **Iftiʿāl merging.** Your “iwtasaʿa → intasaʿa → ittasaʿa” has a slip in the middle step. The wāw turns into a "
+     "tāʾ (اِتْتَسَعَ), and then the two tāʾs merge (اِتَّسَعَ). The card uses that.",
+     "4. **The six nouns.** Your list ends “dhū/ulū”. The sixth noun is ذُو (owner of). أُولُو is its plural, inflected "
+     "like a sound masculine plural, and isn't one of the six. فَمٌ counts as one of the six only in its form فُو, "
+     "without the mīm.",
+     "5. **Which words take a wazn.** Your notes say “all words can be put on this pattern”. Not quite: ṣarf weighs "
+     "only inflected nouns and conjugated verbs. Ḥurūf (such as فِي), mabnī nouns (such as هٰذَا) and foreign names "
+     "aren't weighed. The card says so.",
+     "6. **Table 2.11.** Your note sends “the rest of the categories” to table 2.11, page 79, which isn't in Notion. "
+     "Send it, or add it to the page, and I'll card it.",
+     "7. **Additions of mine, so you can check them:**",
+     "   - The 6 + 6 + 2 split of the 14 ṣiyagh.",
+     "   - The 5 + 2 + 7 split of the muḍāriʿ endings.",
+     "   - The throat letters (ء ه ع ح غ خ).",
+     "   - قَالَ as the example of an alif from a wāw.",
+     "   - The hamzah examples (سُئِلَ, يَسْأَلُ, مُؤْمِن, قَرَأَ, جَرُؤَ, شَاطِئ, جُزْء, تَسَاءَلُونَ, قَائِل, هَيْئَة).",
+     "   - دَلْو and ظَبْي for the ism treated as ṣaḥīḥ.",
+     "   - قَاضٍ and قَاضِيًا for the indefinite manqūṣ.", ""]
+
+total = 0
+for name, (d, deck) in decks.items():
+    total += len(deck["cards"])
+    title = "Ṣarf" if name == "sarf2" else "Tasheel al-Naḥw"
+    L += [f"# {title}: {len(deck['cards'])} notes", ""]
+    for s in d.sections:
+        L += [f"## {d.science} {s['num']} · {s['title']}", "", s["guide"], ""]
+        for c in s["cards"]:
+            tag = "" if c.get("_from") else " *(new)*"
+            if c["type"] == "basic":
+                L.append(f"- **{c['id']}**{tag}: {show(c['front'])} → {show(c['back'])}")
+            elif c["type"] == "bidir":
+                L.append(f"- **{c['id']}**{tag} (both ways): {show(c['term'])} ↔ {show(c['meaning'])}")
+            else:
+                L.append(f"- **{c['id']}**{tag} (cloze): {show(c['text'])}")
+        L.append("")
+    old_ids = sorted(i for i in OLD if i.startswith(name[:-1] + "-") and i not in d.ported)
+    L += [f"### Old {title} cards not carried over ({len(old_ids)})", "",
+          "Each is a duplicate of a card above, or has been rewritten or split into new cards above: " + ", ".join(old_ids) + ".", ""]
+L.insert(4, f"The rebuilt decks have **{total} notes**: {len(decks['sarf2'][1]['cards'])} Ṣarf and "
+            f"{len(decks['nahw2'][1]['cards'])} Tasheel.")
+L.insert(5, "")
+open("drafts/draft_2026-11-27_redo.md", "w").write("\n".join(L) + "\n")
+print("draft written,", total, "notes")
