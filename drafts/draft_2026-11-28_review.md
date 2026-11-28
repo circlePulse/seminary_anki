@@ -2,7 +2,7 @@
 
 Status: **awaiting approval.** Nothing is built yet.
 
-**25 notes, 49 review cards.** Cards marked *(mine)* go beyond your notes; the big-picture ones link this review to earlier sections.
+**29 notes, 55 review cards.** Cards marked *(mine)* go beyond your notes; the big-picture ones link this review to earlier sections.
 
 ## What's new
 
@@ -11,7 +11,7 @@ Status: **awaiting approval.** Nothing is built yet.
 
 ## Flags
 
-1. **"Generally, the plural mirrors the gender of the singular" is left out.** As written it would mislead: a broken plural can take a feminine verb even when its singular is masculine (qālati l-aʿrābu), and the plural of anything non-human takes feminine singular agreement (al-kutubu mufīdah). Ask your teacher what the rule was meant to cover, and I'll card that.
+1. **"Generally, the plural mirrors the gender of the singular" is about the sound plural** (your reading, and it fits): a masculine ism takes the sound masculine plural (muslimūna), a feminine one the sound feminine plural (muslimāt). The exceptions are masculine nouns that take -āt, like ḥammām, ḥammāmāt. It's carded that way, with the two sound plurals as terms; the definitions and the example ḥammām are mine. (Read as a rule about broken plurals, it would mislead: those can take feminine agreement whatever the singular.)
 2. **Your heading "ʿalāmāt al-taʾnīth" sits over the kinds of feminine** (ḥaqīqī and ḥukmī), and the signs themselves (lafẓī and taqdīrī) are nested further down, under qiyāsī. The map card keeps your structure: kinds first, then signs. Also, a real feminine can carry the signs too (fāṭimah), so the signs aren't only for the ḥukmī.
 3. **The jamʿ al-jamʿ's "two awzān" are the two lines under it:** the shape of a jamʿ muntahā al-jumūʿ, and the sound plural. The card says so. Your three-part description of the jamʿ muntahā al-jumūʿ is already carded from the munṣarif section, so it isn't repeated; a link card ties the two together.
 4. **Examples that are mine:** rijāl (a jamʿ kathrah), aqāwīl and jimālāt (plurals of plurals), the Arabic for the cheek and the eyebrow, ṭalḥah (a man's name with a tāʾ marbūṭah), and nisāʾ (a plural from another root than its singular, imraʾah).
@@ -47,14 +47,18 @@ Status: **awaiting approval.** Nothing is built yet.
 - **nhw-357**: Which two paired parts of the body are not feminine? → The cheek ( خَدّ ) and the eyebrow ( حَاجِب )
 - **nhw-360** (both ways): مُثَنًّى (muthannā), also تَثْنِيَة ↔ the dual: denoting two of something
 - **nhw-361** (both ways): جَمْع (jamʿ) ↔ the plural: denoting more than two
-- **nhw-363** (cloze): The four patterns of the jamʿ qillah: [أَفْعُل]، [أَفْعَال]، [أَفْعِلَة]، [فِعْلَة]
-- **nhw-364**: When is a sound plural a jamʿ qillah? → When it has no al-
-- **nhw-365**: In which two shapes can a jamʿ al-jamʿ come? → The shape of a jamʿ muntahā al-jumūʿ ( أَقَاوِيل ), or a sound plural ( جِمَالَات )
-- **nhw-367**: How can an ism al-jamʿ such as قَوْم be treated grammatically? → As singular or as plural, depending on the context
-- **nhw-368**: What is the plural of قَوْم ? → أَقْوَام
-- **nhw-369**: What is one tree, from the ism al-jins شَجَر ? → شَجَرَة , with a tāʾ
-- **nhw-370**: What is the plural of شَجَرَة ? → أَشْجَار
-- **nhw-371** *(mine)*: Give a plural whose root differs from its singular's. → نِسَاء , the plural of امْرَأَة
+- **nhw-362** *(mine)* (both ways): جَمْع مُذَكَّر سَالِم (jamʿ mudhakkar sālim) ↔ the sound masculine plural: the singular kept whole, with ـُونَ or ـِينَ added, as in مُسْلِمُونَ
+- **nhw-363** *(mine)* (both ways): جَمْع مُؤَنَّث سَالِم (jamʿ muʾannath sālim) ↔ the sound feminine plural: the singular with ـَات added, as in مُسْلِمَات
+- **nhw-364**: What decides whether an ism takes the sound masculine plural or the sound feminine one? → Generally, the gender of its singular, though there are exceptions
+- **nhw-365** *(mine)*: Give a masculine ism whose sound plural is the feminine one. → حَمَّام , a bath: حَمَّامَات
+- **nhw-367** (cloze): The four patterns of the jamʿ qillah: [أَفْعُل]، [أَفْعَال]، [أَفْعِلَة]، [فِعْلَة]
+- **nhw-368**: When is a sound plural a jamʿ qillah? → When it has no al-
+- **nhw-369**: In which two shapes can a jamʿ al-jamʿ come? → The shape of a jamʿ muntahā al-jumūʿ ( أَقَاوِيل ), or a sound plural ( جِمَالَات )
+- **nhw-371**: How can an ism al-jamʿ such as قَوْم be treated grammatically? → As singular or as plural, depending on the context
+- **nhw-372**: What is the plural of قَوْم ? → أَقْوَام
+- **nhw-373**: What is one tree, from the ism al-jins شَجَر ? → شَجَرَة , with a tāʾ
+- **nhw-374**: What is the plural of شَجَرَة ? → أَشْجَار
+- **nhw-375** *(mine)*: Give a plural whose root differs from its singular's. → نِسَاء , the plural of امْرَأَة
 
 ## Big picture
 
@@ -74,7 +78,7 @@ Status: **awaiting approval.** Nothing is built yet.
 - **nhw-358** *(mine)*: Why is طَلْحَة ghayr munṣarif, though it names a man? → Two weak causes: it is a name (ʿalamiyyah), and it ends in a tāʾ marbūṭah, which counts as a sign of taʾnīth even on a man's name
 - **nhw-359**: Mufrad means a single word, as against the murakkab. What else does it mean? → Singular in number, as against the muthannā and the jamʿ
 
-- **nhw-362** (one card per number):
+- **nhw-366** (one card per number):
 
 ‎Plurals, and isms like them:
 
@@ -87,5 +91,5 @@ Status: **awaiting approval.** Nothing is built yet.
 | ‎[c5: ism al-jins] | ‎names a whole genus | ‎شَجَر |
 
 
-- **nhw-366**: A jamʿ al-jamʿ such as أَقَاوِيل takes no tanwīn. Why? → It has the shape of a jamʿ muntahā al-jumūʿ, a strong cause: it is ghayr munṣarif
+- **nhw-370**: A jamʿ al-jamʿ such as أَقَاوِيل takes no tanwīn. Why? → It has the shape of a jamʿ muntahā al-jumūʿ, a strong cause: it is ghayr munṣarif
 

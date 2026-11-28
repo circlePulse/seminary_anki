@@ -75,6 +75,15 @@ B("nahw-ov", "Mufrad means a single word, as against the murakkab. What else doe
   "Singular in number, as against the muthannā and the jamʿ")
 D("review", f"{bd('مُثَنًّى')} (muthannā), also {bd('تَثْنِيَة')}", "the dual: denoting two of something")
 D("review", f"{bd('جَمْع')} (jamʿ)", "the plural: denoting more than two")
+D("review", f"{bd('جَمْع مُذَكَّر سَالِم')} (jamʿ mudhakkar sālim)",
+  f"the sound masculine plural: the singular kept whole, with {bd('ـُونَ')} or {bd('ـِينَ')} added, as in {bd('مُسْلِمُونَ')}",
+  mine=True)
+D("review", f"{bd('جَمْع مُؤَنَّث سَالِم')} (jamʿ muʾannath sālim)",
+  f"the sound feminine plural: the singular with {bd('ـَات')} added, as in {bd('مُسْلِمَات')}", mine=True)
+B("review", "What decides whether an ism takes the sound masculine plural or the sound feminine one?",
+  "Generally, the gender of its singular, though there are exceptions")
+B("review", "Give a masculine ism whose sound plural is the feminine one.", f"{bd('حَمَّام')}, a bath: {bd('حَمَّامَات')}",
+  mine=True)
 C("nahw-ov", "<div>Plurals, and isms like them:</div>" + table(
     ["", "what it is", "for example"],
     [k(1, "jamʿ qillah"), "a restricted plural, for 3 to 10, on four patterns", bd("أَفْعَال") + ": " + bd("أَقْوَال")],
