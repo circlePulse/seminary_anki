@@ -37,16 +37,16 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **2,963 notes across 10 decks.**
+Current state: **2,992 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
 | vocab | 520 | VOCAB |
 | quduri | 437 | HDT-201 |
 | arbaeen_ahadith | 405 | HDT-201 |
-| sarf2 | 397 | ARB-201 |
+| sarf2 | 398 | ARB-201 |
 | wrel | 360 | RELSTD-5B |
-| nahw2 | 347 | ARB-201 |
+| nahw2 | 375 | ARB-201 |
 | pyth | 296 | ICS-H32 |
 | hafs | 78 | QRN-HAFS |
 | arbaeen | 74 | HDT-201 |
@@ -189,6 +189,9 @@ once, and both times was objecting to files that had no reason to exist.
   - Carded since (2026-11-27, evening): the mithāl yāʾī and the ajwaf, srf-372–397, from the 11/10 recording
     (`drafts/draft_2026-11-27_ajwaf.md`). The user said they were confused by the section; the draft opens with a
     one-page explanation (`drafts/ajwaf_guide.md`). Five cards fill gaps in the notes and are marked as Claude's.
+  - Carded 2026-11-28: Tasheel's review of the ism (nhw-348–375: definiteness, gender, number, with maps and links)
+    and srf-398 (ḥadhf is always applied last), from `drafts/draft_2026-11-28_review.md`. The user read the notes'
+    "the plural mirrors the gender of the singular" as being about the sound plural, and it is carded that way.
   - Open: table 2.11 (p. 79) isn't in Notion, nor are the book's ajwaf/mithāl tables ("See tables"). The notes' ḥadhf
     line for the muḍāriʿ is cut off. The 11/12 recording is still unwatched. Four corrections are flagged in the draft
     (`drafts/draft_2026-11-27_redo.md`): al-afʿāl al-khamsah, the iftiʿāl middle step, the six nouns, and which words

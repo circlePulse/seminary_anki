@@ -46,6 +46,12 @@ since `drafts/bigpicture_2026-11-27.py`). A new course gets its first set with i
 | nhw-345 | map (table) | How a muʿrab ism's ending carries its state | The remaining categories in table 2.11 (p. 79), once the user sends it |
 | nhw-346 | take-apart | The word القَاضِي in مَرَرْتُ بِالقَاضِي (I passed by the judge) | Stable |
 | nhw-347 | take-apart | The word أَحْمَدَ in مَرَرْتُ بِأَحْمَدَ (I passed by Aḥmad) | Stable |
+| nhw-351 | link | Of the kinds that are maʿrifah by nature, the ḍamīr, ishārah and mawṣūl are also mabnī; the ʿalam is muʿrab | Stable |
+| nhw-353 | map (tree) | Kinds of feminine: ḥaqīqī, and ḥukmī (qiyāsī by a visible or hidden sign, or samāʿī) | A branch if more kinds or signs are taught |
+| nhw-358 | link | Ṭalḥah is ghayr munṣarif: a name plus a tāʾ marbūṭah | Stable |
+| nhw-359 | link | Mufrad's two senses: a single word, and singular in number | Stable |
+| nhw-366 | map (table) | Plurals and isms like them: qillah, kathrah, jamʿ al-jamʿ, ism al-jamʿ, ism al-jins | A row for each further kind of plural taught |
+| nhw-370 | link | A jamʿ al-jamʿ like aqāwīl has the shape of a muntahā al-jumūʿ, so it is ghayr munṣarif | Stable |
 
 ## Qudūrī (`quduri`)
 

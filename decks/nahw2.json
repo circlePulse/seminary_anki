@@ -3,7 +3,7 @@
  "topic": "tasheel",
  "session": "redo-nov27",
  "source": "IOK Arabic — Tasheel al-Naḥw, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 347,
+ "expected_count": 375,
  "cards": [
   {
    "type": "bidir",
@@ -4176,6 +4176,376 @@
     "nahw-overview"
    ],
    "id": "nhw-347"
+  },
+  {
+   "type": "basic",
+   "front": "When is an ism maʿrifah rather than nakirah?",
+   "back": "When it denotes something specific. Nakirah is the default",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-348"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The seven kinds of maʿrifah:</div><ul style=\"padding-left: 1.3em\"><li>maʿrifah by nature:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c1::the ḍamīr}}</li><li>{{c2::the ʿalam, a proper noun}}</li><li>{{c3::the ism al-ishārah}}</li><li>{{c4::the ism mawṣūl}}</li></ul></li><li>made maʿrifah:<ul style=\"display: block; padding-left: 1.1em\"><li>by {{c5::al-}}</li><li>by {{c6::being muḍāf to a maʿrifah}}</li><li>{{c7::the munādā}}</li></ul></li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-349"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>عَلَم</bdi> (ʿalam)",
+   "meaning": "a proper noun: the name of a particular person, place or thing",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-350"
+  },
+  {
+   "type": "basic",
+   "front": "Which of the kinds that are maʿrifah by nature are also mabnī?",
+   "back": "The ḍamīr, the ism al-ishārah and the ism mawṣūl. The ʿalam is muʿrab",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-review",
+    "nahw-overview"
+   ],
+   "id": "nhw-351"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُذَكَّر</bdi> (mudhakkar)",
+   "meaning": "masculine: an ism with no sign of taʾnīth",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-352"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Kinds of feminine ism:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::<bdi>حَقِيقِيّ</bdi>}}: a female, with a masculine counterpart</li><li>{{c2::<bdi>حُكْمِيّ</bdi>}}: feminine by grammar alone, with no sex and no masculine counterpart<ul style=\"display: block; padding-left: 1.1em\"><li>{{c3::<bdi>قِيَاسِيّ</bdi>}}: feminine by a sign of taʾnīth<ul style=\"display: block; padding-left: 1.1em\"><li>{{c4::<bdi>لَفْظِيّ</bdi>}}, a visible sign: a tāʾ marbūṭah, an alif maqṣūrah or an alif mamdūdah</li><li>{{c5::<bdi>تَقْدِيرِيّ</bdi>}}, a hidden sign that shows only in the taṣghīr: <bdi>أَرْض</bdi> gives <bdi>أُرَيْضَة</bdi></li></ul></li><li>{{c6::<bdi>سَمَاعِيّ</bdi>}}: feminine by usage alone</li></ul></li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-review",
+    "nahw-overview"
+   ],
+   "id": "nhw-353"
+  },
+  {
+   "type": "cloze",
+   "text": "The visible signs of taʾnīth: {{c1::a tāʾ marbūṭah}}, {{c2::an alif maqṣūrah}} and {{c3::an alif mamdūdah}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-354"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>أَرْض</bdi> feminine, though it shows no sign?",
+   "back": "Its sign is hidden (taqdīrī): it appears in the taṣghīr, <bdi>أُرَيْضَة</bdi>",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-355"
+  },
+  {
+   "type": "basic",
+   "front": "Name any three kinds of word that are always feminine.",
+   "back": "Any three of: names of females; words for the female sex; names of countries, cities, towns and tribes; parts of the body that come in pairs; names of winds; names of Jahannam; and sometimes the letters of the alphabet",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-356"
+  },
+  {
+   "type": "basic",
+   "front": "Which two paired parts of the body are not feminine?",
+   "back": "The cheek (<bdi>خَدّ</bdi>) and the eyebrow (<bdi>حَاجِب</bdi>)",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-357"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>طَلْحَة</bdi> ghayr munṣarif, though it names a man?",
+   "back": "Two weak causes: it is a name (ʿalamiyyah), and it ends in a tāʾ marbūṭah, which counts as a sign of taʾnīth even on a man's name",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-review",
+    "nahw-overview"
+   ],
+   "id": "nhw-358"
+  },
+  {
+   "type": "basic",
+   "front": "Mufrad means a single word, as against the murakkab. What else does it mean?",
+   "back": "Singular in number, as against the muthannā and the jamʿ",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-review",
+    "nahw-overview"
+   ],
+   "id": "nhw-359"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُثَنًّى</bdi> (muthannā), also <bdi>تَثْنِيَة</bdi>",
+   "meaning": "the dual: denoting two of something",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-360"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>جَمْع</bdi> (jamʿ)",
+   "meaning": "the plural: denoting more than two",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-361"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>جَمْع مُذَكَّر سَالِم</bdi> (jamʿ mudhakkar sālim)",
+   "meaning": "the sound masculine plural: the singular kept whole, with <bdi>ـُونَ</bdi> or <bdi>ـِينَ</bdi> added, as in <bdi>مُسْلِمُونَ</bdi>",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-362"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>جَمْع مُؤَنَّث سَالِم</bdi> (jamʿ muʾannath sālim)",
+   "meaning": "the sound feminine plural: the singular with <bdi>ـَات</bdi> added, as in <bdi>مُسْلِمَات</bdi>",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-363"
+  },
+  {
+   "type": "basic",
+   "front": "What decides whether an ism takes the sound masculine plural or the sound feminine one?",
+   "back": "Generally, the gender of its singular, though there are exceptions",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-364"
+  },
+  {
+   "type": "basic",
+   "front": "Give a masculine ism whose sound plural is the feminine one.",
+   "back": "<bdi>حَمَّام</bdi>, a bath: <bdi>حَمَّامَات</bdi>",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-365"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Plurals, and isms like them:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">what it is</th><th style=\"padding: 6px 8px\">for example</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::jamʿ qillah}}</th><td style=\"padding: 6px 8px\">a restricted plural, for 3 to 10, on four patterns</td><td style=\"padding: 6px 8px\"><bdi>أَفْعَال</bdi>: <bdi>أَقْوَال</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c2::jamʿ kathrah}}</th><td style=\"padding: 6px 8px\">an unrestricted plural, on many patterns</td><td style=\"padding: 6px 8px\"><bdi>رِجَال</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c3::jamʿ al-jamʿ}}</th><td style=\"padding: 6px 8px\">the plural of a plural</td><td style=\"padding: 6px 8px\"><bdi>أَقَاوِيل</bdi>, from <bdi>أَقْوَال</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c4::ism al-jamʿ}}</th><td style=\"padding: 6px 8px\">singular in form, plural in meaning</td><td style=\"padding: 6px 8px\"><bdi>قَوْم</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c5::ism al-jins}}</th><td style=\"padding: 6px 8px\">names a whole genus</td><td style=\"padding: 6px 8px\"><bdi>شَجَر</bdi></td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-review",
+    "nahw-overview"
+   ],
+   "id": "nhw-366"
+  },
+  {
+   "type": "cloze",
+   "text": "The four patterns of the jamʿ qillah:<div class=\"arabic\">{{c1::أَفْعُل}}، {{c2::أَفْعَال}}، {{c3::أَفْعِلَة}}، {{c4::فِعْلَة}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-367"
+  },
+  {
+   "type": "basic",
+   "front": "When is a sound plural a jamʿ qillah?",
+   "back": "When it has no al-",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-368"
+  },
+  {
+   "type": "basic",
+   "front": "In which two shapes can a jamʿ al-jamʿ come?",
+   "back": "The shape of a jamʿ muntahā al-jumūʿ (<bdi>أَقَاوِيل</bdi>), or a sound plural (<bdi>جِمَالَات</bdi>)",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-369"
+  },
+  {
+   "type": "basic",
+   "front": "A jamʿ al-jamʿ such as <bdi>أَقَاوِيل</bdi> takes no tanwīn. Why?",
+   "back": "It has the shape of a jamʿ muntahā al-jumūʿ, a strong cause: it is ghayr munṣarif",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-review",
+    "nahw-overview"
+   ],
+   "id": "nhw-370"
+  },
+  {
+   "type": "basic",
+   "front": "How can an ism al-jamʿ such as <bdi>قَوْم</bdi> be treated grammatically?",
+   "back": "As singular or as plural, depending on the context",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-371"
+  },
+  {
+   "type": "basic",
+   "front": "What is the plural of <bdi>قَوْم</bdi>?",
+   "back": "<bdi>أَقْوَام</bdi>",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-372"
+  },
+  {
+   "type": "basic",
+   "front": "What is one tree, from the ism al-jins <bdi>شَجَر</bdi>?",
+   "back": "<bdi>شَجَرَة</bdi>, with a tāʾ",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-373"
+  },
+  {
+   "type": "basic",
+   "front": "What is the plural of <bdi>شَجَرَة</bdi>?",
+   "back": "<bdi>أَشْجَار</bdi>",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-374"
+  },
+  {
+   "type": "basic",
+   "front": "Give a plural whose root differs from its singular's.",
+   "back": "<bdi>نِسَاء</bdi>, the plural of <bdi>امْرَأَة</bdi>",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "tags": [
+    "nahw",
+    "nahw-review"
+   ],
+   "id": "nhw-375"
   }
  ]
 }

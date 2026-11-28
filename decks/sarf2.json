@@ -3,7 +3,7 @@
  "topic": "sarf",
  "session": "redo-nov27",
  "source": "IOK Arabic — Ṣarf, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 397,
+ "expected_count": 398,
  "cards": [
   {
    "type": "basic",
@@ -4807,6 +4807,19 @@
     "sarf-overview"
    ],
    "id": "srf-397"
+  },
+  {
+   "type": "basic",
+   "front": "Of the ajwaf's changes, which is always applied last?",
+   "back": "Ḥadhf from iltiqāʾ al-sākinayn",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-398"
   }
  ]
 }

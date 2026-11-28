@@ -111,6 +111,11 @@ the teeth one survived review. Carded in full on 2026-11-17 (page last edited 21
 - Buddhism "spread along …" (World Religions 09/29) breaks off in the notes. It gets
   carded once the user supplies the rest.
 
+Carded on 2026-11-28: IOK Arabic, Tasheel's *Review on some Isms* (nhw-348–375) and the last two ajwaf lines
+(srf-398; the cut-off muḍāriʿ line now reads "mukhaTabaatun and al Ghaa'ibaatun", which matches srf-393). The
+earlier categories were moved under a new *Categories* toggle, with no change in content. Next pass: start after
+*Review on some Isms* and the ajwaf's *'iltiqaa is always applied last*.
+
 Carded on 2026-11-27, evening: IOK Arabic, Ṣarf, the new *Mithal yaa'iy* and *Ajwaf* toggles (from the 11/10
 recording; the user struck it off the Todos), as srf-372–397. The notes misfile the yakhafna example under the ism
 al-mafʿūl, state "all majhool" and the alif rule's "or sakinah" too broadly, and break off in the ḥadhf line for the

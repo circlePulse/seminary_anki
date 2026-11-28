@@ -129,7 +129,7 @@ show = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s)).strip()
 cards = lambda c: (len(set(re.findall(r"\{\{c(\d+)::", c["text"]))) if c["type"] == "cloze"
                    else 2 if c["type"] == "bidir" else 1)
 L = ["# Draft — Tasheel's review of the ism, and the ajwaf's last line (2026-11-28)", "",
-     "Status: **awaiting approval.** Nothing is built yet.", "",
+     "Status: **approved by the user and built on 2026-11-28.**", "",
      f"**{len(NEW)} notes, {sum(cards(c) for *_, c, _ in NEW)} review cards.** Cards marked *(mine)* go beyond your "
      "notes; the big-picture ones link this review to earlier sections.", ""]
 L += open("drafts/review_2026-11-28_notes.md").read().rstrip("\n").split("\n") + [""]

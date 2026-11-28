@@ -1,6 +1,6 @@
 {
  "_comment": "APPEND-ONLY. An id here must never change or disappear. It is the only link between a regenerated deck and notes that already carry review history in Anki.",
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "decks": {
   "arbaeen": {
    "course": "HDT-201",
@@ -1146,7 +1146,7 @@
   "nahw2": {
    "course": "ARB-201",
    "topic": "tasheel",
-   "count": 347,
+   "count": 375,
    "ids": [
     "nhw-001",
     "nhw-002",
@@ -1494,7 +1494,35 @@
     "nhw-344",
     "nhw-345",
     "nhw-346",
-    "nhw-347"
+    "nhw-347",
+    "nhw-348",
+    "nhw-349",
+    "nhw-350",
+    "nhw-351",
+    "nhw-352",
+    "nhw-353",
+    "nhw-354",
+    "nhw-355",
+    "nhw-356",
+    "nhw-357",
+    "nhw-358",
+    "nhw-359",
+    "nhw-360",
+    "nhw-361",
+    "nhw-362",
+    "nhw-363",
+    "nhw-364",
+    "nhw-365",
+    "nhw-366",
+    "nhw-367",
+    "nhw-368",
+    "nhw-369",
+    "nhw-370",
+    "nhw-371",
+    "nhw-372",
+    "nhw-373",
+    "nhw-374",
+    "nhw-375"
    ],
    "fp": {
     "nhw-001": "0beceffed699",
@@ -1843,7 +1871,35 @@
     "nhw-344": "1ee3f4c2539e",
     "nhw-345": "2bbbd56c52e7",
     "nhw-346": "63c4c3cae385",
-    "nhw-347": "e81b3d4c3fc4"
+    "nhw-347": "e81b3d4c3fc4",
+    "nhw-348": "ab76aac6b720",
+    "nhw-349": "a2abadc4e13f",
+    "nhw-350": "631ce9e47e99",
+    "nhw-351": "2d7353745f32",
+    "nhw-352": "1f551dea55c8",
+    "nhw-353": "a0cd8bb93d55",
+    "nhw-354": "3e59664affde",
+    "nhw-355": "be4bf74f7620",
+    "nhw-356": "5b5e4d1727a9",
+    "nhw-357": "4476293f9fd5",
+    "nhw-358": "d6ea90e5721d",
+    "nhw-359": "53a96290d702",
+    "nhw-360": "69b5ca094979",
+    "nhw-361": "5f366a4eadda",
+    "nhw-362": "82230aa4ddb2",
+    "nhw-363": "d5bda40f5f24",
+    "nhw-364": "94c5d1eb5d7b",
+    "nhw-365": "117e111258f7",
+    "nhw-366": "7d711e1f8691",
+    "nhw-367": "56ff3552747c",
+    "nhw-368": "fec60a7cda48",
+    "nhw-369": "5a2fe8870c2b",
+    "nhw-370": "f515cef45c9f",
+    "nhw-371": "a5ed122e0553",
+    "nhw-372": "59829c7e5702",
+    "nhw-373": "ae21c96d2736",
+    "nhw-374": "bd6bb62ce15f",
+    "nhw-375": "f3b501e4945a"
    }
   },
   "pyth": {
@@ -3440,7 +3496,7 @@
   "sarf2": {
    "course": "ARB-201",
    "topic": "sarf",
-   "count": 397,
+   "count": 398,
    "ids": [
     "srf-001",
     "srf-002",
@@ -3838,7 +3894,8 @@
     "srf-394",
     "srf-395",
     "srf-396",
-    "srf-397"
+    "srf-397",
+    "srf-398"
    ],
    "fp": {
     "srf-001": "3db6a34a3eb7",
@@ -4237,7 +4294,8 @@
     "srf-394": "afd10dccf727",
     "srf-395": "9b5162ae39d0",
     "srf-396": "b15fe91f6b0e",
-    "srf-397": "be81f5c8d5fc"
+    "srf-397": "be81f5c8d5fc",
+    "srf-398": "6ad9ae5bf488"
    }
   },
   "vocab": {

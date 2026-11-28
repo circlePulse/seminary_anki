@@ -1,6 +1,6 @@
 # Draft — Tasheel's review of the ism, and the ajwaf's last line (2026-11-28)
 
-Status: **awaiting approval.** Nothing is built yet.
+Status: **approved by the user and built on 2026-11-28.**
 
 **29 notes, 55 review cards.** Cards marked *(mine)* go beyond your notes; the big-picture ones link this review to earlier sections.
 
