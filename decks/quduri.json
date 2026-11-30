@@ -3,7 +3,7 @@
  "topic": "quduri",
  "session": "sep09",
  "source": "Qudūrī — Intro to Qudūrī, class notes 2026-09-09",
- "expected_count": 487,
+ "expected_count": 488,
  "cards": [
   {
    "type": "basic",
@@ -6749,6 +6749,19 @@
    ],
    "science": "Qudūrī › Big picture",
    "id": "qud-487"
+  },
+  {
+   "type": "basic",
+   "front": "Someone praying alone may recite aloud. Who, it is said, prays along with him?",
+   "back": "The angels, and possibly jinn",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "qiraah"
+   ],
+   "id": "qud-488"
   }
  ]
 }
