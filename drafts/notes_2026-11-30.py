@@ -126,17 +126,6 @@ R("half-a-date", "In the ḥadīth of half a date, what will each person see aro
 R("half-a-date", "Which ḥadīth shows that even a kind word can shield you from the Fire?", "Half a date",
   extra=("reverse",))
 
-# the chapter's map (rule 6), after the chapter's own cards
-add("riyad", "riyad-ov", cloze("<div>The many pathways of good: its ḥadīth, by the kind of good each shows</div>" + table(
-    ["the good", "ḥadīth"],
-    ["keeping up the prayers", k(1, "praying Fajr and ʿAṣr")],
-    ["any good at all", k(2, "every good deed is a ṣadaqah")],
-    ["one's livelihood", k(3, "planting a tree")],
-    ["walking to the masjid", k(4, "Banū Salimah's move; the man far from the masjid")],
-    ["lending", k(5, "the forty deeds")],
-    ["giving, however little", k(6, "half a date")])),
-    ["riyad", "riyad-overview", RCH], science="Riyāḍ al-Ṣāliḥīn › Big picture")
-
 # ================================================================ vocab, the chapter's list
 VSRC = "Vocabulary list supplied 2026-11-30"
 
@@ -395,11 +384,6 @@ def edit(deck, cid, field, old, new, why):
     EDITS.append((deck, cid, field, old, new, why))
 
 
-edit("riyad", "riyad-049", "text", "</table>",
-     f"<tr>{TH}<i>chapters 8 to 12</i></th>{TD}<i>none memorised</i></td></tr>"
-     f"<tr>{TH}{k(8, 'the many pathways of good (kathrat ṭuruq al-khayr)')}</th>{TD}none; its seven ḥadīth have "
-     "their own map</td></tr></table>",
-     "a row for the new chapter (c8), after a row marking the chapters with no notes")
 edit("arbaeen_ahadith", "arbh-403", "text", "</table>",
      f"<tr>{TH}13</th>{TD}Anas ibn Mālik</td>{TD}{k(3, 'loving for your brother what you love for yourself')}</td></tr>"
      "</table>", "row 13 (c3)")
@@ -436,6 +420,8 @@ for name, d in D_.items():
             n += 1
             card["id"] = f"{pfx}-{n:03d}"
             d["cards"].append(card)
+    if name == "riyad":   # the user, 2026-11-30: get rid of the chapters map. Its id stays burned: ids are
+        d["cards"] = [c for c in d["cards"] if c["id"] != "riyad-049"]   # assigned above, before it goes
     d["expected_count"] = len(d["cards"])
     out = json.dumps(d, ensure_ascii=False, indent=1) + "\n"
     if W:

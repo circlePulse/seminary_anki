@@ -7410,7 +7410,370 @@
     "vocab-overview"
    ],
    "id": "voc-520"
+  },
+  {
+   "type": "bidir",
+   "term": "كَفَّرَ",
+   "meaning": "to expiate, to wipe out (a sin); also, to declare someone a disbeliever",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-521"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">كَفَّرَ — {{c1::يُكَفِّرُ}} — {{c2::كَفِّرْ}} — {{c3::تَكْفِير}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-522"
+  },
+  {
+   "type": "bidir",
+   "term": "اِقْتِصَار",
+   "meaning": "restricting oneself (to something)",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "masdar",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-523"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">اِقْتَصَرَ — {{c1::يَقْتَصِرُ}} — {{c2::اِقْتَصِرْ}} — {{c3::اِقْتِصَار}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-524"
+  },
+  {
+   "type": "bidir",
+   "term": "غَرَسَ",
+   "meaning": "to plant (a tree)",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-525"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">غَرَسَ — {{c1::يَغْرِسُ}} — {{c2::اِغْرِسْ}} — {{c3::غَرْس}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-526"
+  },
+  {
+   "type": "bidir",
+   "term": "غَرْس",
+   "meaning": "a planted tree, a sapling",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-527"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">{{c2::غَرْس}} (مُفْرَد) — {{c1::أَغْرَاس}} (جَمْع)</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-528"
+  },
+  {
+   "type": "bidir",
+   "term": "رَزَأَ",
+   "meaning": "to take something from, to diminish (what someone has)",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-529"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">رَزَأَ — {{c1::يَرْزَأُ}} — {{c2::اِرْزَأْ}} — {{c3::رُزْء}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-530"
+  },
+  {
+   "type": "bidir",
+   "term": "أَتْلَفَ",
+   "meaning": "to destroy, to ruin",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-531"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">أَتْلَفَ — {{c1::يُتْلِفُ}} — {{c2::أَتْلِفْ}} — {{c3::إِتْلَاف}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-532"
+  },
+  {
+   "type": "bidir",
+   "term": "مُخْتَصّ بِـ",
+   "meaning": "exclusive to, belonging to (one group) alone",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-533"
+  },
+  {
+   "type": "bidir",
+   "term": "اِنْتَقَلَ",
+   "meaning": "to move (from one place to another), to relocate",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-534"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">اِنْتَقَلَ — {{c1::يَنْتَقِلُ}} — {{c2::اِنْتَقِلْ}} — {{c3::اِنْتِقَال}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-535"
+  },
+  {
+   "type": "bidir",
+   "term": "الظَّلْمَاء",
+   "meaning": "pitch darkness; a dark night",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-536"
+  },
+  {
+   "type": "bidir",
+   "term": "الرَّمْضَاء",
+   "meaning": "the scorching heat of sun-baked ground",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-537"
+  },
+  {
+   "type": "bidir",
+   "term": "خُطْوَة",
+   "meaning": "a step, a footstep",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-538"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">{{c2::خُطْوَة}} (مُفْرَد) — {{c1::خُطًا، خُطُوَات}} (جَمْع)</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-539"
+  },
+  {
+   "type": "bidir",
+   "term": "مَنِيحَة",
+   "meaning": "an animal lent for its milk, then given back",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-540"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">{{c2::مَنِيحَة}} (مُفْرَد) — {{c1::مَنَائِح}} (جَمْع)</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-541"
+  },
+  {
+   "type": "bidir",
+   "term": "عَنْز",
+   "meaning": "a she-goat",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-542"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">{{c2::عَنْز}} (مُفْرَد) — {{c1::أَعْنُز، عِنَاز}} (جَمْع)</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-543"
+  },
+  {
+   "type": "bidir",
+   "term": "تَمْلِيك",
+   "meaning": "making someone the owner (of something), granting ownership",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "isms",
+    "masdar",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-544"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">مَلَّكَ — {{c1::يُمَلِّكُ}} — {{c2::مَلِّكْ}} — {{c3::تَمْلِيك}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-turuq-al-khayr"
+   ],
+   "source": "Vocabulary list supplied 2026-11-30",
+   "id": "voc-545"
   }
  ],
- "expected_count": 520
+ "expected_count": 545
 }

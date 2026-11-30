@@ -3,7 +3,7 @@
  "topic": "arbaeen-ahadith",
  "session": "sep16",
  "source": "Arbaʿīn Ḥadīth 1 — class notes to 2026-09-16",
- "expected_count": 405,
+ "expected_count": 433,
  "cards": [
   {
    "type": "basic",
@@ -5606,7 +5606,7 @@
   },
   {
    "type": "cloze",
-   "text": "<div>The Arbaʿīn, 11 onward:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">narrator</th><th style=\"padding: 6px 8px\">on</th></tr><tr><th style=\"padding: 6px 8px\">11</th><td style=\"padding: 6px 8px\">al-Ḥasan ibn ʿAlī</td><td style=\"padding: 6px 8px\">{{c1::leave what makes you doubt for what doesn't}}</td></tr><tr><th style=\"padding: 6px 8px\">12</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c2::leaving what doesn't concern you}}</td></tr></table>",
+   "text": "<div>The Arbaʿīn, 11 onward:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">narrator</th><th style=\"padding: 6px 8px\">on</th></tr><tr><th style=\"padding: 6px 8px\">11</th><td style=\"padding: 6px 8px\">al-Ḥasan ibn ʿAlī</td><td style=\"padding: 6px 8px\">{{c1::leave what makes you doubt for what doesn't}}</td></tr><tr><th style=\"padding: 6px 8px\">12</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c2::leaving what doesn't concern you}}</td></tr><tr><th style=\"padding: 6px 8px\">13</th><td style=\"padding: 6px 8px\">Anas ibn Mālik</td><td style=\"padding: 6px 8px\">{{c3::loving for your brother what you love for yourself}}</td></tr></table>",
    "extra": "",
    "tier": 1,
    "session": "bigpic-nov27",
@@ -5642,6 +5642,405 @@
     "arbaeen-overview"
    ],
    "id": "arbh-405"
+  },
+  {
+   "type": "basic",
+   "front": "Who narrates Arbaʿīn 13, on loving for your brother what you love for yourself?",
+   "back": "Anas ibn Mālik RA",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-406"
+  },
+  {
+   "type": "basic",
+   "front": "What was Anas ibn Mālik RA's kunyah?",
+   "back": "Abū Ḥamzah",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-407"
+  },
+  {
+   "type": "basic",
+   "front": "Between what ages did Anas ibn Mālik RA serve the Prophet ﷺ?",
+   "back": "From 10 to 20",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-408"
+  },
+  {
+   "type": "basic",
+   "front": "What title did Anas ibn Mālik RA earn by serving the Prophet ﷺ?",
+   "back": "<bdi>خَادِمُ رَسُولِ اللهِ ﷺ</bdi>, the servant of the Messenger of Allah",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-409"
+  },
+  {
+   "type": "basic",
+   "front": "Who was Anas ibn Mālik RA's mother?",
+   "back": "Umm Sulaym RA, a famous female Companion",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-410"
+  },
+  {
+   "type": "basic",
+   "front": "How did Anas RA come to serve the Prophet ﷺ?",
+   "back": "When the Prophet ﷺ arrived after the hijrah and people brought him gifts, Umm Sulaym offered her son as his helper. He became part of the Prophet's ﷺ household",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-411"
+  },
+  {
+   "type": "cloze",
+   "text": "The Prophet ﷺ prayed that Allah increase Anas RA's {{c1::wealth and children}}, give him {{c2::a long life}}, bless him, and {{c3::enter him into Paradise}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-412"
+  },
+  {
+   "type": "basic",
+   "front": "How was the Prophet's ﷺ duʿāʾ for Anas RA answered in this world?",
+   "back": "He became very wealthy and lived a long, blessed life, with over a hundred children, grandchildren and great-grandchildren before he died",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-413"
+  },
+  {
+   "type": "basic",
+   "front": "In what year did Anas ibn Mālik RA die?",
+   "back": "93 AH",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-414"
+  },
+  {
+   "type": "basic",
+   "front": "Where did Anas ibn Mālik RA die?",
+   "back": "In Basra",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-415"
+  },
+  {
+   "type": "basic",
+   "front": "How many aḥādīth did Anas ibn Mālik RA narrate?",
+   "back": "2,286",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-416"
+  },
+  {
+   "type": "basic",
+   "front": "What do Anas RA's narrations tell us much of?",
+   "back": "The Prophet's ﷺ private life and habits, his travels, and above all his character",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "narrator",
+    "anas"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-417"
+  },
+  {
+   "type": "basic",
+   "front": "What does the Prophet ﷺ say in Arbaʿīn 13?",
+   "back": "“None of you truly believes until he loves for his brother what he loves for himself.”",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "text"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-418"
+  },
+  {
+   "type": "cloze",
+   "text": "Arbaʿīn 13:<div class=\"arabic\">{{c1::لَا يُؤْمِنُ أَحَدُكُمْ}} {{c2::حَتَّى يُحِبَّ لِأَخِيهِ}} {{c3::مَا يُحِبُّ لِنَفْسِهِ}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "matn"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-419"
+  },
+  {
+   "type": "basic",
+   "front": "Recite Arbaʿīn 13 in Arabic.",
+   "back": "<div class=\"arabic\">لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ</div>",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "matn",
+    "recite"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-420"
+  },
+  {
+   "type": "basic",
+   "front": "What relationship does Arbaʿīn 13 describe?",
+   "back": "The one meant to exist between Muslims: each wants for the other what he wants for himself",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-421"
+  },
+  {
+   "type": "basic",
+   "front": "In Arbaʿīn 13, what does “none of you truly believes” deny?",
+   "back": "The completeness of one's faith, not faith itself",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-422"
+  },
+  {
+   "type": "basic",
+   "front": "What kind of person does Arbaʿīn 13 ask you to be?",
+   "back": "Selfless: wanting for others what you want for yourself, without envy or ill will",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-423"
+  },
+  {
+   "type": "basic",
+   "front": "Whom did al-Nawawī say Arbaʿīn 13 also covers, and how?",
+   "back": "Non-Muslims: you should love for them to be guided to Islam",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-424"
+  },
+  {
+   "type": "basic",
+   "front": "What does the angel say when a Muslim makes duʿāʾ for another in his absence?",
+   "back": "Āmīn, and “the same for you”",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-425"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ say envy does to good deeds?",
+   "back": "It eats them away, as fire eats wood",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "envy"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-426"
+  },
+  {
+   "type": "basic",
+   "front": "Why do scholars count envy among the very first sins?",
+   "back": "It was the first cause of disobedience to Allah: it's why Shayṭān refused to prostrate to Ādam",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "envy"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-427"
+  },
+  {
+   "type": "basic",
+   "front": "What is one way to treat envy, from Arbaʿīn 13?",
+   "back": "Act on the ḥadīth: want for others what you want for yourself",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "envy"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-428"
+  },
+  {
+   "type": "basic",
+   "front": "How do unity and mutual love come about, according to the notes on Arbaʿīn 13?",
+   "back": "By following the Qurʾān and the Sunnah, this ḥadīth included: for example, not constantly nitpicking and bashing others, in person or online",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-429"
+  },
+  {
+   "type": "basic",
+   "front": "What kind of competition does Arbaʿīn 13 rule out?",
+   "back": "Unhealthy competition in worldly things",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-430"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>إِيثَار</bdi> (īthār)",
+   "back": "putting others' needs before your own: selflessness, an expression of one's īmān",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "ithar",
+    "terminology"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-431"
+  },
+  {
+   "type": "basic",
+   "front": "What is īthār born from?",
+   "back": "Mercy, empathy and generosity",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "ithar"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-432"
+  },
+  {
+   "type": "basic",
+   "front": "Why does a Muslim practise īthār?",
+   "back": "To earn Allah's reward and pleasure, and to act on the natural feelings Allah placed in us",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "arbaeen",
+    "h13",
+    "ithar"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
+   "id": "arbh-433"
   }
  ]
 }

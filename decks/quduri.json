@@ -3,7 +3,7 @@
  "topic": "quduri",
  "session": "sep09",
  "source": "Qudūrī — Intro to Qudūrī, class notes 2026-09-09",
- "expected_count": 437,
+ "expected_count": 487,
  "cards": [
   {
    "type": "basic",
@@ -4868,7 +4868,7 @@
    "tier": 1,
    "id": "qud-354",
    "front": "When does the ʿAṣr time end?",
-   "back": "At sunset, just before the whole disk disappears below the horizon",
+   "back": "At sunset, just before the whole disk disappears below the horizon, as people see it where they are: a valley and a mountain differ",
    "tags": [
     "quduri",
     "salah",
@@ -4882,7 +4882,7 @@
    "tier": 1,
    "id": "qud-355",
    "front": "When does the Maghrib time end, and how do Abū Ḥanīfah and the majority differ?",
-   "back": "When the twilight disappears: the white twilight, for Abū Ḥanīfah; the red, for the majority and the Ṣāḥibān. It goes by what people see where they are, so a valley and a mountain differ.",
+   "back": "When the twilight disappears: the white twilight, for Abū Ḥanīfah; the red, for the majority and the Ṣāḥibān.",
    "tags": [
     "quduri",
     "salah",
@@ -5754,7 +5754,7 @@
    "source": "Mukhtaṣar al-Qudūrī — Kitāb al-Ṣalāh: qiblah, arkān, description — class notes 2026-11-18",
    "type": "basic",
    "front": "What can stand in for three short verses after al-Fātiḥah?",
-   "back": "One long verse of the same length"
+   "back": "One long verse of the same length, or two verses as long together"
   },
   {
    "id": "qud-415",
@@ -6040,7 +6040,7 @@
   },
   {
    "type": "cloze",
-   "text": "<div>The acts of prayer, by level:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">for example</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::shurūṭ}}</th><td style=\"padding: 6px 8px\">covering the ʿawrah; facing the qiblah; the time having entered</td></tr><tr><th style=\"padding: 6px 8px\">{{c2::arkān}}</th><td style=\"padding: 6px 8px\">standing; bowing; the final sitting</td></tr><tr><th style=\"padding: 6px 8px\">{{c3::wājib}}</th><td style=\"padding: 6px 8px\">reciting al-Fātiḥah; standing up straight after rukūʿ</td></tr><tr><th style=\"padding: 6px 8px\">{{c4::sunnah}}</th><td style=\"padding: 6px 8px\">raising the hands at the opening takbīr; the thanāʾ; saying āmīn</td></tr></table>",
+   "text": "<div>The acts of prayer, by level:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">for example</th><th style=\"padding: 6px 8px\">if one is missed</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::shurūṭ}}</th><td style=\"padding: 6px 8px\">covering the ʿawrah; facing the qiblah; the time having entered</td><td rowspan=\"2\" style=\"padding: 6px 8px\">{{c5::the prayer is invalid}}</td></tr><tr><th style=\"padding: 6px 8px\">{{c2::arkān}}</th><td style=\"padding: 6px 8px\">standing; bowing; the final sitting</td></tr><tr><th style=\"padding: 6px 8px\">{{c3::wājib}}</th><td style=\"padding: 6px 8px\">reciting al-Fātiḥah; standing up straight after rukūʿ</td><td style=\"padding: 6px 8px\">{{c6::sujūd al-sahw makes it up}}</td></tr><tr><th style=\"padding: 6px 8px\">{{c4::sunnah}}</th><td style=\"padding: 6px 8px\">raising the hands at the opening takbīr; the thanāʾ; saying āmīn</td><td style=\"padding: 6px 8px\">no sajdah is needed</td></tr></table>",
    "extra": "",
    "tier": 1,
    "session": "bigpic-nov27",
@@ -6076,6 +6076,679 @@
     "quduri-overview"
    ],
    "id": "qud-437"
+  },
+  {
+   "type": "basic",
+   "front": "What does missing a rukn or a sharṭ do to the prayer?",
+   "back": "Makes it invalid",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sahw"
+   ],
+   "id": "qud-438"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>سُجُود السَّهْو</bdi> (sujūd al-sahw)",
+   "meaning": "the prostration of forgetfulness: two sajdahs that make up for a wājib missed in the prayer",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sahw",
+    "terms"
+   ],
+   "id": "qud-439"
+  },
+  {
+   "type": "basic",
+   "front": "How is sujūd al-sahw done?",
+   "back": "The tashahhud and a salām; then two sajdahs; then the tashahhud again",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sahw"
+   ],
+   "id": "qud-440"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The six arkān of prayer, in al-Qudūrī's Arabic:</div><div class=\"arabic\">{{c1::التَّحْرِيمَةُ}}، وَ{{c2::القِيَامُ}}، وَ{{c3::القِرَاءَةُ}}، وَ{{c4::الرُّكُوعُ}}، وَ{{c5::السُّجُودُ}}، وَ{{c6::القَعْدَةُ الأَخِيرَةُ مِقْدَارَ التَّشَهُّدِ}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "arkan",
+    "enumeration"
+   ],
+   "id": "qud-441"
+  },
+  {
+   "type": "basic",
+   "front": "What is left out of the second rakʿah that was said in the first?",
+   "back": "The thanāʾ and the taʿawwudh",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-442"
+  },
+  {
+   "type": "basic",
+   "front": "In the five daily prayers, when do the Ḥanafīs raise the hands?",
+   "back": "Only at the opening takbīr",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-443"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>القَعْدَة الأُولَى</bdi> (al-qaʿdah al-ūlā)",
+   "meaning": "the first sitting, after the second rakʿah's two sajdahs",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah",
+    "terms"
+   ],
+   "id": "qud-444"
+  },
+  {
+   "type": "basic",
+   "front": "How do the two sittings of the prayer differ in ruling?",
+   "back": "The first sitting is wājib; the final one is a rukn",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-445"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>الافْتِرَاش</bdi> (iftirāsh)",
+   "meaning": "sitting on the left foot, laid flat, with the right foot upright and its toes toward the qiblah",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah",
+    "terms"
+   ],
+   "id": "qud-446"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>التَّوَرُّك</bdi> (tawarruk)",
+   "meaning": "sitting with one's bottom on the ground and both feet out to the right",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah",
+    "terms"
+   ],
+   "id": "qud-447"
+  },
+  {
+   "type": "basic",
+   "front": "For the Ḥanafīs, what is the sunnah way of sitting in prayer for each sex?",
+   "back": "Iftirāsh for men; tawarruk for women",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-448"
+  },
+  {
+   "type": "basic",
+   "front": "Where do the hands rest in the sittings?",
+   "back": "On the thighs, fingers spread, so that the fingertips reach the tops of the kneecaps",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-449"
+  },
+  {
+   "type": "basic",
+   "front": "Whose tashahhud do the Ḥanafīs recite?",
+   "back": "Ibn Masʿūd's",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-450"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The tashahhud of Ibn Masʿūd:</div><div class=\"arabic\">{{c1::التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ}}، {{c2::السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ}}، {{c3::السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ}}، {{c4::أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ}}، {{c5::وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "tashahhud"
+   ],
+   "id": "qud-451"
+  },
+  {
+   "type": "basic",
+   "front": "Recite the tashahhud of Ibn Masʿūd.",
+   "back": "<div class=\"arabic\">التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ</div>",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "tashahhud",
+    "recite"
+   ],
+   "id": "qud-452"
+  },
+  {
+   "type": "basic",
+   "front": "How far does one recite in the first sitting?",
+   "back": "The tashahhud, to the end of the shahādah, and no further",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "tashahhud"
+   ],
+   "id": "qud-453"
+  },
+  {
+   "type": "basic",
+   "front": "The final sitting must last as long as the tashahhud, and that is a rukn. What is the ruling on reciting the tashahhud itself?",
+   "back": "Wājib, in either sitting",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "tashahhud"
+   ],
+   "id": "qud-454"
+  },
+  {
+   "type": "cloze",
+   "text": "In the last two rakʿahs: best, {{c1::al-Fātiḥah alone}}; less, {{c2::subḥān Allāh three times}}; least, {{c3::silence for as long as that takes}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-455"
+  },
+  {
+   "type": "basic",
+   "front": "Al-Fātiḥah is wājib in the first two rakʿahs. What is it in the last two?",
+   "back": "Sunnah",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-456"
+  },
+  {
+   "type": "cloze",
+   "text": "In the final sitting: {{c1::the tashahhud}}, wājib; {{c2::the ṣalāh on the Prophet ﷺ}}, sunnah; {{c3::a duʿāʾ}}, sunnah; and then {{c4::the salām, to the right and then the left}}, wājib.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-457"
+  },
+  {
+   "type": "basic",
+   "front": "In the duʿāʾ of the final sitting, what may one ask for, and in what words?",
+   "back": "What only Allah can give, such as salvation, mercy and forgiveness; in words like the Qurʾān's, or the duʿāʾs that have come down to us",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-458"
+  },
+  {
+   "type": "basic",
+   "front": "What duʿāʾ may not be made in the prayer, and where can it be made instead?",
+   "back": "Any that sounds like people's ordinary speech; it can be made after the prayer",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-459"
+  },
+  {
+   "type": "basic",
+   "front": "What are the words of the salām that ends the prayer?",
+   "back": "<div class=\"arabic\">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ</div>",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "sifat-salah"
+   ],
+   "id": "qud-460"
+  },
+  {
+   "type": "cloze",
+   "text": "When leading, the imam recites aloud in {{c1::Fajr}} and in {{c2::the first two rakʿahs of Maghrib and ʿIshāʾ}}, and quietly in {{c3::the rest, including all of Ẓuhr and ʿAṣr}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "qiraah"
+   ],
+   "id": "qud-461"
+  },
+  {
+   "type": "basic",
+   "front": "How does someone praying alone recite in Fajr, Maghrib and ʿIshāʾ?",
+   "back": "As he chooses, aloud or quietly; aloud is better",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "qiraah"
+   ],
+   "id": "qud-462"
+  },
+  {
+   "type": "basic",
+   "front": "What makes quiet recitation count as recitation?",
+   "back": "Moving the lips and tongue: going over the words in one's mind isn't recitation",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "qiraah"
+   ],
+   "id": "qud-463"
+  },
+  {
+   "type": "basic",
+   "front": "What is the least recitation that fulfils the rukn, for Abū Ḥanīfah, and what do the Ṣāḥibān say?",
+   "back": "Any part of the Qurʾān that counts as Qurʾān, a complete expression. The Ṣāḥibān: three short verses or one long one",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "qiraah",
+    "ikhtilaf"
+   ],
+   "id": "qud-464"
+  },
+  {
+   "type": "basic",
+   "front": "What does al-Qudūrī say about set recitations for particular prayers?",
+   "back": "None is required for any prayer; and it is disliked to keep to one sūrah for a prayer and recite only that",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "qiraah"
+   ],
+   "id": "qud-465"
+  },
+  {
+   "type": "basic",
+   "front": "For the Ḥanafīs, what does a follower do while the imam recites?",
+   "back": "He doesn't recite with tongue and lips, whether the prayer is loud or quiet; he may only go over it in his mind",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "qiraah",
+    "jamaah"
+   ],
+   "id": "qud-466"
+  },
+  {
+   "type": "basic",
+   "front": "For the Ḥanafīs, what is the ruling on a follower reciting behind the imam?",
+   "back": "Makrūh taḥrīman",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "qiraah",
+    "jamaah"
+   ],
+   "id": "qud-467"
+  },
+  {
+   "type": "basic",
+   "front": "Which verse do the Ḥanafīs say was revealed about the prayer, so that the follower doesn't recite?",
+   "back": "<div class=\"arabic\">وَإِذَا قُرِئَ القُرْآنُ فَاسْتَمِعُوا لَهُ وَأَنْصِتُوا لَعَلَّكُمْ تُرْحَمُونَ</div>“When the Qurʾān is recited, listen to it and be silent, so that you may be shown mercy” (al-Aʿrāf 204)",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "qiraah",
+    "jamaah"
+   ],
+   "id": "qud-468"
+  },
+  {
+   "type": "basic",
+   "front": "What is the Ḥanafī ruling on witr?",
+   "back": "Wājib",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "witr"
+   ],
+   "id": "qud-469"
+  },
+  {
+   "type": "basic",
+   "front": "What is the ruling on the qunūt in witr, for the Ḥanafīs?",
+   "back": "Wājib",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "witr"
+   ],
+   "id": "qud-470"
+  },
+  {
+   "type": "basic",
+   "front": "What is recited in each rakʿah of witr?",
+   "back": "Al-Fātiḥah and another sūrah, in every rakʿah",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "witr"
+   ],
+   "id": "qud-471"
+  },
+  {
+   "type": "cloze",
+   "text": "In witr, the Prophet ﷺ would recite {{c1::al-Aʿlā}}, then {{c2::al-Kāfirūn}}, then {{c3::al-Ikhlāṣ}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "witr"
+   ],
+   "id": "qud-472"
+  },
+  {
+   "type": "basic",
+   "front": "What comes just before the qunūt in witr?",
+   "back": "A takbīr, with the hands raised",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "witr"
+   ],
+   "id": "qud-473"
+  },
+  {
+   "type": "basic",
+   "front": "Outside witr, when may there be a qunūt, for the Ḥanafīs?",
+   "back": "Only at a time of crisis for the ummah: the imam may make it in Fajr, for a limited time, about a month",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "witr"
+   ],
+   "id": "qud-474"
+  },
+  {
+   "type": "basic",
+   "front": "What is the Ḥanafī ruling on praying in congregation, for men?",
+   "back": "Sunnah muʾakkadah, so stressed that it is almost wājib",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah"
+   ],
+   "id": "qud-475"
+  },
+  {
+   "type": "basic",
+   "front": "Why does the Prophet's ﷺ displeasure with those who missed the congregation carry so much weight?",
+   "back": "He was lenient and merciful by default, so when he showed displeasure, it was significant",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah"
+   ],
+   "id": "qud-476"
+  },
+  {
+   "type": "basic",
+   "front": "For whom do some schools, the Ḥanbalīs especially, make the congregation farḍ?",
+   "back": "Someone close enough to the masjid to hear the adhān",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "ikhtilaf"
+   ],
+   "id": "qud-477"
+  },
+  {
+   "type": "basic",
+   "front": "Who has first claim to lead the prayer?",
+   "back": "An appointed imam; and in your own home, you",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-478"
+  },
+  {
+   "type": "cloze",
+   "text": "With no appointed imam, the Ḥanafīs put forward {{c1::the most knowledgeable in fiqh}}; then {{c2::the best reciter}}; then {{c3::the most pious}}; then {{c4::the eldest}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-479"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>أَقْرَأ</bdi> (aqraʾ), in leading the prayer",
+   "meaning": "the best reciter, or the one who has memorised the most",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah",
+    "terms"
+   ],
+   "id": "qud-480"
+  },
+  {
+   "type": "cloze",
+   "text": "It is disliked for these to lead the prayer: {{c1::a slave}}, {{c2::a bedouin}}, {{c3::an open sinner}}, {{c4::a blind man}}, and {{c5::a child born of zinā}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-481"
+  },
+  {
+   "type": "basic",
+   "front": "Why is it disliked for a slave, a bedouin or a child born of zinā to lead the prayer?",
+   "back": "In that world they were unlikely to have had the chance to learn, so they most likely lacked knowledge; though there are many counter-examples",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-482"
+  },
+  {
+   "type": "basic",
+   "front": "Those whom it's disliked to have lead the prayer: when may they lead it after all?",
+   "back": "When one of them is the most knowledgeable or the best reciter, and is put forward",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-483"
+  },
+  {
+   "type": "basic",
+   "front": "What should the imam avoid with those he leads?",
+   "back": "Making the prayer long",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-484"
+  },
+  {
+   "type": "basic",
+   "front": "Someone joining another's prayer needs which two intentions?",
+   "back": "To pray that prayer, and to follow the imam",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah"
+   ],
+   "id": "qud-485"
+  },
+  {
+   "type": "basic",
+   "front": "Why does Abū Ḥanīfah's end of Maghrib come later than the majority's?",
+   "back": "After sunset the sky is red, then white; he waits for the white to go too, until all the light is gone",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "salah",
+    "times",
+    "ikhtilaf"
+   ],
+   "id": "qud-486"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Witr, Ḥanafī and Shāfiʿī:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">Ḥanafī</th><th style=\"padding: 6px 8px\">Shāfiʿī</th></tr><tr><th style=\"padding: 6px 8px\">ruling</th><td style=\"padding: 6px 8px\">{{c1::wājib}}</td><td style=\"padding: 6px 8px\">{{c2::sunnah}}</td></tr><tr><th style=\"padding: 6px 8px\">rakʿahs</th><td style=\"padding: 6px 8px\">{{c3::three, with one salām at the end}}</td><td style=\"padding: 6px 8px\">{{c4::split by a salām: two, then one}}</td></tr><tr><th style=\"padding: 6px 8px\">qunūt</th><td style=\"padding: 6px 8px\">{{c5::before rukūʿ in the third rakʿah, all year}}</td><td style=\"padding: 6px 8px\">{{c6::after rukūʿ, only in the second half of Ramaḍān}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "quduri",
+    "quduri-overview",
+    "salah",
+    "witr",
+    "ikhtilaf"
+   ],
+   "science": "Qudūrī › Big picture",
+   "id": "qud-487"
   }
  ]
 }

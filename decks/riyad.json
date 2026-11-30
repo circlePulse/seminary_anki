@@ -3,7 +3,7 @@
  "topic": "riyad-intro",
  "session": "sep08",
  "source": "Riyāḍ al-Ṣāliḥīn — class notes to 2026-09-08",
- "expected_count": 49,
+ "expected_count": 77,
  "cards": [
   {
    "type": "basic",
@@ -739,17 +739,418 @@
    "id": "riyad-048"
   },
   {
-   "type": "cloze",
-   "text": "<div>Riyāḍ al-Ṣāliḥīn so far: its chapters in order, and what you memorised from each</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">chapter</th><th style=\"padding: 6px 8px\">you memorised</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::sincerity (ikhlāṣ)}}</th><td style=\"padding: 6px 8px\">7, from Abū Hurayrah</td></tr><tr><th style=\"padding: 6px 8px\">{{c2::repentance (tawbah)}}</th><td style=\"padding: 6px 8px\">16, from Abū Mūsā al-Ashʿarī</td></tr><tr><th style=\"padding: 6px 8px\">{{c3::patience (ṣabr)}}</th><td style=\"padding: 6px 8px\">25, from Abū Mālik al-Ashʿarī<br>29, from Usāmah<br>37, from Abū Saʿīd and Abū Hurayrah</td></tr><tr><th style=\"padding: 6px 8px\">{{c4::truthfulness (ṣidq)}}</th><td style=\"padding: 6px 8px\">54, from Ibn Masʿūd</td></tr><tr><th style=\"padding: 6px 8px\">{{c5::vigilance (murāqabah)}}</th><td style=\"padding: 6px 8px\">61, from Abū Dharr and Muʿādh<br>62, from Ibn ʿAbbās</td></tr><tr><th style=\"padding: 6px 8px\">{{c6::taqwā}}</th><td style=\"padding: 6px 8px\">71, from Ibn Masʿūd</td></tr><tr><th style=\"padding: 6px 8px\">{{c7::certainty and reliance on Allah (yaqīn, tawakkul)}}</th><td style=\"padding: 6px 8px\">80, from al-Barāʾ ibn ʿĀzib<br>82, from Umm Salamah<br>83, on leaving the house</td></tr></table>",
-   "extra": "",
+   "type": "basic",
+   "front": "What does the ḥadīth of praying Fajr and ʿAṣr promise?",
+   "back": "Paradise, to whoever prays those two prayers",
    "tier": 1,
-   "session": "bigpic-nov27",
-   "science": "Riyāḍ al-Ṣāliḥīn › Big picture",
+   "session": "nov30",
    "tags": [
     "riyad",
-    "riyad-overview"
+    "riyad-turuq-al-khayr",
+    "fajr-asr"
    ],
-   "id": "riyad-049"
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-050"
+  },
+  {
+   "type": "basic",
+   "front": "Why does the ḥadīth of praying Fajr and ʿAṣr single out those two prayers?",
+   "back": "Fajr comes in the time of sleep, and ʿAṣr when people are busy finishing the day's work",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "fajr-asr"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-051"
+  },
+  {
+   "type": "basic",
+   "front": "What does keeping to Fajr and ʿAṣr, at those hard times, show about a person?",
+   "back": "That their soul is free of laziness and loves worship",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "fajr-asr"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-052"
+  },
+  {
+   "type": "basic",
+   "front": "The ḥadīth of praying Fajr and ʿAṣr names only two prayers. What does it assume about the rest?",
+   "back": "That the person prays them all. Someone who prays only those two shouldn't think the reward is his",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "fajr-asr"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-053"
+  },
+  {
+   "type": "basic",
+   "front": "In the ḥadīth “every good deed is a ṣadaqah”, what is a good deed (<bdi>مَعْرُوف</bdi>), as al-Rāghib defined it?",
+   "back": "Any action whose goodness is known by reason or by the Sharīʿah",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "good-deed"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-054"
+  },
+  {
+   "type": "basic",
+   "front": "What does the ḥadīth “every good deed is a ṣadaqah” show about what charity can be, and who can give it?",
+   "back": "It isn't limited to money and material things, or to the wealthy",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "good-deed"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-055"
+  },
+  {
+   "type": "basic",
+   "front": "How hard is the ṣadaqah of “every good deed is a ṣadaqah” to give?",
+   "back": "Not hard at all: anyone can give it, in most circumstances, without hardship",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "good-deed"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-056"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows that charity isn't limited to wealth, or to the wealthy?",
+   "back": "“Every good deed is a ṣadaqah”",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "good-deed",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-057"
+  },
+  {
+   "type": "basic",
+   "front": "In the ḥadīth of planting a tree, what becomes a ṣadaqah for the Muslim who planted it?",
+   "back": "Whatever is eaten from it, by people, animals or birds, and whatever is stolen from it, until the Day of Judgement",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "planting"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-058"
+  },
+  {
+   "type": "basic",
+   "front": "The ḥadīth of planting a tree leads scholars to ask what the purest, most virtuous livelihood is. What are the views, and which is correct?",
+   "back": "Trade, craftsmanship, or agriculture; agriculture is the correct view",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "planting",
+    "ikhtilaf"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-059"
+  },
+  {
+   "type": "basic",
+   "front": "In the ḥadīth of planting a tree, the planter is “a Muslim”. What do scholars take from that?",
+   "back": "Reward in the hereafter is for Muslims alone",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "planting"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-060"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows that you are rewarded even for what is stolen from you, or what an animal destroys?",
+   "back": "Planting a tree",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "planting",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-061"
+  },
+  {
+   "type": "basic",
+   "front": "What did Banū Salimah want to do, and what did the Prophet ﷺ tell them?",
+   "back": "To move closer to the masjid; he told them to stay in their homes, for their footsteps are recorded",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "banu-salimah"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-062"
+  },
+  {
+   "type": "basic",
+   "front": "In another narration of Banū Salimah's move, what does each step to the masjid do?",
+   "back": "Raises you a rank",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "banu-salimah"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-063"
+  },
+  {
+   "type": "basic",
+   "front": "What happens in the ḥadīth of the man far from the masjid?",
+   "back": "He never missed a prayer. Told to buy a donkey to ride in the dark and the heat, he said he wanted his walk to the masjid and back recorded; the Prophet ﷺ said Allah had granted him all of it",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "far-from-masjid"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-064"
+  },
+  {
+   "type": "basic",
+   "front": "What does the ḥadīth of the man far from the masjid show about the walk home?",
+   "back": "It is rewarded too, like the walk there",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "far-from-masjid"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-065"
+  },
+  {
+   "type": "basic",
+   "front": "The man far from the masjid was told to ride in the <bdi>رَمْضَاء</bdi>, the scorching heat. Why, some scholars say, is Ramaḍān called Ramaḍān?",
+   "back": "It burns away sins: it sets them ablaze",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "far-from-masjid"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-066"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows that the walk home from the masjid is rewarded, not only the walk there?",
+   "back": "The man far from the masjid",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "far-from-masjid",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-067"
+  },
+  {
+   "type": "basic",
+   "front": "Which two ḥadīth in the chapter on the many pathways of good show that every step to the masjid is recorded?",
+   "back": "Banū Salimah's move, and the man far from the masjid",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "banu-salimah",
+    "far-from-masjid",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-068"
+  },
+  {
+   "type": "basic",
+   "front": "In the ḥadīth of the forty deeds, which is the highest of them?",
+   "back": "Lending a she-goat for its milk",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "forty-deeds"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-069"
+  },
+  {
+   "type": "basic",
+   "front": "What does the ḥadīth of the forty deeds promise someone who does one of them?",
+   "back": "Paradise, if they do it hoping for its reward and believing in what was promised for it",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "forty-deeds"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-070"
+  },
+  {
+   "type": "basic",
+   "front": "Why didn't the Prophet ﷺ name the forty deeds, though he knew them?",
+   "back": "On purpose: people might have kept to those forty alone and left the other ways of good, which can't be counted",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "forty-deeds"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-071"
+  },
+  {
+   "type": "basic",
+   "front": "When you lend a she-goat for its milk, what do you make the borrower the owner of?",
+   "back": "Its benefit, not the goat itself, so it must be returned. Another ḥadīth says anything lent must be returned",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "forty-deeds"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-072"
+  },
+  {
+   "type": "basic",
+   "front": "What is a modern example of lending a she-goat for its milk, and what is the caveat?",
+   "back": "Lending a car for someone to drive to work; but there are levels, and not every giving is equal",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "forty-deeds"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-073"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows the Prophet ﷺ holding back a list on purpose, so people wouldn't limit the good they do?",
+   "back": "The forty deeds",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "forty-deeds",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-074"
+  },
+  {
+   "type": "basic",
+   "front": "What does the ḥadīth of half a date tell you to do?",
+   "back": "Shield yourself from the Fire, even by giving half a date in charity; and whoever can't, with a kind word",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "half-a-date"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-075"
+  },
+  {
+   "type": "basic",
+   "front": "In the ḥadīth of half a date, how will Allah speak to each person?",
+   "back": "Directly, with no interpreter between them",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "half-a-date"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-076"
+  },
+  {
+   "type": "basic",
+   "front": "In the ḥadīth of half a date, what will each person see around him?",
+   "back": "To his right and left, only the deeds he sent ahead; in front of him, only the Fire",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "half-a-date"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-077"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows that even a kind word can shield you from the Fire?",
+   "back": "Half a date",
+   "tier": 1,
+   "session": "nov30",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "half-a-date",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-078"
   }
  ]
 }
