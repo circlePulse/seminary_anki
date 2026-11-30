@@ -164,6 +164,11 @@ once, and both times was objecting to files that had no reason to exist.
 
 ## Pending
 
+- **Riyāḍ has its own card rules (the user, 2026-11-30):** "the general idea is not memorization of specific wording
+  or narrations. The idea is to remember the lessons and benefits, and the general idea of the different narrations."
+  So: one gist card per ḥadīth, no narrators, numbers or wording (except ḥadīth on the memorization Todos), a card per
+  lesson, reverse cards only for each ḥadīth's main lesson, and a map per chapter. The full list is in
+  `skill/references/riyad.md`, which `registry/courses.json` lists as a pack for HDT-202.
 - **Big-picture cards are standing notes, kept current (the user, 2026-11-27):** "I love the 'big picture' cards.
   These should be things that are also continuously updated and added to as I progress in the course." With every
   batch, extend the maps it touches (edit in place; new deletions take the next unused cloze number, existing ones

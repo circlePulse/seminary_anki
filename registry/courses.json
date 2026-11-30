@@ -16,7 +16,7 @@
                  "notion_id": "3cd737ec4b8a80b7839fe066e0ed33c9"},
   "HDT-202":    {"name": "Riyad al-Salihin", "institution": "IOK Seminary",
                  "decks": ["riyad"], "id_prefixes": ["riyad"],
-                 "packs": ["arabic", "shared-terms"],
+                 "packs": ["arabic", "shared-terms", "riyad"],
                  "notion": "IOK Seminary Dashboard > Year 2 Classes > Riyadh",
                  "notion_id": "3cd737ec4b8a80f5896fd2e0daaead1f"},
   "VOCAB":      {"name": "Arabic vocabulary", "institution": "IOK Seminary",
@@ -45,6 +45,7 @@
  "packs": {
   "arabic":       "skill/references/arabic.md",
   "shared-terms": "skill/references/shared-terms.md",
+  "riyad":        "skill/references/riyad.md",
   "cs":           "skill/references/domain-cs.md",
   "humanities":   "skill/references/domain-humanities.md"
  }
