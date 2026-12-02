@@ -15,7 +15,7 @@ Status: **draft, awaiting approval.**
 2. **"lammaha (alluding)":** I took this as لَمَّحَ إِلَى (to allude to), with the paradigm يُلَمِّحُ — لَمِّحْ — تَلْمِيح. If you meant أَلْمَحَ, tell me.
 3. **Al-Munbatta** is المُنْبَتّ, from the ḥadīth of the exhausted mount.
 4. **The waraʿ and tanaṭṭuʿ contrast card is mine.** It puts side by side two lines that your notes give separately.
-5. **"Killing someone is not the same as a video game"** is aimed at those who call everything ḥarām (your answer). It's carded that way.
+5. **"Killing someone is not the same as a video game"** is about lumping everything under one word, ḥarām: even a bad video game isn't ḥarām at the level of killing (your answer). It's carded that way.
 6. **No new vocab card for istiqāmah or qaṣd:** both are already in the deck (voc-381, voc-475).
 
 ## The many pathways of good, its last two items
@@ -45,7 +45,7 @@ Status: **draft, awaiting approval.**
 - **riyad-098**: المُتَنَطِّعُون (al-mutanaṭṭiʿūn) → those who go to extremes: who delve too deep, and impose strictness where it isn't warranted
 - **riyad-099** (cloze): Going to extremes today: [in purification, with baseless doubts and endless ghusl]; [redoing the intention in ṣalāh, always thinking it broken]; [making the permissible needlessly hard]; [rejecting easier scholarly views that are legitimate]; [refusing concessions, as in fasting against doctors’ advice]; and [worshipping to excess while neglecting family].
 - **riyad-100**: How can saying “ḥarām” too often harm children? → It cheapens the word, and can turn them against the religion later
-- **riyad-101**: Those who call everything ḥarām may condemn a video game for its killing. What is the answer? → Killing in a game is not the same as killing someone
+- **riyad-101**: What goes wrong when “ḥarām” is used for a video game as readily as for killing? → It puts them on one level, though even a bad video game is nowhere near as ḥarām as killing; the word loses its weight
 - **riyad-102**: What is wrong with seeing a nice home or car as against piety? → It treats a permissible worldly enjoyment as contrary to piety; only ostentation, greed and attachment are the problem
 - **riyad-103**: How far can rejecting legitimate easier views go? → Some won't even pray behind other Muslims
 - **riyad-104** (cloze): Three postures: [istiqāmah], uprightness and steadfastness; [waraʿ], a personal level of extra caution; [tanaṭṭuʿ], going to extremes.
