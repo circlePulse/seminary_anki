@@ -1,6 +1,6 @@
 # Draft — Riyāḍ: the end of the many pathways of good, and moderation in worship (2026-12-02)
 
-Status: **draft, awaiting approval.**
+Status: **approved by the user and built on 2026-12-02.**
 
 **40 notes, 54 review cards.** Cards marked *(mine)* go beyond your notes.
 

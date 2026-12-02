@@ -1,6 +1,6 @@
 {
  "_comment": "APPEND-ONLY. An id here must never change or disappear. It is the only link between a regenerated deck and notes that already carry review history in Anki.",
- "generated": "2026-11-30",
+ "generated": "2026-12-02",
  "decks": {
   "arbaeen": {
    "course": "HDT-201",
@@ -3547,7 +3547,7 @@
   "riyad": {
    "course": "HDT-202",
    "topic": "riyad-intro",
-   "count": 77,
+   "count": 114,
    "ids": [
     "riyad-001",
     "riyad-002",
@@ -3625,7 +3625,44 @@
     "riyad-075",
     "riyad-076",
     "riyad-077",
-    "riyad-078"
+    "riyad-078",
+    "riyad-079",
+    "riyad-080",
+    "riyad-081",
+    "riyad-082",
+    "riyad-083",
+    "riyad-084",
+    "riyad-085",
+    "riyad-086",
+    "riyad-087",
+    "riyad-088",
+    "riyad-089",
+    "riyad-090",
+    "riyad-091",
+    "riyad-092",
+    "riyad-093",
+    "riyad-094",
+    "riyad-095",
+    "riyad-096",
+    "riyad-097",
+    "riyad-098",
+    "riyad-099",
+    "riyad-100",
+    "riyad-101",
+    "riyad-102",
+    "riyad-103",
+    "riyad-104",
+    "riyad-105",
+    "riyad-106",
+    "riyad-107",
+    "riyad-108",
+    "riyad-109",
+    "riyad-110",
+    "riyad-111",
+    "riyad-112",
+    "riyad-113",
+    "riyad-114",
+    "riyad-115"
    ],
    "fp": {
     "riyad-001": "08e8142b3fa4",
@@ -3704,7 +3741,44 @@
     "riyad-075": "befb352aef7c",
     "riyad-076": "29f85339e869",
     "riyad-077": "138fb5d7beda",
-    "riyad-078": "638158dc5ec5"
+    "riyad-078": "638158dc5ec5",
+    "riyad-079": "2b9480b31c1c",
+    "riyad-080": "e0820416ecc6",
+    "riyad-081": "e8e80ef4ee0c",
+    "riyad-082": "575611ffd77c",
+    "riyad-083": "3350f962ffee",
+    "riyad-084": "7686be9a2c96",
+    "riyad-085": "0414c56c4cec",
+    "riyad-086": "5a266cb91fc1",
+    "riyad-087": "674b373ffbbb",
+    "riyad-088": "a1a58d7d23e0",
+    "riyad-089": "75227d977e6d",
+    "riyad-090": "9b786ed3b012",
+    "riyad-091": "6822ac3242fd",
+    "riyad-092": "9102dd75c97b",
+    "riyad-093": "cf3e46c2ec72",
+    "riyad-094": "4d7d72c87a05",
+    "riyad-095": "93ccf66d8552",
+    "riyad-096": "3d8eefb3ce5e",
+    "riyad-097": "c542bd169b12",
+    "riyad-098": "0ec24d86cbe1",
+    "riyad-099": "4ad4b248e43c",
+    "riyad-100": "926d31f9c9eb",
+    "riyad-101": "9e8d2d02a1e0",
+    "riyad-102": "3f45b14590e7",
+    "riyad-103": "fee5cf68fe71",
+    "riyad-104": "42ffe31f3afc",
+    "riyad-105": "e69846044962",
+    "riyad-106": "f43db1810e02",
+    "riyad-107": "24c8ef678523",
+    "riyad-108": "a1940f7ee8b2",
+    "riyad-109": "d6f5e2415e2e",
+    "riyad-110": "4476f61607aa",
+    "riyad-111": "5405c53b5926",
+    "riyad-112": "f040eb89ca91",
+    "riyad-113": "c6323f4ad654",
+    "riyad-114": "025dd758196d",
+    "riyad-115": "c1b17bef2ba0"
    }
   },
   "sarf2": {
@@ -4515,7 +4589,7 @@
   "vocab": {
    "course": "VOCAB",
    "topic": "verbs-01",
-   "count": 545,
+   "count": 548,
    "ids": [
     "voc-001",
     "voc-002",
@@ -5061,7 +5135,10 @@
     "voc-542",
     "voc-543",
     "voc-544",
-    "voc-545"
+    "voc-545",
+    "voc-546",
+    "voc-547",
+    "voc-548"
    ],
    "fp": {
     "voc-001": "4b725ff038f0",
@@ -5608,7 +5685,10 @@
     "voc-542": "49d03cc53e16",
     "voc-543": "ccaa4a9a3cf3",
     "voc-544": "edbdd0c9a931",
-    "voc-545": "bb01ac6a442b"
+    "voc-545": "bb01ac6a442b",
+    "voc-546": "ce0e3bd8baae",
+    "voc-547": "d205b0b587de",
+    "voc-548": "420705c1a951"
    }
   },
   "wrel": {

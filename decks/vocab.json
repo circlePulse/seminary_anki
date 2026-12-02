@@ -7773,7 +7773,50 @@
    ],
    "source": "Vocabulary list supplied 2026-11-30",
    "id": "voc-545"
+  },
+  {
+   "type": "bidir",
+   "term": "المُنْبَتّ",
+   "meaning": "one cut off on a journey, having exhausted his mount",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-02",
+   "id": "voc-546"
+  },
+  {
+   "type": "bidir",
+   "term": "لَمَّحَ إِلَى",
+   "meaning": "to allude to, to hint at",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-02",
+   "id": "voc-547"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">لَمَّحَ — {{c1::يُلَمِّحُ}} — {{c2::لَمِّحْ}} — {{c3::تَلْمِيح}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-02",
+   "id": "voc-548"
   }
  ],
- "expected_count": 545
+ "expected_count": 548
 }

@@ -3,7 +3,7 @@
  "topic": "riyad-intro",
  "session": "sep08",
  "source": "Riyāḍ al-Ṣāliḥīn — class notes to 2026-09-08",
- "expected_count": 77,
+ "expected_count": 114,
  "cards": [
   {
    "type": "basic",
@@ -1151,6 +1151,529 @@
    ],
    "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
    "id": "riyad-078"
+  },
+  {
+   "type": "basic",
+   "front": "When is it sunnah not to say al-ḥamdu lillāh aloud after eating, and why?",
+   "back": "When those around you are still eating: so you don't discourage them from eating",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "praising-after-eating"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-079"
+  },
+  {
+   "type": "cloze",
+   "text": "Every Muslim owes a ṣadaqah. Having nothing, {{c1::he works with his hands, to benefit himself and give}}; unable, {{c2::he helps someone in need and distress}}; unable again, {{c3::he enjoins what is good}}; and failing that, {{c4::he holds back from evil, for that too is a ṣadaqah}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "every-muslim-owes"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-080"
+  },
+  {
+   "type": "basic",
+   "front": "How did Ibn Abī Jamrah explain the order of the ḥadīth “every Muslim owes a ṣadaqah”?",
+   "back": "Each step is what comes closest to the one before, or takes its place, for someone who can't do it; holding back from evil is the last of the levels",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "every-muslim-owes"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-081"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows that no Muslim is ever without a ṣadaqah he can give?",
+   "back": "“Every Muslim owes a ṣadaqah”: at the very least, he holds back from evil",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-turuq-al-khayr",
+    "every-muslim-owes",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · The many pathways of good",
+   "id": "riyad-082"
+  },
+  {
+   "type": "basic",
+   "front": "What happens in the ḥadīth of the three men?",
+   "back": "They asked about the Prophet's ﷺ worship, found it little, and vowed to pray all night, fast every day and never marry. He said he fears Allah most, yet fasts and eats, prays and sleeps, and marries: whoever turns from his way is not of him",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-083"
+  },
+  {
+   "type": "basic",
+   "front": "What assumption of the three men does the ḥadīth refute?",
+   "back": "That someone forgiven no longer needs to strive in worship: the Prophet ﷺ worshipped in moderation and still feared Allah more than they did",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-084"
+  },
+  {
+   "type": "basic",
+   "front": "Why does moderation in worship outlast strictness?",
+   "back": "The overly strict will most likely tire and burn out, while the moderate can stay consistent; and the best deed is the one done consistently",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-085"
+  },
+  {
+   "type": "basic",
+   "front": "What image did the Prophet ﷺ give of someone who overdoes worship?",
+   "back": "A traveller who exhausts his mount: he neither reaches his destination nor keeps his mount",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-086"
+  },
+  {
+   "type": "basic",
+   "front": "How does another ḥadīth tell you to go deep into this firm dīn?",
+   "back": "With gentleness and moderation",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-087"
+  },
+  {
+   "type": "basic",
+   "front": "In “whoever turns away from my Sunnah”, what does Sunnah mean?",
+   "back": "The Prophet's ﷺ way, not sunnah in the technical sense, as against what is obligatory",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-088"
+  },
+  {
+   "type": "basic",
+   "front": "In the ḥadīth of the three men, what does “is not of me” mean?",
+   "back": "Not on my path. It doesn't mean leaving Islam",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-089"
+  },
+  {
+   "type": "basic",
+   "front": "What practice was the Prophet ﷺ alluding to in the ḥadīth of the three men, and why did Allah criticise those who began it?",
+   "back": "Monasticism, which the Christians invented: they didn't fulfil what they had committed themselves to",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-090"
+  },
+  {
+   "type": "basic",
+   "front": "As against monasticism, what is the way of the Prophet ﷺ?",
+   "back": "Pure monotheism, with ease and leniency",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-091"
+  },
+  {
+   "type": "basic",
+   "front": "Why did the Prophet ﷺ leave fasting some days, sleep part of the night, and marry?",
+   "back": "To regain strength for fasting and for prayer; and marriage to curb desire, keep chaste and have children",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-092"
+  },
+  {
+   "type": "basic",
+   "front": "What does the ḥadīth of the three men show about marriage?",
+   "back": "Its virtue: it encourages it",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-093"
+  },
+  {
+   "type": "basic",
+   "front": "The three men asked the Prophet's ﷺ wives how he worshipped. What does that show?",
+   "back": "That one learns the practice of the righteous to follow it, and may learn it from women",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-094"
+  },
+  {
+   "type": "basic",
+   "front": "When is it fine to tell someone of a good deed you've resolved to do?",
+   "back": "When you feel safe from showing off",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-095"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows that the one who fears Allah most still fasts and eats, prays and sleeps, and marries?",
+   "back": "The three men",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "three-men",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-096"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ say, three times, about those who go to extremes?",
+   "back": "They are destroyed",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-097"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>المُتَنَطِّعُون</bdi> (al-mutanaṭṭiʿūn)",
+   "back": "those who go to extremes: who delve too deep, and impose strictness where it isn't warranted",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists",
+    "terms"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-098"
+  },
+  {
+   "type": "cloze",
+   "text": "Going to extremes today: {{c1::in purification, with baseless doubts and endless ghusl}}; {{c2::redoing the intention in ṣalāh, always thinking it broken}}; {{c3::making the permissible needlessly hard}}; {{c4::rejecting easier scholarly views that are legitimate}}; {{c5::refusing concessions, as in fasting against doctors’ advice}}; and {{c6::worshipping to excess while neglecting family}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-099"
+  },
+  {
+   "type": "basic",
+   "front": "How can saying “ḥarām” too often harm children?",
+   "back": "It cheapens the word, and can turn them against the religion later",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-100"
+  },
+  {
+   "type": "basic",
+   "front": "What goes wrong when “ḥarām” is used for a video game as readily as for killing?",
+   "back": "It puts them on one level, though even a bad video game is nowhere near as ḥarām as killing; the word loses its weight",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-101"
+  },
+  {
+   "type": "basic",
+   "front": "What is wrong with seeing a nice home or car as against piety?",
+   "back": "It treats a permissible worldly enjoyment as contrary to piety; only ostentation, greed and attachment are the problem",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-102"
+  },
+  {
+   "type": "basic",
+   "front": "How far can rejecting legitimate easier views go?",
+   "back": "Some won't even pray behind other Muslims",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-103"
+  },
+  {
+   "type": "cloze",
+   "text": "Three postures: {{c1::istiqāmah}}, uprightness and steadfastness; {{c2::waraʿ}}, a personal level of extra caution; {{c3::tanaṭṭuʿ}}, going to extremes.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists",
+    "terms"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-104"
+  },
+  {
+   "type": "basic",
+   "front": "What leads someone with waraʿ to avoid something, and what does he not claim about it?",
+   "back": "What it might lead to, or the scholars' disagreement over it. He doesn't claim it's impermissible: “I prefer to stay away from it”, as with permissible films or a big sporting event",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-105"
+  },
+  {
+   "type": "basic",
+   "front": "How is waraʿ different from tanaṭṭuʿ?",
+   "back": "Waraʿ is a caution one takes for oneself; tanaṭṭuʿ imposes strictness where it isn't warranted",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "extremists"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-106"
+  },
+  {
+   "type": "basic",
+   "front": "What does the ḥadīth “this religion is ease” say happens to anyone who overburdens himself with it?",
+   "back": "The religion overpowers him",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "religion-is-ease"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-107"
+  },
+  {
+   "type": "basic",
+   "front": "What does the ḥadīth “this religion is ease” tell you to do instead?",
+   "back": "Aim for what is right and come as close as you can; rejoice in the reward; and draw strength from worship in the early morning, the late afternoon and part of the night",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "religion-is-ease"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-108"
+  },
+  {
+   "type": "basic",
+   "front": "Why did the Prophet ﷺ call this religion ease?",
+   "back": "By comparison with the religions before it: Allah lifted from this ummah the heavy burdens of earlier nations",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "religion-is-ease"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-109"
+  },
+  {
+   "type": "basic",
+   "front": "In what sense is the religion easy?",
+   "back": "Allah doesn't hold His servants to the outcome: all He asks is sincerity, correctness and effort",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "religion-is-ease"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-110"
+  },
+  {
+   "type": "basic",
+   "front": "What does “aim for what is right, and come close” ask of you?",
+   "back": "To seek what is right between excess and negligence; and if you can't reach perfection, to do what comes close",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "religion-is-ease"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-111"
+  },
+  {
+   "type": "basic",
+   "front": "What does the ḥadīth “this religion is ease” say to rejoice in?",
+   "back": "The reward of good deeds done constantly, even if they are few",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "religion-is-ease"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-112"
+  },
+  {
+   "type": "basic",
+   "front": "What do the early morning, the late afternoon and part of the night stand for in this ḥadīth?",
+   "back": "A metaphor from travel: worship when you have energy, as a skilled traveller travels at those times, and you won't tire of it",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "religion-is-ease"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-113"
+  },
+  {
+   "type": "basic",
+   "front": "What does another narration of “this religion is ease” repeat, and promise?",
+   "back": "“Moderation, moderation!”, and you will reach your destination",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "religion-is-ease"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-114"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows that Allah holds you to your effort, not to the outcome?",
+   "back": "“This religion is ease”",
+   "tier": 1,
+   "session": "dec02",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "religion-is-ease",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-115"
   }
  ]
 }
