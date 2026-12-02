@@ -107,6 +107,8 @@ add("riyad", "iqtisad", cloze(
     f"{k(6, 'worshipping to excess while neglecting family')}."), ["riyad", IQ, "extremists"], science=IQS)
 M("extremists", "How can saying “ḥarām” too often harm children?",
   "It cheapens the word, and can turn them against the religion later")
+M("extremists", "Those who call everything ḥarām may condemn a video game for its killing. What is the answer?",
+  "Killing in a game is not the same as killing someone")
 M("extremists", "What is wrong with seeing a nice home or car as against piety?",
   "It treats a permissible worldly enjoyment as contrary to piety; only ostentation, greed and attachment are the problem")
 M("extremists", "How far can rejecting legitimate easier views go?", "Some won't even pray behind other Muslims")

@@ -2,7 +2,7 @@
 
 Status: **draft, awaiting approval.**
 
-**39 notes, 53 review cards.** Cards marked *(mine)* go beyond your notes.
+**40 notes, 54 review cards.** Cards marked *(mine)* go beyond your notes.
 
 ## What's new
 
@@ -15,7 +15,7 @@ Status: **draft, awaiting approval.**
 2. **"lammaha (alluding)":** I took this as لَمَّحَ إِلَى (to allude to), with the paradigm يُلَمِّحُ — لَمِّحْ — تَلْمِيح. If you meant أَلْمَحَ, tell me.
 3. **Al-Munbatta** is المُنْبَتّ, from the ḥadīth of the exhausted mount.
 4. **The waraʿ and tanaṭṭuʿ contrast card is mine.** It puts side by side two lines that your notes give separately.
-5. **Left out: "killing someone is not the same as a video game".** I couldn't tell which way it cuts.
+5. **"Killing someone is not the same as a video game"** is aimed at those who call everything ḥarām (your answer). It's carded that way.
 6. **No new vocab card for istiqāmah or qaṣd:** both are already in the deck (voc-381, voc-475).
 
 ## The many pathways of good, its last two items
@@ -45,20 +45,21 @@ Status: **draft, awaiting approval.**
 - **riyad-098**: المُتَنَطِّعُون (al-mutanaṭṭiʿūn) → those who go to extremes: who delve too deep, and impose strictness where it isn't warranted
 - **riyad-099** (cloze): Going to extremes today: [in purification, with baseless doubts and endless ghusl]; [redoing the intention in ṣalāh, always thinking it broken]; [making the permissible needlessly hard]; [rejecting easier scholarly views that are legitimate]; [refusing concessions, as in fasting against doctors’ advice]; and [worshipping to excess while neglecting family].
 - **riyad-100**: How can saying “ḥarām” too often harm children? → It cheapens the word, and can turn them against the religion later
-- **riyad-101**: What is wrong with seeing a nice home or car as against piety? → It treats a permissible worldly enjoyment as contrary to piety; only ostentation, greed and attachment are the problem
-- **riyad-102**: How far can rejecting legitimate easier views go? → Some won't even pray behind other Muslims
-- **riyad-103** (cloze): Three postures: [istiqāmah], uprightness and steadfastness; [waraʿ], a personal level of extra caution; [tanaṭṭuʿ], going to extremes.
-- **riyad-104**: What leads someone with waraʿ to avoid something, and what does he not claim about it? → What it might lead to, or the scholars' disagreement over it. He doesn't claim it's impermissible: “I prefer to stay away from it”, as with permissible films or a big sporting event
-- **riyad-105** *(mine)*: How is waraʿ different from tanaṭṭuʿ? → Waraʿ is a caution one takes for oneself; tanaṭṭuʿ imposes strictness where it isn't warranted
-- **riyad-106**: What does the ḥadīth “this religion is ease” say happens to anyone who overburdens himself with it? → The religion overpowers him
-- **riyad-107**: What does the ḥadīth “this religion is ease” tell you to do instead? → Aim for what is right and come as close as you can; rejoice in the reward; and draw strength from worship in the early morning, the late afternoon and part of the night
-- **riyad-108**: Why did the Prophet ﷺ call this religion ease? → By comparison with the religions before it: Allah lifted from this ummah the heavy burdens of earlier nations
-- **riyad-109**: In what sense is the religion easy? → Allah doesn't hold His servants to the outcome: all He asks is sincerity, correctness and effort
-- **riyad-110**: What does “aim for what is right, and come close” ask of you? → To seek what is right between excess and negligence; and if you can't reach perfection, to do what comes close
-- **riyad-111**: What does the ḥadīth “this religion is ease” say to rejoice in? → The reward of good deeds done constantly, even if they are few
-- **riyad-112**: What do the early morning, the late afternoon and part of the night stand for in this ḥadīth? → A metaphor from travel: worship when you have energy, as a skilled traveller travels at those times, and you won't tire of it
-- **riyad-113**: What does another narration of “this religion is ease” repeat, and promise? → “Moderation, moderation!”, and you will reach your destination
-- **riyad-114**: Which ḥadīth shows that Allah holds you to your effort, not to the outcome? → “This religion is ease”
+- **riyad-101**: Those who call everything ḥarām may condemn a video game for its killing. What is the answer? → Killing in a game is not the same as killing someone
+- **riyad-102**: What is wrong with seeing a nice home or car as against piety? → It treats a permissible worldly enjoyment as contrary to piety; only ostentation, greed and attachment are the problem
+- **riyad-103**: How far can rejecting legitimate easier views go? → Some won't even pray behind other Muslims
+- **riyad-104** (cloze): Three postures: [istiqāmah], uprightness and steadfastness; [waraʿ], a personal level of extra caution; [tanaṭṭuʿ], going to extremes.
+- **riyad-105**: What leads someone with waraʿ to avoid something, and what does he not claim about it? → What it might lead to, or the scholars' disagreement over it. He doesn't claim it's impermissible: “I prefer to stay away from it”, as with permissible films or a big sporting event
+- **riyad-106** *(mine)*: How is waraʿ different from tanaṭṭuʿ? → Waraʿ is a caution one takes for oneself; tanaṭṭuʿ imposes strictness where it isn't warranted
+- **riyad-107**: What does the ḥadīth “this religion is ease” say happens to anyone who overburdens himself with it? → The religion overpowers him
+- **riyad-108**: What does the ḥadīth “this religion is ease” tell you to do instead? → Aim for what is right and come as close as you can; rejoice in the reward; and draw strength from worship in the early morning, the late afternoon and part of the night
+- **riyad-109**: Why did the Prophet ﷺ call this religion ease? → By comparison with the religions before it: Allah lifted from this ummah the heavy burdens of earlier nations
+- **riyad-110**: In what sense is the religion easy? → Allah doesn't hold His servants to the outcome: all He asks is sincerity, correctness and effort
+- **riyad-111**: What does “aim for what is right, and come close” ask of you? → To seek what is right between excess and negligence; and if you can't reach perfection, to do what comes close
+- **riyad-112**: What does the ḥadīth “this religion is ease” say to rejoice in? → The reward of good deeds done constantly, even if they are few
+- **riyad-113**: What do the early morning, the late afternoon and part of the night stand for in this ḥadīth? → A metaphor from travel: worship when you have energy, as a skilled traveller travels at those times, and you won't tire of it
+- **riyad-114**: What does another narration of “this religion is ease” repeat, and promise? → “Moderation, moderation!”, and you will reach your destination
+- **riyad-115**: Which ḥadīth shows that Allah holds you to your effort, not to the outcome? → “This religion is ease”
 
 ## Vocab
 

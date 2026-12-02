@@ -9,5 +9,5 @@
 2. **"lammaha (alluding)":** I took this as لَمَّحَ إِلَى (to allude to), with the paradigm يُلَمِّحُ — لَمِّحْ — تَلْمِيح. If you meant أَلْمَحَ, tell me.
 3. **Al-Munbatta** is المُنْبَتّ, from the ḥadīth of the exhausted mount.
 4. **The waraʿ and tanaṭṭuʿ contrast card is mine.** It puts side by side two lines that your notes give separately.
-5. **Left out: "killing someone is not the same as a video game".** I couldn't tell which way it cuts.
+5. **"Killing someone is not the same as a video game"** is aimed at those who call everything ḥarām (your answer). It's carded that way.
 6. **No new vocab card for istiqāmah or qaṣd:** both are already in the deck (voc-381, voc-475).
