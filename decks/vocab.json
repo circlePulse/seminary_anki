@@ -7816,7 +7816,22 @@
    ],
    "source": "Vocabulary list supplied 2026-12-02",
    "id": "voc-548"
+  },
+  {
+   "type": "bidir",
+   "term": "حَلَّ يَحِلُّ",
+   "meaning": "to be lawful, to be permitted",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "vocab",
+    "verbs",
+    "arbaeen",
+    "h14"
+   ],
+   "source": "Arbaʿīn 14 vocab, class notes 2026-12-02",
+   "id": "voc-549"
   }
  ],
- "expected_count": 548
+ "expected_count": 549
 }

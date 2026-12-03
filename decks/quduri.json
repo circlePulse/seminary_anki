@@ -3,7 +3,7 @@
  "topic": "quduri",
  "session": "sep09",
  "source": "Qudūrī — Intro to Qudūrī, class notes 2026-09-09",
- "expected_count": 488,
+ "expected_count": 500,
  "cards": [
   {
    "type": "basic",
@@ -6762,6 +6762,173 @@
     "qiraah"
    ],
    "id": "qud-488"
+  },
+  {
+   "type": "basic",
+   "front": "Why is an all-female congregation disliked, for the Ḥanafīs?",
+   "back": "The woman leading must either stand in the row with them, or in front, and both are disliked",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah"
+   ],
+   "id": "qud-489"
+  },
+  {
+   "type": "basic",
+   "front": "If women do pray in congregation, where does the woman leading stand?",
+   "back": "In the first row, with them: the same ruling as for those who can't cover their ʿawrah",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah"
+   ],
+   "id": "qud-490"
+  },
+  {
+   "type": "basic",
+   "front": "Disliked as it is, how valid is an all-female congregation, and what do the Shāfiʿīs say?",
+   "back": "Valid, though disliked; the Shāfiʿīs allow it without dislike",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "ikhtilaf"
+   ],
+   "id": "qud-491"
+  },
+  {
+   "type": "basic",
+   "front": "Where does a single follower stand?",
+   "back": "To the imam's right and slightly behind: the follower's toes at the imam's heels",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "positions"
+   ],
+   "id": "qud-492"
+  },
+  {
+   "type": "basic",
+   "front": "Where does the imam stand when two people follow him?",
+   "back": "In front of them",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "positions"
+   ],
+   "id": "qud-493"
+  },
+  {
+   "type": "basic",
+   "front": "With two or more followers and no room to stand behind, where do they stand?",
+   "back": "Level with the imam: to his right and left, or just to his right, as space allows",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "positions"
+   ],
+   "id": "qud-494"
+  },
+  {
+   "type": "basic",
+   "front": "A second follower arrives while one stands beside the imam. What happens?",
+   "back": "Either the imam moves forward or the follower moves back",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "positions"
+   ],
+   "id": "qud-495"
+  },
+  {
+   "type": "basic",
+   "front": "Behind whom may men not pray?",
+   "back": "A woman, or someone not mukallaf, such as a boy; though a boy may lead tarāwīḥ",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-496"
+  },
+  {
+   "type": "cloze",
+   "text": "The ideal order of the rows: {{c1::the men}}, then {{c2::the children}}, then {{c3::the khunthā mushkil}}, then {{c4::the women}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "positions"
+   ],
+   "id": "qud-497"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>الخُنْثَى المُشْكِل</bdi> (al-khunthā al-mushkil)",
+   "meaning": "someone born with both male and female parts, whose sex can't be determined",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "positions",
+    "terms"
+   ],
+   "id": "qud-498"
+  },
+  {
+   "type": "basic",
+   "front": "What of departing from the ideal order of the rows?",
+   "back": "Without a valid reason it isn't good, though not necessarily wrong",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "positions"
+   ],
+   "id": "qud-499"
+  },
+  {
+   "type": "basic",
+   "front": "In the same prayer behind the same imam, a woman stands next to a man with no barrier or gap. What happens?",
+   "back": "His prayer is invalid",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "positions"
+   ],
+   "id": "qud-500"
   }
  ]
 }

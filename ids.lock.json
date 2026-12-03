@@ -1,6 +1,6 @@
 {
  "_comment": "APPEND-ONLY. An id here must never change or disappear. It is the only link between a regenerated deck and notes that already carry review history in Anki.",
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "decks": {
   "arbaeen": {
    "course": "HDT-201",
@@ -162,7 +162,7 @@
   "arbaeen_ahadith": {
    "course": "HDT-201",
    "topic": "arbaeen-ahadith",
-   "count": 433,
+   "count": 462,
    "ids": [
     "arbh-001",
     "arbh-002",
@@ -596,7 +596,36 @@
     "arbh-430",
     "arbh-431",
     "arbh-432",
-    "arbh-433"
+    "arbh-433",
+    "arbh-434",
+    "arbh-435",
+    "arbh-436",
+    "arbh-437",
+    "arbh-438",
+    "arbh-439",
+    "arbh-440",
+    "arbh-441",
+    "arbh-442",
+    "arbh-443",
+    "arbh-444",
+    "arbh-445",
+    "arbh-446",
+    "arbh-447",
+    "arbh-448",
+    "arbh-449",
+    "arbh-450",
+    "arbh-451",
+    "arbh-452",
+    "arbh-453",
+    "arbh-454",
+    "arbh-455",
+    "arbh-456",
+    "arbh-457",
+    "arbh-458",
+    "arbh-459",
+    "arbh-460",
+    "arbh-461",
+    "arbh-462"
    ],
    "fp": {
     "arbh-001": "ca1429b96863",
@@ -1001,7 +1030,7 @@
     "arbh-400": "7d8b6eb267ee",
     "arbh-401": "514be43b12e5",
     "arbh-402": "b7e7deb2cb11",
-    "arbh-403": "7f8c99da81d5",
+    "arbh-403": "1ce0e5b7e4c8",
     "arbh-404": "66f0148d1014",
     "arbh-405": "b92dbe8ba738",
     "arbh-406": "7794937a8f27",
@@ -1031,7 +1060,36 @@
     "arbh-430": "f3234d768030",
     "arbh-431": "74059f2016d5",
     "arbh-432": "66fc3604cd20",
-    "arbh-433": "5e1e8e0b7e24"
+    "arbh-433": "5e1e8e0b7e24",
+    "arbh-434": "e0c89e5ab8bb",
+    "arbh-435": "35b145989ad0",
+    "arbh-436": "95714f9b9f73",
+    "arbh-437": "0dc91d1e0d3b",
+    "arbh-438": "57503f19d373",
+    "arbh-439": "355a1bf6afb4",
+    "arbh-440": "e3fd7a988043",
+    "arbh-441": "f87892d57635",
+    "arbh-442": "45d6502f4146",
+    "arbh-443": "c5c60f9bbf2d",
+    "arbh-444": "09f63e54712a",
+    "arbh-445": "36d31638e667",
+    "arbh-446": "87f39d0fa4a3",
+    "arbh-447": "4144b12eb336",
+    "arbh-448": "45d603b4a174",
+    "arbh-449": "7c7c535c45e7",
+    "arbh-450": "a1229fb4e5b9",
+    "arbh-451": "9db522437435",
+    "arbh-452": "0f0563eeec2e",
+    "arbh-453": "2c9598daf4b3",
+    "arbh-454": "3b9ef4bf2d3a",
+    "arbh-455": "d06ad568860a",
+    "arbh-456": "3e8560bc157c",
+    "arbh-457": "52af84520988",
+    "arbh-458": "fd1dafdbdc76",
+    "arbh-459": "7f5a1318a016",
+    "arbh-460": "4a3b9b79f375",
+    "arbh-461": "bbb0ca98ecf8",
+    "arbh-462": "c7dd4cae1117"
    }
   },
   "hafs": {
@@ -2562,7 +2620,7 @@
   "quduri": {
    "course": "HDT-201",
    "topic": "quduri",
-   "count": 488,
+   "count": 500,
    "ids": [
     "qud-001",
     "qud-002",
@@ -3051,7 +3109,19 @@
     "qud-485",
     "qud-486",
     "qud-487",
-    "qud-488"
+    "qud-488",
+    "qud-489",
+    "qud-490",
+    "qud-491",
+    "qud-492",
+    "qud-493",
+    "qud-494",
+    "qud-495",
+    "qud-496",
+    "qud-497",
+    "qud-498",
+    "qud-499",
+    "qud-500"
    ],
    "fp": {
     "qud-001": "5b59ac26cdf8",
@@ -3541,7 +3611,19 @@
     "qud-485": "3dbc76f5e339",
     "qud-486": "b297198074f5",
     "qud-487": "f3e9f90ffa3b",
-    "qud-488": "53b4418e71c0"
+    "qud-488": "53b4418e71c0",
+    "qud-489": "a0dbf45d9d5f",
+    "qud-490": "d267eff9ba03",
+    "qud-491": "1c945ad2e912",
+    "qud-492": "06ff7af5b109",
+    "qud-493": "115f4f4c434a",
+    "qud-494": "f5d87b657897",
+    "qud-495": "115dea1b666a",
+    "qud-496": "1fd578fd6b70",
+    "qud-497": "31250405271e",
+    "qud-498": "9843def01b4c",
+    "qud-499": "153bdc4f27f4",
+    "qud-500": "4fd06bcb2f28"
    }
   },
   "riyad": {
@@ -4589,7 +4671,7 @@
   "vocab": {
    "course": "VOCAB",
    "topic": "verbs-01",
-   "count": 548,
+   "count": 549,
    "ids": [
     "voc-001",
     "voc-002",
@@ -5138,7 +5220,8 @@
     "voc-545",
     "voc-546",
     "voc-547",
-    "voc-548"
+    "voc-548",
+    "voc-549"
    ],
    "fp": {
     "voc-001": "4b725ff038f0",
@@ -5688,7 +5771,8 @@
     "voc-545": "bb01ac6a442b",
     "voc-546": "ce0e3bd8baae",
     "voc-547": "d205b0b587de",
-    "voc-548": "420705c1a951"
+    "voc-548": "420705c1a951",
+    "voc-549": "f1ce4719d904"
    }
   },
   "wrel": {

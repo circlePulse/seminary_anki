@@ -69,7 +69,7 @@ since `drafts/bigpicture_2026-11-27.py`). A new course gets its first set with i
 | id | kind | what it shows | grows with |
 |---|---|---|---|
 | arbh-402 | map (table) | Ḥadīth 1–10 by narrator and subject | Complete |
-| arbh-403 | map (table) | Ḥadīth 11 onward by narrator and subject (to 13) | A row for each new ḥadīth up to 20, then a new table for 21–30 |
+| arbh-403 | map (table) | Ḥadīth 11 onward by narrator and subject (to 14) | A row for each new ḥadīth up to 20, then a new table for 21–30 |
 | arbh-404 | map (list) | Ḥadīth Jibrīl's four questions, tied to Ḥadīth 3 | A line when a later ḥadīth details another part |
 | arbh-405 | link | Ḥadīth 11 and Ḥadīth 6 both say to keep away from what is doubtful | Stable |
 | arb-070 | map (table) | The history of ḥadīth, from the Companions' ṣaḥīfahs to al-Nawawī | Stable |

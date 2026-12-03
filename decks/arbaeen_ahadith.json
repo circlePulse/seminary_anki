@@ -3,7 +3,7 @@
  "topic": "arbaeen-ahadith",
  "session": "sep16",
  "source": "Arbaʿīn Ḥadīth 1 — class notes to 2026-09-16",
- "expected_count": 433,
+ "expected_count": 462,
  "cards": [
   {
    "type": "basic",
@@ -5606,7 +5606,7 @@
   },
   {
    "type": "cloze",
-   "text": "<div>The Arbaʿīn, 11 onward:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">narrator</th><th style=\"padding: 6px 8px\">on</th></tr><tr><th style=\"padding: 6px 8px\">11</th><td style=\"padding: 6px 8px\">al-Ḥasan ibn ʿAlī</td><td style=\"padding: 6px 8px\">{{c1::leave what makes you doubt for what doesn't}}</td></tr><tr><th style=\"padding: 6px 8px\">12</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c2::leaving what doesn't concern you}}</td></tr><tr><th style=\"padding: 6px 8px\">13</th><td style=\"padding: 6px 8px\">Anas ibn Mālik</td><td style=\"padding: 6px 8px\">{{c3::loving for your brother what you love for yourself}}</td></tr></table>",
+   "text": "<div>The Arbaʿīn, 11 onward:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">narrator</th><th style=\"padding: 6px 8px\">on</th></tr><tr><th style=\"padding: 6px 8px\">11</th><td style=\"padding: 6px 8px\">al-Ḥasan ibn ʿAlī</td><td style=\"padding: 6px 8px\">{{c1::leave what makes you doubt for what doesn't}}</td></tr><tr><th style=\"padding: 6px 8px\">12</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c2::leaving what doesn't concern you}}</td></tr><tr><th style=\"padding: 6px 8px\">13</th><td style=\"padding: 6px 8px\">Anas ibn Mālik</td><td style=\"padding: 6px 8px\">{{c3::loving for your brother what you love for yourself}}</td></tr><tr><th style=\"padding: 6px 8px\">14</th><td style=\"padding: 6px 8px\">Ibn Masʿūd</td><td style=\"padding: 6px 8px\">{{c4::when a Muslim’s blood becomes lawful}}</td></tr></table>",
    "extra": "",
    "tier": 1,
    "session": "bigpic-nov27",
@@ -6041,6 +6041,405 @@
    ],
    "source": "Arbaʿīn al-Nawawī — Ḥadīth 13, class notes to 2026-11-30",
    "id": "arbh-433"
+  },
+  {
+   "type": "basic",
+   "front": "Who narrates Arbaʿīn 14, on when a Muslim's blood becomes lawful?",
+   "back": "ʿAbdullāh ibn Masʿūd RA",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "narrator",
+    "ibn-masud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-434"
+  },
+  {
+   "type": "basic",
+   "front": "What does the Prophet ﷺ say in Arbaʿīn 14?",
+   "back": "“The blood of a Muslim is not lawful except in one of three cases: the married person who commits zinā, a life for a life, and the one who leaves his religion and separates from the community.”",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "text"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-435"
+  },
+  {
+   "type": "basic",
+   "front": "What is Arbaʿīn 14 about?",
+   "back": "The sanctity of a Muslim's life: it can't be taken unjustly",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-436"
+  },
+  {
+   "type": "basic",
+   "front": "In Arbaʿīn 14, who decides which crimes remove a life's protection?",
+   "back": "Allah. It isn't subjective, a matter of anyone's thoughts or worldview",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-437"
+  },
+  {
+   "type": "basic",
+   "front": "Which objectives of the Sharīʿah does Arbaʿīn 14 serve?",
+   "back": "Protecting life, honour and wealth",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-438"
+  },
+  {
+   "type": "basic",
+   "front": "What is every human being entitled to, by default?",
+   "back": "A safe, secure, peaceful and free life",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-439"
+  },
+  {
+   "type": "basic",
+   "front": "How can someone forfeit his right to life?",
+   "back": "By a crime so heinous against society",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-440"
+  },
+  {
+   "type": "basic",
+   "front": "When a person's wellbeing and society's conflict, which does Islam generally prefer?",
+   "back": "Society's",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-441"
+  },
+  {
+   "type": "cloze",
+   "text": "Arbaʿīn 14's three cases: {{c1::the married person who commits zinā}}; {{c2::a life for a life}}; and {{c3::the one who leaves his religion and separates from the community}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-442"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>الثَّيِّب</bdi> (al-thayyib)",
+   "back": "someone married, or once married, whose marriage was consummated",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "terminology"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-443"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>الزِّنَا</bdi> (zinā)",
+   "back": "unlawful sexual intercourse: adultery when married, fornication when not",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "terminology"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-444"
+  },
+  {
+   "type": "basic",
+   "front": "What is the punishment for fornication, and for whom is it, by consensus?",
+   "back": "100 lashes, for the unmarried",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-445"
+  },
+  {
+   "type": "basic",
+   "front": "What is the punishment for adultery?",
+   "back": "Stoning to death",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-446"
+  },
+  {
+   "type": "basic",
+   "front": "Stoning isn't in the Qurʾān as we recite it. What are the two positions on where it comes from?",
+   "back": "The classical one: a verse whose recitation was abrogated but not its ruling. Another: it is a ruling from the nations before us",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-447"
+  },
+  {
+   "type": "basic",
+   "front": "How did the Prophet ﷺ treat the Companion who confessed to adultery out of guilt?",
+   "back": "He turned away from him three times; only at the fourth was the punishment carried out",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-448"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ tell the woman who confessed to zinā while pregnant?",
+   "back": "To carry the baby and nurse it; only after her fourth confession was the punishment carried out",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-449"
+  },
+  {
+   "type": "basic",
+   "front": "What do scholars derive from the Prophet ﷺ turning away those who confessed to zinā?",
+   "back": "Someone who commits zinā should repent to Allah, not confess",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-450"
+  },
+  {
+   "type": "basic",
+   "front": "What are the only two ways zinā can be proven?",
+   "back": "A confession four separate times before the judge, or four credible male eyewitnesses who saw the act itself and testify to it",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-451"
+  },
+  {
+   "type": "basic",
+   "front": "What happens to someone who accuses another of zinā without proof?",
+   "back": "He is lashed himself",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-452"
+  },
+  {
+   "type": "basic",
+   "front": "How realistic is proving zinā by eyewitnesses?",
+   "back": "Effectively impossible",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-453"
+  },
+  {
+   "type": "basic",
+   "front": "Before any punishment, what is meant to prevent zinā?",
+   "back": "All the rules for being with the opposite sex",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-454"
+  },
+  {
+   "type": "basic",
+   "front": "Why must we never become desensitised to zinā, even where it is normal?",
+   "back": "It destroys individuals, families and societies",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-455"
+  },
+  {
+   "type": "basic",
+   "front": "Who carries out the ḥadd punishments?",
+   "back": "The state, after the proper procedure; never vigilantes",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-456"
+  },
+  {
+   "type": "basic",
+   "front": "What happens to someone convicted in court of premeditated murder?",
+   "back": "He is killed; or, if the victim's family forgives, they receive blood money",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "hudud"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-457"
+  },
+  {
+   "type": "basic",
+   "front": "What is ridda, in the sense of Arbaʿīn 14?",
+   "back": "A public renunciation of Islam in an Islamic state: not a private crisis of faith but a political movement",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "ridda"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-458"
+  },
+  {
+   "type": "basic",
+   "front": "What happens before the penalty for ridda is carried out?",
+   "back": "The person is detained, Islam is presented to him, his doubts are addressed, and he is given a chance to reconsider",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "ridda"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-459"
+  },
+  {
+   "type": "basic",
+   "front": "To whom does the penalty for ridda not apply, besides someone who leaves Islam privately?",
+   "back": "Women",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "ridda"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-460"
+  },
+  {
+   "type": "basic",
+   "front": "What of someone who leaves Islam privately?",
+   "back": "His matter is between him and Allah",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14",
+    "ridda"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-461"
+  },
+  {
+   "type": "basic",
+   "front": "How should a Muslim regard the Sharīʿah, according to the notes on Arbaʿīn 14?",
+   "back": "With pride and confidence: divinely revealed, the best and most just system of governance for all time. Every other law is human, and flawed",
+   "tier": 1,
+   "session": "dec03",
+   "tags": [
+    "arbaeen",
+    "h14"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
+   "id": "arbh-462"
   }
  ]
 }

@@ -121,7 +121,7 @@ Q("With two or more followers and no room to stand behind, where do they stand?"
 Q("A second follower arrives while one stands beside the imam. What happens?",
   "Either the imam moves forward or the follower moves back", ("positions",))
 Q("Behind whom may men not pray?",
-  "A woman, or someone not mukallaf, such as a boy; the exception is tarāwīḥ", ("imamah",), mine=True)
+  "A woman, or someone not mukallaf, such as a boy; though a boy may lead tarāwīḥ", ("imamah",))
 add("quduri", "qud", cloze(f"The ideal order of the rows: {k(1, 'the men')}, then {k(2, 'the children')}, then "
                            f"{k(3, 'the khunthā mushkil')}, then {k(4, 'the women')}."), QT + ["positions"])
 add("quduri", "qud", bidir(f"{bd('الخُنْثَى المُشْكِل')} (al-khunthā al-mushkil)",

@@ -37,13 +37,13 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **3,164 notes across 10 decks.**
+Current state: **3,206 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
-| vocab | 548 | VOCAB |
-| quduri | 488 | HDT-201 |
-| arbaeen_ahadith | 433 | HDT-201 |
+| vocab | 549 | VOCAB |
+| quduri | 500 | HDT-201 |
+| arbaeen_ahadith | 462 | HDT-201 |
 | sarf2 | 398 | ARB-201 |
 | wrel | 360 | RELSTD-5B |
 | nahw2 | 375 | ARB-201 |
@@ -233,6 +233,8 @@ once, and both times was objecting to files that had no reason to exist.
 - **Ḥadīth 3's cards (arbh-052–110) show Ḥadīth 1's source line.** The deck-level
   `source` was never updated when Ḥadīth 3 was added. Fixing it re-sends all 59 as
   changed, so it waits for the user's go-ahead.
+- **Held back in Qudūrī (2026-12-03):** women attending the congregation, from "It is disliked for women to attend
+  the congregation" through the user's "Don't card yet—going to finish next class". Card it once the user finishes it.
 - **Gloss collision: "to write"** — صَنَّفَ (voc-007) and كَتَبَ (voc-186). Suggested
   fix: voc-007 becomes "to author, to compose (a book)". Awaiting the user.
 - **The vocabulary lists now follow the Riyāḍ class through the book.** The user confirmed on 2026-10-14
