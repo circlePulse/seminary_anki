@@ -7831,7 +7831,138 @@
    ],
    "source": "Arbaʿīn 14 vocab, class notes 2026-12-02",
    "id": "voc-549"
+  },
+  {
+   "type": "bidir",
+   "term": "فَتَرَ",
+   "meaning": "to slacken, to tire, to flag",
+   "tier": 1,
+   "session": "dec03r",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-03",
+   "id": "voc-550"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">فَتَرَ — {{c1::يَفْتُرُ}} — {{c2::اُفْتُرْ}} — {{c3::فُتُور}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec03r",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-03",
+   "id": "voc-551"
+  },
+  {
+   "type": "bidir",
+   "term": "كَسِلَ",
+   "meaning": "to be lazy, to grow sluggish",
+   "tier": 1,
+   "session": "dec03r",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-03",
+   "id": "voc-552"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">كَسِلَ — {{c1::يَكْسَلُ}} — {{c2::اِكْسَلْ}} — {{c3::كَسَل}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec03r",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-03",
+   "id": "voc-553"
+  },
+  {
+   "type": "bidir",
+   "term": "تَنَفَّلَ",
+   "meaning": "to pray voluntary prayers",
+   "tier": 1,
+   "session": "dec03r",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-03",
+   "id": "voc-554"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">تَنَفَّلَ — {{c1::يَتَنَفَّلُ}} — {{c2::تَنَفَّلْ}} — {{c3::تَنَفُّل}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec03r",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-03",
+   "id": "voc-555"
+  },
+  {
+   "type": "bidir",
+   "term": "نَعَسَ",
+   "meaning": "to feel drowsy, to doze",
+   "tier": 1,
+   "session": "dec03r",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-03",
+   "id": "voc-556"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">نَعَسَ — {{c1::يَنْعُسُ}} — {{c2::اُنْعُسْ}} — {{c3::نُعَاس}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec03r",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-03",
+   "id": "voc-557"
+  },
+  {
+   "type": "bidir",
+   "term": "النُّعَاس",
+   "meaning": "drowsiness",
+   "tier": 1,
+   "session": "dec03r",
+   "tags": [
+    "vocab",
+    "isms",
+    "masdar",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-03",
+   "id": "voc-558"
   }
  ],
- "expected_count": 549
+ "expected_count": 558
 }

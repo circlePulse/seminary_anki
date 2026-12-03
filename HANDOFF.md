@@ -37,11 +37,11 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **3,206 notes across 10 decks.**
+Current state: **3,241 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
-| vocab | 549 | VOCAB |
+| vocab | 558 | VOCAB |
 | quduri | 500 | HDT-201 |
 | arbaeen_ahadith | 462 | HDT-201 |
 | sarf2 | 398 | ARB-201 |
@@ -50,7 +50,7 @@ Current state: **3,206 notes across 10 decks.**
 | pyth | 296 | ICS-H32 |
 | hafs | 78 | QRN-HAFS |
 | arbaeen | 74 | HDT-201 |
-| riyad | 114 | HDT-202 |
+| riyad | 140 | HDT-202 |
 
 The four ammā baʿdu notes (arb2-001–004) were a deck of their own, `arbaeen2`, until 2026-11-27, when the user
 asked why; they now sit in `arbaeen` with their ids, session tag and source unchanged, so nothing changed in Anki.

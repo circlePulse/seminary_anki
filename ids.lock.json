@@ -3629,7 +3629,7 @@
   "riyad": {
    "course": "HDT-202",
    "topic": "riyad-intro",
-   "count": 114,
+   "count": 140,
    "ids": [
     "riyad-001",
     "riyad-002",
@@ -3744,7 +3744,33 @@
     "riyad-112",
     "riyad-113",
     "riyad-114",
-    "riyad-115"
+    "riyad-115",
+    "riyad-116",
+    "riyad-117",
+    "riyad-118",
+    "riyad-119",
+    "riyad-120",
+    "riyad-121",
+    "riyad-122",
+    "riyad-123",
+    "riyad-124",
+    "riyad-125",
+    "riyad-126",
+    "riyad-127",
+    "riyad-128",
+    "riyad-129",
+    "riyad-130",
+    "riyad-131",
+    "riyad-132",
+    "riyad-133",
+    "riyad-134",
+    "riyad-135",
+    "riyad-136",
+    "riyad-137",
+    "riyad-138",
+    "riyad-139",
+    "riyad-140",
+    "riyad-141"
    ],
    "fp": {
     "riyad-001": "08e8142b3fa4",
@@ -3860,7 +3886,33 @@
     "riyad-112": "f040eb89ca91",
     "riyad-113": "c6323f4ad654",
     "riyad-114": "025dd758196d",
-    "riyad-115": "c1b17bef2ba0"
+    "riyad-115": "c1b17bef2ba0",
+    "riyad-116": "9731d713eab4",
+    "riyad-117": "0bf78fb6ae3b",
+    "riyad-118": "6093df482697",
+    "riyad-119": "b628e2aec99e",
+    "riyad-120": "dd35feecaf7f",
+    "riyad-121": "cf8c72980389",
+    "riyad-122": "5d16dfe3a96c",
+    "riyad-123": "c09ed9ef1bf4",
+    "riyad-124": "3b8572e91968",
+    "riyad-125": "c42dfd72d40e",
+    "riyad-126": "5fc90922aad2",
+    "riyad-127": "e1cd195cf429",
+    "riyad-128": "55996e7b3010",
+    "riyad-129": "be83d1adf761",
+    "riyad-130": "399275a71bda",
+    "riyad-131": "0f43a96f6559",
+    "riyad-132": "8973bc416a7f",
+    "riyad-133": "f456f62a6205",
+    "riyad-134": "f25f6cc91f49",
+    "riyad-135": "942b8aa19e74",
+    "riyad-136": "531a3be9721e",
+    "riyad-137": "80e5b376533d",
+    "riyad-138": "3afba26b514e",
+    "riyad-139": "d483b8b06dc0",
+    "riyad-140": "239b8638c208",
+    "riyad-141": "ea8dc4a07d75"
    }
   },
   "sarf2": {
@@ -4671,7 +4723,7 @@
   "vocab": {
    "course": "VOCAB",
    "topic": "verbs-01",
-   "count": 549,
+   "count": 558,
    "ids": [
     "voc-001",
     "voc-002",
@@ -5221,7 +5273,16 @@
     "voc-546",
     "voc-547",
     "voc-548",
-    "voc-549"
+    "voc-549",
+    "voc-550",
+    "voc-551",
+    "voc-552",
+    "voc-553",
+    "voc-554",
+    "voc-555",
+    "voc-556",
+    "voc-557",
+    "voc-558"
    ],
    "fp": {
     "voc-001": "4b725ff038f0",
@@ -5772,7 +5833,16 @@
     "voc-546": "ce0e3bd8baae",
     "voc-547": "d205b0b587de",
     "voc-548": "420705c1a951",
-    "voc-549": "f1ce4719d904"
+    "voc-549": "f1ce4719d904",
+    "voc-550": "d028c3febe6e",
+    "voc-551": "7ab5af910b6c",
+    "voc-552": "3099d9d78bfa",
+    "voc-553": "29b37c85830d",
+    "voc-554": "2694393219a5",
+    "voc-555": "026fbaedaaa4",
+    "voc-556": "09f5f5e6515e",
+    "voc-557": "cca36773305b",
+    "voc-558": "679b4d138a5f"
    }
   },
   "wrel": {

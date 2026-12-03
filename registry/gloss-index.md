@@ -227,6 +227,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | docile | مُنْقَاد | docile — readily led, offering no resistance | VOCAB | voc-367 |
 | doubt | اِرْتِيَاب | doubt, suspicion | VOCAB | voc-276 |
 | dropping a letter from a word | حَذْف (ḥadhf) | dropping a letter from a word | ARB-201 | srf-340 |
+| drowsiness | النُّعَاس | drowsiness | VOCAB | voc-558 |
 | earnestness | جِدّ | earnestness, seriousness — the opposite of هَزْل, jest | VOCAB | voc-491 |
 | equipment | عُدَّة | equipment, gear — what one prepares, as for war | VOCAB | voc-245 |
 | evenness | اِسْتِوَاء | evenness — two things being equal, level with each other | VOCAB | voc-258 |
@@ -537,6 +538,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | to be earnest | جَدَّ | to be earnest, to strive hard (in — فِي) | VOCAB | voc-391 |
 | to be fed up | تَبَرَّمَ | to be fed up, to be irritated (with — بِـ) | VOCAB | voc-225 |
 | to be lawful | حَلَّ يَحِلُّ | to be lawful, to be permitted | VOCAB | voc-549 |
+| to be lazy | كَسِلَ | to be lazy, to grow sluggish | VOCAB | voc-552 |
 | to be lost | ضَاعَ | to be lost, to go to waste | VOCAB | voc-489 |
 | to be many | كَثُرَ | to be many | VOCAB | voc-005 |
 | to be of many types | تَنَوَّعَ | to be of many types | VOCAB | voc-001 |
@@ -577,6 +579,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | to fabricate | اِفْتَرَى | to fabricate, to slander | VOCAB | voc-098 |
 | to fail | خَابَ | to fail, to be disappointed, to come away empty-handed | VOCAB | voc-492 |
 | to fall | وَقَعَ | to fall; to occur | VOCAB | voc-070 |
+| to feel drowsy | نَعَسَ | to feel drowsy, to doze | VOCAB | voc-556 |
 | to fight (someone) | قَاتَلَ | to fight (someone) | VOCAB | voc-466 |
 | to follow | اِقْتَدَى | to follow, to take as a model | VOCAB | voc-017 |
 | to gain deep understanding (of the religion) | فَقُهَ | to gain deep understanding (of the religion) — to become a faqīh | VOCAB | voc-428 |
@@ -614,6 +617,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | to plot | مَكَرَ | to plot, to scheme | VOCAB | voc-190 |
 | to praise | أَثْنَى | to praise, to commend (someone — عَلَى) | VOCAB | voc-451 |
 | to pray | صَلَّى | to pray | VOCAB | voc-134 |
+| to pray voluntary prayers | تَنَفَّلَ | to pray voluntary prayers | VOCAB | voc-554 |
 | to prefer | آثَرَ | to prefer, to give precedence to (over — عَلَى) | VOCAB | voc-203 |
 | to prepare | أَعَدَّ | to prepare | VOCAB | voc-066 |
 | to preserve | وَعَى | to preserve, to memorise | VOCAB | voc-023 |
@@ -634,6 +638,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | to send | بَعَثَ | to send; to resurrect | VOCAB | voc-080 |
 | to sin | أَثِمَ | to sin, to incur sin | VOCAB | voc-389 |
 | to sit | قَعَدَ | to sit | VOCAB | voc-184 |
+| to slacken | فَتَرَ | to slacken, to tire, to flag | VOCAB | voc-550 |
 | to slip away | فَاتَ | to slip away, to be missed — of a chance or a time | VOCAB | voc-227 |
 | to speak the truth | صَدَقَ | to speak the truth | VOCAB | voc-174 |
 | to split | صَدَعَ | to split, to crack; with بِ, to proclaim openly | VOCAB | voc-076 |

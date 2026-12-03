@@ -1,6 +1,6 @@
 # Draft — Riyāḍ: moderation in worship, continued (2026-12-03)
 
-Status: **draft, awaiting approval.**
+Status: **approved by the user and built on 2026-12-03.** The Notion page was corrected at the user's request (Ibn ʿAmr; "while praying").
 
 **35 notes, 54 review cards.** Cards marked *(mine)* go beyond your notes.
 
