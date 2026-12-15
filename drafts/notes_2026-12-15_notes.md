@@ -11,22 +11,20 @@ These are the notes since the last batches. The UCI decks are left out, as you a
 - **Vocab:** صَمَتَ, أُلْفَة, أَحَدَّ, شَفْرَة and أَرَاحَ (Arbaʿīn); إِرْشَاد, الدَّوَام, تَعَطَّلَ and إِخْلَال (Riyāḍ).
 - **Ṣarf:** your new line, the ajwaf's three verbs to memorise.
 - **Ḥafṣ and Tasheel:** nothing new.
+- **Added after your answers:** women attending the congregation (Qudūrī), Arbaʿīn 18's Arabic, and the verses opening "Adhering to the Sunnah".
 
-## Flags
+## Flags, and your answers (2026-12-15)
 
-1. **Still held back:** women attending the congregation. It's still under your "Don't card yet" heading, now with Sh. Furhan's view added.
-2. **The repentance count**, which you asked me to fill in: more than seventy times a day, in al-Bukhārī. Another ḥadīth in Muslim says a hundred, and the card gives both.
-3. **The wife's complaint narration says "I (ibn Umar)" again.** It's Ibn ʿAmr, the same Companion as before. The cards don't name him either way. Want me to fix Notion again?
-4. **"Your mouth's wife"** I read as "your wife's mouth".
-5. **Ties of kinship:** your notes say the one who keeps them "even if the other responds". The ḥadīth says even when the other *cuts them off*, and I carded it that way.
-6. **Arbaʿīn 18 ("memorise this ḥadīth")** is Riyāḍ 61, which you've already memorised (riyad-023, 024). So it gets a link card instead of a second set of Arabic cards. Arbaʿīn 15's Arabic is carded, as you asked.
-7. **Mine:**
-   - The narrator of Arbaʿīn 16, which your notes don't give: Abū Hurayrah.
-   - The verse reference for iḥsān (al-Naḥl 90).
-   - Link cards saying that Riyāḍ's "leave me with what I leave you" is Arbaʿīn 9, and the farewell admonition is Arbaʿīn 28.
-8. **Left out:**
-   - The photo in "Adhering to the Sunnah", a HEIC image I can't read reliably. Tell me what it shows if it should be carded.
-   - Ḥadīth 158, which is still empty.
-   - The line "the verses on following the Prophet ﷺ are many".
-9. **"He learns a sūrah ?????"** in the twelve issues means someone who couldn't recite enough for the rukn and learns a sūrah mid-prayer. The cloze leaves that one out, along with five others, to keep it to six blanks.
-10. **Two Qudūrī cards updated:** your notes now give the full sujūd al-sahw sequence (qud-440) and what it covers (qud-439).
+1. **Women attending the congregation:** you said to card it, and it now has 8 cards.
+2. **The repentance count:** more than seventy times a day (al-Bukhārī). Another ḥadīth in Muslim says a hundred, and the card gives both.
+3. **Ibn ʿUmar → Ibn ʿAmr in the wife's-complaint narration:** fixed in Notion, as you asked.
+4. **"Your mouth's wife"** is read as "your wife's mouth".
+5. **Ties of kinship:** kept as "even when the other cuts them off", which you confirmed.
+6. **Arbaʿīn 18:** you asked for its own Arabic cards too, so it has a cloze and a recite card alongside the link to Riyāḍ 61.
+7. **The photo (p. 126):**
+   - **In Notion:** the photo is replaced with notes on the chapter's full title and its verses, with the footnotes nested under them, in your format.
+   - **Carded:** 13 cards from those notes, and three footnote words as vocab (أُسْوَة, حَرَج, شَجَرَ بَيْنَهُمْ).
+   - **Left out:** ḥadīth 155 at the top of the page, which ends the previous chapter, and footnote 7 and the end of footnote 6, which run onto the next page.
+8. **Mine:** the narrator of Arbaʿīn 16 (Abū Hurayrah), the verse reference for iḥsān (al-Naḥl 90), and the link cards to Arbaʿīn 9 and 28.
+9. **"Although all of these aḥādīth are ḍaʿīf"** is carded as your class said it. But "their houses are better for them" (Abū Dāwūd) is graded authentic by many scholars, so "all of them" may be stronger than your teacher meant.
+10. **Two Qudūrī cards updated** to match your fuller notes: qud-439 and qud-440.

@@ -3,7 +3,7 @@
  "topic": "sarf",
  "session": "redo-nov27",
  "source": "IOK Arabic — Ṣarf, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 398,
+ "expected_count": 399,
  "cards": [
   {
    "type": "basic",
@@ -4820,6 +4820,19 @@
     "sarf-ajwaf"
    ],
    "id": "srf-398"
+  },
+  {
+   "type": "cloze",
+   "text": "The ajwaf's three verbs to memorise, one per bāb: {{c1::<bdi>قَالَ يَقُولُ</bdi>}} (naṣara), {{c2::<bdi>بَاعَ يَبِيعُ</bdi>}} (ḍaraba) and {{c3::<bdi>خَافَ يَخَافُ</bdi>}} (samiʿa).",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "science": "Ṣarf › 17 · The ajwaf",
+   "id": "srf-399"
   }
  ]
 }

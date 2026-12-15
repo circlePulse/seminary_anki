@@ -7962,7 +7962,307 @@
    ],
    "source": "Vocabulary list supplied 2026-12-03",
    "id": "voc-558"
+  },
+  {
+   "type": "bidir",
+   "term": "صَمَتَ",
+   "meaning": "to be silent, to keep quiet",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "arbaeen",
+    "h15"
+   ],
+   "source": "Arbaʿīn vocab, class notes to 2026-12-14",
+   "id": "voc-559"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">صَمَتَ — {{c1::يَصْمُتُ}} — {{c2::اُصْمُتْ}} — {{c3::صَمْت}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "arbaeen",
+    "h15"
+   ],
+   "source": "Arbaʿīn vocab, class notes to 2026-12-14",
+   "id": "voc-560"
+  },
+  {
+   "type": "bidir",
+   "term": "أُلْفَة",
+   "meaning": "familiarity, friendliness: being easy to get along with",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "isms",
+    "arbaeen",
+    "h15"
+   ],
+   "source": "Arbaʿīn vocab, class notes to 2026-12-14",
+   "id": "voc-561"
+  },
+  {
+   "type": "bidir",
+   "term": "أَحَدَّ",
+   "meaning": "to sharpen (a blade)",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn vocab, class notes to 2026-12-14",
+   "id": "voc-562"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">أَحَدَّ — {{c1::يُحِدُّ}} — {{c2::أَحِدَّ}} — {{c3::إِحْدَاد}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn vocab, class notes to 2026-12-14",
+   "id": "voc-563"
+  },
+  {
+   "type": "bidir",
+   "term": "شَفْرَة",
+   "meaning": "a blade",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "isms",
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn vocab, class notes to 2026-12-14",
+   "id": "voc-564"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">{{c2::شَفْرَة}} (مُفْرَد) — {{c1::شِفَار}} (جَمْع)</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "isms",
+    "paradigm",
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn vocab, class notes to 2026-12-14",
+   "id": "voc-565"
+  },
+  {
+   "type": "bidir",
+   "term": "أَرَاحَ",
+   "meaning": "to give rest, to spare suffering",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn vocab, class notes to 2026-12-14",
+   "id": "voc-566"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">أَرَاحَ — {{c1::يُرِيحُ}} — {{c2::أَرِحْ}} — {{c3::إِرَاحَة}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn vocab, class notes to 2026-12-14",
+   "id": "voc-567"
+  },
+  {
+   "type": "bidir",
+   "term": "أُسْوَة",
+   "meaning": "a model to follow, an example",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-sunnah"
+   ],
+   "source": "Riyāḍ al-Ṣāliḥīn, p. 126, footnotes",
+   "id": "voc-568"
+  },
+  {
+   "type": "bidir",
+   "term": "حَرَج",
+   "meaning": "tightness, discomfort; also doubt",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "isms",
+    "riyad-sunnah"
+   ],
+   "source": "Riyāḍ al-Ṣāliḥīn, p. 126, footnotes",
+   "id": "voc-569"
+  },
+  {
+   "type": "bidir",
+   "term": "شَجَرَ بَيْنَهُمْ",
+   "meaning": "it was disputed among them, it became confused for them",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-sunnah"
+   ],
+   "source": "Riyāḍ al-Ṣāliḥīn, p. 126, footnotes",
+   "id": "voc-570"
+  },
+  {
+   "type": "bidir",
+   "term": "إِرْشَاد",
+   "meaning": "guidance, directing someone (to what is right)",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "isms",
+    "masdar",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-07",
+   "id": "voc-571"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">أَرْشَدَ — {{c1::يُرْشِدُ}} — {{c2::أَرْشِدْ}} — {{c3::إِرْشَاد}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-07",
+   "id": "voc-572"
+  },
+  {
+   "type": "bidir",
+   "term": "الدَّوَام",
+   "meaning": "constancy, keeping something up",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "isms",
+    "masdar",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-07",
+   "id": "voc-573"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">دَامَ — {{c1::يَدُومُ}} — {{c2::دُمْ}} — {{c3::دَوَام}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-07",
+   "id": "voc-574"
+  },
+  {
+   "type": "bidir",
+   "term": "تَعَطَّلَ",
+   "meaning": "to be left idle, to fall into neglect",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-07",
+   "id": "voc-575"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">تَعَطَّلَ — {{c1::يَتَعَطَّلُ}} — {{c2::تَعَطَّلْ}} — {{c3::تَعَطُّل}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-07",
+   "id": "voc-576"
+  },
+  {
+   "type": "bidir",
+   "term": "إِخْلَال بِـ",
+   "meaning": "falling short in, neglecting (a duty)",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "isms",
+    "masdar",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-07",
+   "id": "voc-577"
+  },
+  {
+   "type": "cloze",
+   "text": "<div class=\"arabic\">أَخَلَّ — {{c1::يُخِلُّ}} — {{c2::أَخِلَّ}} — {{c3::إِخْلَال}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "vocab",
+    "verbs",
+    "paradigm",
+    "riyad-iqtisad"
+   ],
+   "source": "Vocabulary list supplied 2026-12-07",
+   "id": "voc-578"
   }
  ],
- "expected_count": 558
+ "expected_count": 578
 }

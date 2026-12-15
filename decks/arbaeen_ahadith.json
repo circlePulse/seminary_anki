@@ -3,7 +3,7 @@
  "topic": "arbaeen-ahadith",
  "session": "sep16",
  "source": "Arbaʿīn Ḥadīth 1 — class notes to 2026-09-16",
- "expected_count": 462,
+ "expected_count": 520,
  "cards": [
   {
    "type": "basic",
@@ -5606,7 +5606,7 @@
   },
   {
    "type": "cloze",
-   "text": "<div>The Arbaʿīn, 11 onward:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">narrator</th><th style=\"padding: 6px 8px\">on</th></tr><tr><th style=\"padding: 6px 8px\">11</th><td style=\"padding: 6px 8px\">al-Ḥasan ibn ʿAlī</td><td style=\"padding: 6px 8px\">{{c1::leave what makes you doubt for what doesn't}}</td></tr><tr><th style=\"padding: 6px 8px\">12</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c2::leaving what doesn't concern you}}</td></tr><tr><th style=\"padding: 6px 8px\">13</th><td style=\"padding: 6px 8px\">Anas ibn Mālik</td><td style=\"padding: 6px 8px\">{{c3::loving for your brother what you love for yourself}}</td></tr><tr><th style=\"padding: 6px 8px\">14</th><td style=\"padding: 6px 8px\">Ibn Masʿūd</td><td style=\"padding: 6px 8px\">{{c4::when a Muslim’s blood becomes lawful}}</td></tr></table>",
+   "text": "<div>The Arbaʿīn, 11 onward:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">narrator</th><th style=\"padding: 6px 8px\">on</th></tr><tr><th style=\"padding: 6px 8px\">11</th><td style=\"padding: 6px 8px\">al-Ḥasan ibn ʿAlī</td><td style=\"padding: 6px 8px\">{{c1::leave what makes you doubt for what doesn't}}</td></tr><tr><th style=\"padding: 6px 8px\">12</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c2::leaving what doesn't concern you}}</td></tr><tr><th style=\"padding: 6px 8px\">13</th><td style=\"padding: 6px 8px\">Anas ibn Mālik</td><td style=\"padding: 6px 8px\">{{c3::loving for your brother what you love for yourself}}</td></tr><tr><th style=\"padding: 6px 8px\">14</th><td style=\"padding: 6px 8px\">Ibn Masʿūd</td><td style=\"padding: 6px 8px\">{{c4::when a Muslim’s blood becomes lawful}}</td></tr><tr><th style=\"padding: 6px 8px\">15</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c5::speak well or keep silent; honour your neighbour and guest}}</td></tr><tr><th style=\"padding: 6px 8px\">16</th><td style=\"padding: 6px 8px\">Abū Hurayrah</td><td style=\"padding: 6px 8px\">{{c6::do not become angry}}</td></tr><tr><th style=\"padding: 6px 8px\">17</th><td style=\"padding: 6px 8px\">Shaddād ibn Aws</td><td style=\"padding: 6px 8px\">{{c7::iḥsān in all things}}</td></tr><tr><th style=\"padding: 6px 8px\">18</th><td style=\"padding: 6px 8px\">Abū Dharr and Muʿādh</td><td style=\"padding: 6px 8px\">{{c8::be mindful of Allah wherever you are}}</td></tr></table>",
    "extra": "",
    "tier": 1,
    "session": "bigpic-nov27",
@@ -6440,6 +6440,817 @@
    ],
    "source": "Arbaʿīn al-Nawawī — Ḥadīth 14, class notes 2026-12-02",
    "id": "arbh-462"
+  },
+  {
+   "type": "basic",
+   "front": "Who narrates Arbaʿīn 15, on speaking well, the neighbour and the guest?",
+   "back": "Abū Hurayrah RA",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "narrator",
+    "abu-hurayrah"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-463"
+  },
+  {
+   "type": "basic",
+   "front": "What does the Prophet ﷺ say in Arbaʿīn 15?",
+   "back": "“Whoever believes in Allah and the Last Day should say something good or keep silent; whoever believes in Allah and the Last Day should honour his neighbour; and whoever believes in Allah and the Last Day should honour his guest.”",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "text"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-464"
+  },
+  {
+   "type": "cloze",
+   "text": "Arbaʿīn 15:<div class=\"arabic\">مَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَوْمِ الآخِرِ {{c1::فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ}}، وَمَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَوْمِ الآخِرِ {{c2::فَلْيُكْرِمْ جَارَهُ}}، وَمَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَوْمِ الآخِرِ {{c3::فَلْيُكْرِمْ ضَيْفَهُ}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "matn"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-465"
+  },
+  {
+   "type": "basic",
+   "front": "Recite Arbaʿīn 15 in Arabic.",
+   "back": "<div class=\"arabic\">مَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ، وَمَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَوْمِ الآخِرِ فَلْيُكْرِمْ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ</div>",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "matn",
+    "recite"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-466"
+  },
+  {
+   "type": "basic",
+   "front": "In Arbaʿīn 15, where do these good traits come from?",
+   "back": "From the īmān in one's heart",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-467"
+  },
+  {
+   "type": "basic",
+   "front": "Among what are the traits of Arbaʿīn 15 counted?",
+   "back": "The seventy-some branches of īmān: without them, one's faith is lacking",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-468"
+  },
+  {
+   "type": "basic",
+   "front": "Why must someone who believes in Allah and the Last Day watch his tongue?",
+   "back": "He will be held to account for it: a small word can hurt badly or bring great joy, and the tongue can drag a person to Hell or lead him to Paradise",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "tongue"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-469"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ say a word spoken without much thought can do?",
+   "back": "If it pleases Allah, raise a person by degrees; if it displeases Him, throw him into the Fire",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "tongue"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-470"
+  },
+  {
+   "type": "basic",
+   "front": "Nowadays, what else counts as speech in Arbaʿīn 15?",
+   "back": "What we type: all of it is recorded by the angels",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "tongue"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-471"
+  },
+  {
+   "type": "cloze",
+   "text": "“Whoever can guarantee me what is between his {{c1::jaws}} and what is between his {{c2::legs}}, I will guarantee him Paradise.”",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "tongue"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-472"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ say throws people on their faces into the Fire?",
+   "back": "The harvests of their tongues",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "tongue"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-473"
+  },
+  {
+   "type": "cloze",
+   "text": "“A person's faith is not sound until {{c1::his heart}} is sound, and his heart is not sound until {{c2::his tongue}} is sound.”",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "tongue"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-474"
+  },
+  {
+   "type": "basic",
+   "front": "When does a person reach the reality of faith?",
+   "back": "When he controls his tongue",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "tongue"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-475"
+  },
+  {
+   "type": "basic",
+   "front": "What does being good to one's neighbours include?",
+   "back": "Helping them and treating them kindly, and not annoying or harming them",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "neighbour"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-476"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ tell Abū Dharr to do when cooking stew?",
+   "back": "Add more water, and share it with his neighbours",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "neighbour"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-477"
+  },
+  {
+   "type": "basic",
+   "front": "In our time and place, what else can good neighbourliness do?",
+   "back": "Change negative attitudes towards Islam and Muslims",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "neighbour"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-478"
+  },
+  {
+   "type": "basic",
+   "front": "Honouring a guest looks different from culture to culture. What is universal?",
+   "back": "Being welcoming, generous and pleasant, according to one's means",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15",
+    "guest"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-479"
+  },
+  {
+   "type": "basic",
+   "front": "Whom did the Prophet ﷺ say has no good in him?",
+   "back": "Someone who isn't easygoing or kind, whom people aren't comfortable with",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-480"
+  },
+  {
+   "type": "basic",
+   "front": "Who truly keeps the ties of kinship?",
+   "back": "Not the one who only returns what he gets, but the one who keeps them even when the other cuts them",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h15"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-481"
+  },
+  {
+   "type": "basic",
+   "front": "Who narrates Arbaʿīn 16, “do not become angry”?",
+   "back": "Abū Hurayrah RA",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "narrator",
+    "abu-hurayrah"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-482"
+  },
+  {
+   "type": "basic",
+   "front": "What happens in Arbaʿīn 16?",
+   "back": "A man asked the Prophet ﷺ for advice. He said: “Do not become angry.” The man asked again several times, and got the same answer",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "text"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-483"
+  },
+  {
+   "type": "basic",
+   "front": "Why does Arbaʿīn 16 matter so much?",
+   "back": "Controlling anger is a foundation of akhlāq: the evil it prevents and the good it brings are beyond imagining",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-484"
+  },
+  {
+   "type": "basic",
+   "front": "In another version of Arbaʿīn 16, what kind of advice did the man ask for?",
+   "back": "Something light and easy, so that he could act on it",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-485"
+  },
+  {
+   "type": "basic",
+   "front": "What did the man of Arbaʿīn 16 conclude when he thought it over?",
+   "back": "That anger gathers every evil",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-486"
+  },
+  {
+   "type": "basic",
+   "front": "How do some scholars describe anger?",
+   "back": "A flame from Allah's fire that takes over hearts: whoever it overcomes leans to Shayṭān's nature, for he was created from fire",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "anger"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-487"
+  },
+  {
+   "type": "cloze",
+   "text": "Two kinds of anger: {{c1::for the sake of Allah}}, which is good, as against injustice or an insult to Islam; and {{c2::for the sake of the self}}, which is bad.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "anger"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-488"
+  },
+  {
+   "type": "basic",
+   "front": "When is anger acceptable?",
+   "back": "Only at the right time, in the right place, for the right reasons and with the right intensity",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "anger"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-489"
+  },
+  {
+   "type": "basic",
+   "front": "Who is truly strong, the Prophet ﷺ said?",
+   "back": "The one who controls himself when angry",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "anger"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-490"
+  },
+  {
+   "type": "basic",
+   "front": "What does Allah give whoever swallows his anger though able to act on it?",
+   "back": "Security and faith",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "anger"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-491"
+  },
+  {
+   "type": "cloze",
+   "text": "Ways to control anger: {{c1::remember the reward for patience and swallowing anger}}; {{c2::keep silent}}; {{c3::seek refuge in Allah from Shayṭān}}; {{c4::change position, or leave}}; {{c5::make wuḍūʾ}}; and {{c6::forgive and overlook}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "anger"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-492"
+  },
+  {
+   "type": "basic",
+   "front": "A man asked how to avoid Allah's wrath. What did the Prophet ﷺ answer, and what does it show?",
+   "back": "“Do not become angry.” We receive from Allah as we treat people: whoever wants His mercy should be merciful",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "anger"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-493"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>حِلْم</bdi> (ḥilm)",
+   "back": "staying calm when provoked",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h16",
+    "terminology"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-494"
+  },
+  {
+   "type": "basic",
+   "front": "Who narrates Arbaʿīn 17, on doing everything with iḥsān?",
+   "back": "Shaddād ibn Aws RA, Abū Yaʿlā",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h17",
+    "narrator",
+    "shaddad"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-495"
+  },
+  {
+   "type": "basic",
+   "front": "Which post did ʿUmar RA give Shaddād ibn Aws RA?",
+   "back": "Governor of Ḥimṣ",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h17",
+    "narrator",
+    "shaddad"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-496"
+  },
+  {
+   "type": "basic",
+   "front": "What did Shaddād ibn Aws RA do after ʿUthmān RA was martyred?",
+   "back": "He withdrew from public life and devoted himself to worship",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h17",
+    "narrator",
+    "shaddad"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-497"
+  },
+  {
+   "type": "basic",
+   "front": "What does the Prophet ﷺ say in Arbaʿīn 17?",
+   "back": "“Allah has prescribed iḥsān in all things. So if you kill, kill well; and if you slaughter, slaughter well. Let each of you sharpen his blade and spare suffering to the animal he slaughters.”",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h17",
+    "text"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-498"
+  },
+  {
+   "type": "basic",
+   "front": "What principle does Arbaʿīn 17 set out?",
+   "back": "Iḥsān in everything: excellence in all we do, great or small, in the dīn or the dunyā",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-499"
+  },
+  {
+   "type": "basic",
+   "front": "Which two examples does Arbaʿīn 17 give of iḥsān?",
+   "back": "Killing on the battlefield, and slaughtering an animal",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-500"
+  },
+  {
+   "type": "basic",
+   "front": "Iḥsān is obligatory. Which verse shows it?",
+   "back": "“Allah commands justice, iḥsān, and giving to relatives, and forbids what is shameful, blameworthy and oppressive” (al-Naḥl 90)",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-501"
+  },
+  {
+   "type": "basic",
+   "front": "What does Arbaʿīn 17 imply about taking on responsibilities?",
+   "back": "Don't take on what you can't do with iḥsān: give everyone with a right their right (<bdi>أَعْطِ كُلَّ ذِي حَقٍّ حَقَّهُ</bdi>)",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h17"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-502"
+  },
+  {
+   "type": "basic",
+   "front": "Where does the Sharīʿah show animal rights?",
+   "back": "No needless suffering in slaughter, and no mistreatment: a woman will be punished for the cat she mistreated",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h17",
+    "animals"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-503"
+  },
+  {
+   "type": "basic",
+   "front": "Who narrates Arbaʿīn 18, “be mindful of Allah wherever you are”?",
+   "back": "Abū Dharr RA (Jundub) and Muʿādh ibn Jabal RA",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "narrator"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-504"
+  },
+  {
+   "type": "basic",
+   "front": "How early did Abū Dharr RA accept Islam, and what was he known for?",
+   "back": "Fifth to accept it. He was held up as an example of honesty, and was the first to greet the Prophet ﷺ with salām",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "narrator",
+    "abu-dharr"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-505"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ say Muʿādh ibn Jabal RA knew best?",
+   "back": "What is ḥalāl and what is ḥarām",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "narrator",
+    "muadh"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-506"
+  },
+  {
+   "type": "basic",
+   "front": "At what age did Muʿādh ibn Jabal RA accept Islam, and which expeditions did he join?",
+   "back": "At 18; all of them",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "narrator",
+    "muadh"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-507"
+  },
+  {
+   "type": "basic",
+   "front": "What does the Prophet ﷺ say in Arbaʿīn 18?",
+   "back": "“Be mindful of Allah wherever you are; follow a bad deed with a good one and it will erase it; and treat people with good character.”",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "text"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-508"
+  },
+  {
+   "type": "basic",
+   "front": "Arbaʿīn 18 is a ḥadīth you have memorised already. Where?",
+   "back": "Riyāḍ al-Ṣāliḥīn 61, in the chapter on vigilance (riyad-023, riyad-024)",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "matn",
+    "link"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-509"
+  },
+  {
+   "type": "basic",
+   "front": "Around what two things do all of Islam's teachings revolve, and how does Arbaʿīn 18 cover them?",
+   "back": "The rights we owe the Creator and the rights we owe His creation: two of its commands are for the first, one for the second",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-510"
+  },
+  {
+   "type": "basic",
+   "front": "From which root does <bdi>اتَّقَى</bdi> come, and what does it mean?",
+   "back": "<bdi>و ق ي</bdi>: to protect oneself, to make a shield",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "taqwa"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-511"
+  },
+  {
+   "type": "basic",
+   "front": "What is one shielding oneself from, with taqwā, and where does it begin?",
+   "back": "Allah's displeasure and anger; it begins with taking His existence and attributes to heart",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "taqwa"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-512"
+  },
+  {
+   "type": "basic",
+   "front": "What does Allah promise those who are mindful of Him, in al-Ṭalāq?",
+   "back": "A way out, and provision from where they don't expect; and Allah is enough for whoever trusts Him",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "taqwa"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-513"
+  },
+  {
+   "type": "basic",
+   "front": "What does “follow a bad deed with a good one” tell us about the people of taqwā?",
+   "back": "They aren't free of sin: what sets them apart is that they remember Allah at once and seek His forgiveness",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "taqwa"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-514"
+  },
+  {
+   "type": "basic",
+   "front": "In the verse on the people of taqwā who “commit a fāḥishah or wrong themselves”, what is each?",
+   "back": "A fāḥishah is a major sin; wronging oneself, a minor one",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "taqwa"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-515"
+  },
+  {
+   "type": "basic",
+   "front": "Every son of Ādam errs much. Who are the best of those who err?",
+   "back": "Those who repent again and again",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "taqwa"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-516"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ say most brings people into Paradise?",
+   "back": "Taqwā and good character",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "akhlaq"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-517"
+  },
+  {
+   "type": "basic",
+   "front": "Who are the believers most complete in faith?",
+   "back": "Those with the best character",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "akhlaq"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-518"
+  },
+  {
+   "type": "cloze",
+   "text": "Arbaʿīn 18:<div class=\"arabic\">{{c1::اتَّقِ اللهَ حَيْثُمَا كُنْتَ}}، {{c2::وَأَتْبِعِ السَّيِّئَةَ الحَسَنَةَ تَمْحُهَا}}، {{c3::وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ}}</div>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "matn"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-519"
+  },
+  {
+   "type": "basic",
+   "front": "Recite Arbaʿīn 18 in Arabic.",
+   "back": "<div class=\"arabic\">اتَّقِ اللهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الحَسَنَةَ تَمْحُهَا، وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ</div>",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "arbaeen",
+    "h18",
+    "matn",
+    "recite"
+   ],
+   "source": "Arbaʿīn al-Nawawī — Ḥadīth 15–18, class notes to 2026-12-14",
+   "id": "arbh-520"
   }
  ]
 }

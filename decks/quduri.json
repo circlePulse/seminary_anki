@@ -3,7 +3,7 @@
  "topic": "quduri",
  "session": "sep09",
  "source": "Qudūrī — Intro to Qudūrī, class notes 2026-09-09",
- "expected_count": 500,
+ "expected_count": 554,
  "cards": [
   {
    "type": "basic",
@@ -6093,7 +6093,7 @@
   {
    "type": "bidir",
    "term": "<bdi>سُجُود السَّهْو</bdi> (sujūd al-sahw)",
-   "meaning": "the prostration of forgetfulness: two sajdahs that make up for a wājib missed in the prayer",
+   "meaning": "the prostration of forgetfulness: two sajdahs that make up for forgetting a wājib, delaying it past its place, or adding something to the prayer",
    "tier": 1,
    "session": "nov30",
    "tags": [
@@ -6107,7 +6107,7 @@
   {
    "type": "basic",
    "front": "How is sujūd al-sahw done?",
-   "back": "The tashahhud and a salām; then two sajdahs; then the tashahhud again",
+   "back": "After the tashahhud of the final sitting: a salām to the right, Allāhu akbar, two sajdahs, the tashahhud again, and then both salāms",
    "tier": 1,
    "session": "nov30",
    "tags": [
@@ -6929,6 +6929,736 @@
     "positions"
    ],
    "id": "qud-500"
+  },
+  {
+   "type": "basic",
+   "front": "When the imam forgets, what must his followers do?",
+   "back": "Make sujūd al-sahw with him",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "sahw"
+   ],
+   "id": "qud-501"
+  },
+  {
+   "type": "basic",
+   "front": "When a follower forgets, who makes sujūd al-sahw?",
+   "back": "No one",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "sahw"
+   ],
+   "id": "qud-502"
+  },
+  {
+   "type": "basic",
+   "front": "Someone forgets the first sitting and starts to rise. What does he do?",
+   "back": "If he is still nearer sitting, his knees not yet lifted, he sits back down. Otherwise he carries on and makes sujūd al-sahw: going back would break a rukn, the standing, for a wājib",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "sahw"
+   ],
+   "id": "qud-503"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>He rises for a fifth rakʿah by mistake:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">before the fifth's sajdah</th><th style=\"padding: 6px 8px\">once he has made it</th></tr><tr><th style=\"padding: 6px 8px\">he skipped the final sitting</th><td style=\"padding: 6px 8px\">{{c1::he goes back to sit, and makes sujūd al-sahw}}</td><td style=\"padding: 6px 8px\">{{c2::the farḍ is void and turns voluntary: he adds a sixth}}</td></tr><tr><th style=\"padding: 6px 8px\">he had sat it, then rose</th><td style=\"padding: 6px 8px\">{{c3::he goes back, and makes sujūd al-sahw}}</td><td style=\"padding: 6px 8px\">{{c4::his farḍ is complete: he adds a sixth, and the two extra are nafl}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "sahw",
+    "quduri-overview"
+   ],
+   "science": "Qudūrī › Big picture",
+   "id": "qud-504"
+  },
+  {
+   "type": "cloze",
+   "text": "Doubt over how many rakʿahs were prayed: if it is rare, {{c1::repeat the prayer}}; if it happens often, {{c2::go by your strongest assumption}}; and with no idea at all, {{c3::build on the lower, certain number}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "sahw"
+   ],
+   "id": "qud-505"
+  },
+  {
+   "type": "basic",
+   "front": "What principle governs who may lead whom?",
+   "back": "The imam's state must be at least as strong as his followers'",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-506"
+  },
+  {
+   "type": "cloze",
+   "text": "So, behind an imam in a weaker state: {{c1::someone in wuḍūʾ may not follow a maʿdhūr}}; {{c2::a woman in purity may not follow one with istiḥāḍah}}; {{c3::someone who can recite may not follow one who can’t recite enough to fulfil the rukn}}; and {{c4::someone clothed may not follow one who is not}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-507"
+  },
+  {
+   "type": "cloze",
+   "text": "Not really exceptions: someone with {{c1::tayammum}} may lead those with wuḍūʾ, and someone who {{c2::wiped his footgear}} may lead those who washed, since each fully replaces the other; and someone standing may follow one sitting who {{c3::makes rukūʿ and sujūd}}, but not one who only gestures.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-508"
+  },
+  {
+   "type": "basic",
+   "front": "For the Ḥanafīs, who may not follow whom, by the prayer each is praying?",
+   "back": "Someone praying a farḍ may not follow one praying nafl, nor one praying a different farḍ; but someone praying nafl may follow one praying a farḍ",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah"
+   ],
+   "id": "qud-509"
+  },
+  {
+   "type": "basic",
+   "front": "What do the Shāfiʿīs and Ḥanbalīs say about following an imam who prays a different prayer?",
+   "back": "All three cases are fine",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah",
+    "ikhtilaf"
+   ],
+   "id": "qud-510"
+  },
+  {
+   "type": "basic",
+   "front": "A follower learns afterwards that his imam wasn't in a state of purity. What do the Ḥanafīs say?",
+   "back": "He must repeat the prayer; the other schools disagree",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "imamah",
+    "ikhtilaf"
+   ],
+   "id": "qud-511"
+  },
+  {
+   "type": "basic",
+   "front": "What does al-Qudūrī say about women attending the congregation?",
+   "back": "It is disliked",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "women"
+   ],
+   "id": "qud-512"
+  },
+  {
+   "type": "basic",
+   "front": "For Abū Ḥanīfah, which prayers may an elderly woman attend without dislike, and what do the Ṣāḥibān say?",
+   "back": "Fajr, Maghrib and ʿIshāʾ; the Ṣāḥibān: all of them",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "women",
+    "ikhtilaf"
+   ],
+   "id": "qud-513"
+  },
+  {
+   "type": "basic",
+   "front": "What did ʿUmar RA wish about women and the masjid, as fitan spread?",
+   "back": "That they would pray at home; though his own wife still came to the masjid",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "women"
+   ],
+   "id": "qud-514"
+  },
+  {
+   "type": "basic",
+   "front": "What did ʿĀʾishah RA say about women coming to the masjid in later times?",
+   "back": "That if the Prophet ﷺ had seen how things were, he would have told them not to come",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "women"
+   ],
+   "id": "qud-515"
+  },
+  {
+   "type": "basic",
+   "front": "What is said of the reward for a woman praying at home, and how strong is the evidence?",
+   "back": "That it is greater; though the class noted the ḥadīth for it are weak",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "women"
+   ],
+   "id": "qud-516"
+  },
+  {
+   "type": "basic",
+   "front": "How far have some scholars gone on women attending the masjid?",
+   "back": "Some valid opinions, past and present, prohibit it",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "women"
+   ],
+   "id": "qud-517"
+  },
+  {
+   "type": "basic",
+   "front": "What is the class's position on women and the masjid today, and why?",
+   "back": "Keeping sisters away does more harm than good: where ḥarām is everywhere, they need tarbiyah, so the next generation is raised on the dīn",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "women"
+   ],
+   "id": "qud-518"
+  },
+  {
+   "type": "basic",
+   "front": "Why can the ruling on women attending change, and what is Sh. Furhan's view?",
+   "back": "It rests on a rationale, and the rationale can change. Sh. Furhan holds that attending is actually encouraged in minority communities",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "jamaah",
+    "women"
+   ],
+   "id": "qud-519"
+  },
+  {
+   "type": "cloze",
+   "text": "Disliked in prayer: {{c1::playing with one’s clothes, or fidgeting}}; {{c2::cracking the knuckles}}; {{c3::interlocking the fingers}}; {{c4::hands on the hips}}; {{c5::sitting like a dog}}; and {{c6::sitting cross-legged without an excuse}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "makruhat"
+   ],
+   "id": "qud-520"
+  },
+  {
+   "type": "basic",
+   "front": "When may one move the pebbles where he prostrates?",
+   "back": "Only if he can't make sajdah on them, and then he levels them once",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "makruhat"
+   ],
+   "id": "qud-521"
+  },
+  {
+   "type": "basic",
+   "front": "Why is it disliked to drape a garment over the head or shoulders without putting the arms in the sleeves?",
+   "back": "It distracts, needing constant adjustment",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "makruhat"
+   ],
+   "id": "qud-522"
+  },
+  {
+   "type": "basic",
+   "front": "Why was rolling up the sleeves in prayer disliked?",
+   "back": "It was a sign of arrogance then, though hardly now",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "makruhat"
+   ],
+   "id": "qud-523"
+  },
+  {
+   "type": "basic",
+   "front": "Why shouldn't a man tie his hair back in prayer?",
+   "back": "His hair should prostrate with him",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "makruhat"
+   ],
+   "id": "qud-524"
+  },
+  {
+   "type": "basic",
+   "front": "Turning to look right or left is disliked. What actually breaks the prayer?",
+   "back": "Turning the chest away from the qiblah",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "makruhat"
+   ],
+   "id": "qud-525"
+  },
+  {
+   "type": "basic",
+   "front": "Returning a salām during prayer: what does each way do?",
+   "back": "By tongue, it breaks the prayer; by hand, it is disliked but doesn't",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "makruhat"
+   ],
+   "id": "qud-526"
+  },
+  {
+   "type": "basic",
+   "front": "What does eating or drinking in prayer do?",
+   "back": "Breaks it",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "makruhat"
+   ],
+   "id": "qud-527"
+  },
+  {
+   "type": "basic",
+   "front": "Someone praying alone loses his wuḍūʾ without meaning to. What may he do?",
+   "back": "Leave, make wuḍūʾ and carry on where he stopped, if he did nothing else that breaks a prayer; though starting again is much better",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "breaking"
+   ],
+   "id": "qud-528"
+  },
+  {
+   "type": "basic",
+   "front": "An imam loses his wuḍūʾ during the prayer. What does he do?",
+   "back": "Puts someone in his place, usually by drawing a man forward from the row behind, makes wuḍūʾ, and builds on his prayer",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "breaking"
+   ],
+   "id": "qud-529"
+  },
+  {
+   "type": "basic",
+   "front": "Someone loses his wuḍūʾ in the final sitting, after the length of the tashahhud. What does he do?",
+   "back": "Makes wuḍūʾ and gives the salām",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "breaking"
+   ],
+   "id": "qud-530"
+  },
+  {
+   "type": "basic",
+   "front": "At that point, someone breaks his wuḍūʾ on purpose, or speaks. What of his prayer?",
+   "back": "It is complete, since every rukn is done; but he must repeat it",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "breaking"
+   ],
+   "id": "qud-531"
+  },
+  {
+   "type": "basic",
+   "front": "Someone has a wet dream while asleep in prayer, or goes mad, faints or laughs aloud. What must he do?",
+   "back": "Make wuḍūʾ, and ghusl if needed, and repeat the prayer",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "breaking"
+   ],
+   "id": "qud-532"
+  },
+  {
+   "type": "basic",
+   "front": "What happens to someone's tayammum if he finds water during the prayer?",
+   "back": "It is lost",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "breaking"
+   ],
+   "id": "qud-533"
+  },
+  {
+   "type": "basic",
+   "front": "What are the twelve issues, and how do Abū Ḥanīfah and the Ṣāḥibān differ over them?",
+   "back": "Twelve things that can happen after every rukn is done, before the salām: Abū Ḥanīfah says the prayer is void, the Ṣāḥibān that it is complete",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "breaking",
+    "ikhtilaf"
+   ],
+   "id": "qud-534"
+  },
+  {
+   "type": "cloze",
+   "text": "Some of the twelve issues: {{c1::he sees water, after tayammum}}; {{c2::his time for wiping the footgear ends}}; {{c3::he can now bow and prostrate, after praying by gestures}}; {{c4::he remembers a prayer he owed before this one}}; {{c5::the sun rises during Fajr}}; and {{c6::ʿAṣr comes in during Jumuʿah}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "breaking",
+    "ikhtilaf"
+   ],
+   "id": "qud-535"
+  },
+  {
+   "type": "basic",
+   "front": "What practical difference does the disagreement over the twelve issues make?",
+   "back": "None: the salām is wājib, so the prayer is repeated either way",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "breaking",
+    "ikhtilaf"
+   ],
+   "id": "qud-536"
+  },
+  {
+   "type": "basic",
+   "front": "What is the ruling on making up missed prayers, and on keeping them in order?",
+   "back": "Both are wājib",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "qada"
+   ],
+   "id": "qud-537"
+  },
+  {
+   "type": "cloze",
+   "text": "The order of missed prayers is dropped {{c1::when one forgets}}; {{c2::when time is short and one fears missing the current prayer}}; and {{c3::when they are many: six or more}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "qada"
+   ],
+   "id": "qud-538"
+  },
+  {
+   "type": "basic",
+   "front": "You owe a missed prayer and a congregation is starting. What happens to the order?",
+   "back": "Nothing changes: a congregation is no reason to delay the make-up",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "qada"
+   ],
+   "id": "qud-539"
+  },
+  {
+   "type": "basic",
+   "front": "When should a missed prayer be made up?",
+   "back": "As soon as one remembers it",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "qada"
+   ],
+   "id": "qud-540"
+  },
+  {
+   "type": "basic",
+   "front": "Someone hasn't prayed for years. What do the majority say, and what does a minority say?",
+   "back": "The majority: estimate what was missed and make it up over a lifetime, as far as possible. A minority: repentance alone",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "qada",
+    "ikhtilaf"
+   ],
+   "id": "qud-541"
+  },
+  {
+   "type": "basic",
+   "front": "Which sunnah prayers may be made up?",
+   "back": "Fajr's, it is so stressed, and the four before Ẓuhr",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "qada"
+   ],
+   "id": "qud-542"
+  },
+  {
+   "type": "cloze",
+   "text": "Makrūh taḥrīman: praying {{c1::while the sun rises or sets, except that day’s ʿAṣr}}, or {{c2::when it is at its zenith}}; nor a janāzah or a sajdah of recitation then. Makrūh tanzīhan, for voluntary prayers: {{c3::after Fajr until sunrise}}; {{c4::after ʿAṣr until sunset}}; {{c5::after true dawn, besides Fajr’s two sunnah}}; and {{c6::before Maghrib}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "times",
+    "makruhat"
+   ],
+   "id": "qud-543"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>نَافِلَة</bdi> (nāfilah), pl. <bdi>نَوَافِل</bdi>",
+   "meaning": "a voluntary prayer, something extra: either muʾakkadah or ghayr muʾakkadah",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil",
+    "terms"
+   ],
+   "id": "qud-544"
+  },
+  {
+   "type": "cloze",
+   "text": "The twelve rakʿahs of sunnah muʾakkadah: {{c1::two before Fajr}}; {{c2::four before Ẓuhr and two after}}; {{c3::two after Maghrib}}; and {{c4::two after ʿIshāʾ}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil"
+   ],
+   "id": "qud-545"
+  },
+  {
+   "type": "cloze",
+   "text": "Sunnah ghayr muʾakkadah: {{c1::four before ʿAṣr, or two}}; {{c2::four before ʿIshāʾ}}; and {{c3::four after ʿIshāʾ}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil"
+   ],
+   "id": "qud-546"
+  },
+  {
+   "type": "basic",
+   "front": "How many rakʿahs of voluntary prayer by day may one pray with one salām?",
+   "back": "Two, or four; more than that is disliked",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil"
+   ],
+   "id": "qud-547"
+  },
+  {
+   "type": "basic",
+   "front": "How many rakʿahs of tahajjud may one pray with one salām, for Abū Ḥanīfah and for the Ṣāḥibān?",
+   "back": "Abū Ḥanīfah: up to eight, more being disliked. The Ṣāḥibān: no more than two",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil",
+    "ikhtilaf"
+   ],
+   "id": "qud-548"
+  },
+  {
+   "type": "basic",
+   "front": "In which rakʿahs is recitation wājib, in a voluntary prayer and in witr?",
+   "back": "In every one of them",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil"
+   ],
+   "id": "qud-549"
+  },
+  {
+   "type": "basic",
+   "front": "Someone starts a voluntary prayer and then breaks it. What must he do?",
+   "back": "Make it up: for the Ḥanafīs, a voluntary act once begun must be made up if broken",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil"
+   ],
+   "id": "qud-550"
+  },
+  {
+   "type": "basic",
+   "front": "Someone breaks a four-rakʿah voluntary prayer in its second pair. How much does he make up?",
+   "back": "Two: each pair is a prayer of its own. Abū Yūsuf disagrees",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil",
+    "ikhtilaf"
+   ],
+   "id": "qud-551"
+  },
+  {
+   "type": "basic",
+   "front": "Which prayers may be prayed sitting, with no excuse?",
+   "back": "Any voluntary prayer",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil"
+   ],
+   "id": "qud-552"
+  },
+  {
+   "type": "basic",
+   "front": "Someone begins a voluntary prayer standing, then sits. What do Abū Ḥanīfah and the Ṣāḥibān say?",
+   "back": "Abū Ḥanīfah: it is fine. The Ṣāḥibān: only with an excuse",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil",
+    "ikhtilaf"
+   ],
+   "id": "qud-553"
+  },
+  {
+   "type": "basic",
+   "front": "How may one pray a voluntary prayer on a riding animal?",
+   "back": "Facing wherever it goes, with gestures of the head; outside the city, though the commentators agree it doesn't matter",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "quduri",
+    "salah",
+    "nawafil"
+   ],
+   "id": "qud-554"
   }
  ]
 }

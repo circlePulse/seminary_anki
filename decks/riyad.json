@@ -3,7 +3,7 @@
  "topic": "riyad-intro",
  "session": "sep08",
  "source": "Riyāḍ al-Ṣāliḥīn — class notes to 2026-09-08",
- "expected_count": 140,
+ "expected_count": 199,
  "cards": [
   {
    "type": "basic",
@@ -2042,6 +2042,856 @@
    ],
    "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
    "id": "riyad-141"
+  },
+  {
+   "type": "basic",
+   "front": "What is ikhlāṣ?",
+   "back": "Intending only Allah's pleasure by one's words and deeds, not people's praise",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-ikhlas",
+    "definition"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Sincerity",
+   "id": "riyad-142"
+  },
+  {
+   "type": "basic",
+   "front": "What happens in the ḥadīth of the destroyed army?",
+   "back": "An army will be destroyed. ʿĀʾishah asked about those in it who weren't fighting, such as traders; the Prophet ﷺ said they would be raised according to their intentions",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-ikhlas",
+    "destroyed-army"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Sincerity",
+   "id": "riyad-143"
+  },
+  {
+   "type": "basic",
+   "front": "What warning does the ḥadīth of the destroyed army carry?",
+   "back": "To those who help oppressors, even if they don't do the evil themselves; though there's no blame on someone forced",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-ikhlas",
+    "destroyed-army"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Sincerity",
+   "id": "riyad-144"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ say, on expeditions, of people left behind in Madīnah?",
+   "back": "Those who meant to come but were held back by a valid excuse had the full reward of those on the expedition",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-ikhlas",
+    "held-back"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Sincerity",
+   "id": "riyad-145"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows you can earn the full reward of a deed you were held back from?",
+   "back": "Those held back in Madīnah",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-ikhlas",
+    "held-back",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Sincerity",
+   "id": "riyad-146"
+  },
+  {
+   "type": "basic",
+   "front": "What is better than giving most of your estate away?",
+   "back": "Leaving your heirs self-sufficient",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-ikhlas",
+    "heirs"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Sincerity",
+   "id": "riyad-147"
+  },
+  {
+   "type": "basic",
+   "front": "What reward is there for something small given for Allah's pleasure?",
+   "back": "It is always rewarded, even a morsel you put in your wife's mouth",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-ikhlas",
+    "heirs"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Sincerity",
+   "id": "riyad-148"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows that even feeding your wife earns reward?",
+   "back": "Leaving your heirs well off",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-ikhlas",
+    "heirs",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Sincerity",
+   "id": "riyad-149"
+  },
+  {
+   "type": "basic",
+   "front": "How many times a day did the Prophet ﷺ seek forgiveness and repent?",
+   "back": "More than seventy times; in another ḥadīth, a hundred",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-tawbah",
+    "prophets-istighfar"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Repentance",
+   "id": "riyad-150"
+  },
+  {
+   "type": "basic",
+   "front": "How happy is Allah with a servant's repentance?",
+   "back": "Happier than a man who lost his camel in the desert, thought he would die, and then found it",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-tawbah",
+    "lost-camel"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Repentance",
+   "id": "riyad-151"
+  },
+  {
+   "type": "basic",
+   "front": "Until when is repentance accepted?",
+   "back": "Until the sun rises from the west",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-tawbah",
+    "sun-from-west"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Repentance",
+   "id": "riyad-152"
+  },
+  {
+   "type": "basic",
+   "front": "What do the angels do for the seeker of knowledge?",
+   "back": "Lower their wings for him, pleased with what he seeks",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-tawbah",
+    "seeker"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Repentance",
+   "id": "riyad-153"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ tell those who feared they couldn't keep up in good deeds?",
+   "back": "A person will be with those he loves",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-tawbah",
+    "with-whom-you-love"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Repentance",
+   "id": "riyad-154"
+  },
+  {
+   "type": "cloze",
+   "text": "Whoever seeks to be chaste, Allah {{c1::makes chaste}}; whoever seeks to be self-sufficient, Allah {{c2::makes self-sufficient}}; whoever strives for patience, Allah {{c3::makes patient}}; and no one is given anything {{c4::better and vaster than patience}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sabr",
+    "chastity"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Patience",
+   "id": "riyad-155"
+  },
+  {
+   "type": "basic",
+   "front": "What self-sufficiency does that ḥadīth mean?",
+   "back": "Not the false sense of needing no one, but the legitimate wish not to lean too much on others",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sabr",
+    "chastity"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Patience",
+   "id": "riyad-156"
+  },
+  {
+   "type": "basic",
+   "front": "Why is the believer's affair amazing?",
+   "back": "All of it is good, and only for him: in joy he is thankful, and in hardship patient, and both are good for him",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sabr",
+    "amazing-believer"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Patience",
+   "id": "riyad-157"
+  },
+  {
+   "type": "basic",
+   "front": "When is patience truly tested?",
+   "back": "At the first strike of calamity. Patience later still counts, but the first reaction is the real test",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sabr",
+    "first-strike"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Patience",
+   "id": "riyad-158"
+  },
+  {
+   "type": "basic",
+   "front": "What recompense does Allah promise a believer whose beloved He takes, and who seeks the reward?",
+   "back": "Only Paradise",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sabr",
+    "taken-beloved"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Patience",
+   "id": "riyad-159"
+  },
+  {
+   "type": "basic",
+   "front": "In another narration, how did the Prophet ﷺ bring Ibn ʿAmr down on completing the Qurʾān?",
+   "back": "From once a month to every twenty days, then ten, then seven, and no faster",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-160"
+  },
+  {
+   "type": "basic",
+   "front": "What is the seven-day limit on completing the Qurʾān meant to guide towards?",
+   "back": "Reflecting on the Qurʾān",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-161"
+  },
+  {
+   "type": "basic",
+   "front": "How much should one recite, by the preferred opinion?",
+   "back": "As much as one can keep up consistently, whether energetic or not, so long as no duty is neglected",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-162"
+  },
+  {
+   "type": "basic",
+   "front": "How should someone with public duties, such as leading or teaching, set his recitation?",
+   "back": "At an amount he can keep up without compromising those duties",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-163"
+  },
+  {
+   "type": "basic",
+   "front": "How much did the salaf cut down their recitation?",
+   "back": "It varied with each one's circumstances, understanding and responsibilities",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-164"
+  },
+  {
+   "type": "basic",
+   "front": "What does “your child has a right over you” make wājib on the father?",
+   "back": "Cultivating good character in his child and teaching him the religious duties he needs, before puberty; and on every guardian",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast",
+    "children"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-165"
+  },
+  {
+   "type": "basic",
+   "front": "On whom else did al-Shāfiʿī and his school place a child's education?",
+   "back": "The mother, if there is no father",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast",
+    "children"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-166"
+  },
+  {
+   "type": "basic",
+   "front": "Who pays for a child's education?",
+   "back": "The child, from his own wealth, such as an inheritance; if he has none, whoever must provide for him",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast",
+    "children"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-167"
+  },
+  {
+   "type": "basic",
+   "front": "“There is no fasting for one who fasts continuously.” How can it be read?",
+   "back": "As a statement, or as a duʿāʾ against him",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-168"
+  },
+  {
+   "type": "basic",
+   "front": "How did Dāwūd pray at night, and what came of it?",
+   "back": "He slept half the night, prayed a third, and slept a sixth; and he never fled when he met the enemy",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-169"
+  },
+  {
+   "type": "basic",
+   "front": "How did the wife of the Companion who vowed to fast every day complain to his father?",
+   "back": "With praise that was really reproach: an excellent man, who hadn't shared her bed or uncovered her veil since she came. Her way of putting it shows her adab",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-170"
+  },
+  {
+   "type": "basic",
+   "front": "What did the Prophet ﷺ advise the Companion who vowed to fast every day?",
+   "back": "To treat his wife kindly, and to be moderate in worship",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "vow-to-fast"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-171"
+  },
+  {
+   "type": "basic",
+   "front": "What happens in the ḥadīth of Ḥanẓalah's fear?",
+   "back": "Ḥanẓalah feared he was a hypocrite: with the Prophet ﷺ, Paradise and Hell were as if before his eyes, but with his family and work he forgot much. Abū Bakr felt the same. The Prophet ﷺ said that if they stayed in that state, the angels would shake their hands; but there is a time for this and a time for that",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "hanzalah"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-172"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth shows there's a time for worship and remembrance, and a time for worldly duties?",
+   "back": "Ḥanẓalah's fear",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-iqtisad",
+    "hanzalah",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Moderation in worship",
+   "id": "riyad-173"
+  },
+  {
+   "type": "basic",
+   "front": "What happens in the ḥadīth “leave me with what I leave you”?",
+   "back": "The Prophet ﷺ told them not to ask about what he hadn't instructed: earlier nations were destroyed by excessive questions and disputing their prophets. What he forbids, avoid; what he commands, do as much as you can",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "leave-me"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-174"
+  },
+  {
+   "type": "basic",
+   "front": "How far must you carry out a command, or avoid a prohibition?",
+   "back": "As far as you are able",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "leave-me"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-175"
+  },
+  {
+   "type": "cloze",
+   "text": "Excessive and hypothetical questions were forbidden because {{c1::they might bring a prohibition that causes hardship}}; {{c2::the answer might be something the asker dislikes, and distress him}}; and {{c3::they burdened the Prophet ﷺ}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "leave-me"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-176"
+  },
+  {
+   "type": "basic",
+   "front": "“Leave me with what I leave you” is also in the Arbaʿīn. Which one?",
+   "back": "Arbaʿīn 9",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "leave-me",
+    "link"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-177"
+  },
+  {
+   "type": "basic",
+   "front": "What happens in the ḥadīth of the farewell admonition?",
+   "back": "The Prophet ﷺ gave a moving admonition, and they asked for advice as from one bidding farewell. He said: taqwā; hear and obey even an Abyssinian slave in charge of you; whoever lives will see much disagreement, so hold to my Sunnah and that of the rightly guided caliphs, bite on it with your molars, and beware of new matters: every bidʿah is misguidance",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-178"
+  },
+  {
+   "type": "basic",
+   "front": "What does “bite on it with your molars” mean?",
+   "back": "Hold on with full seriousness, like someone clenching something in his teeth for fear it will be pulled away: the strongest grip there is",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-179"
+  },
+  {
+   "type": "basic",
+   "front": "What is a bidʿah, in the technical sense, according to Ibn Rajab?",
+   "back": "Something newly introduced with no foundation in the Sharīʿah",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-180"
+  },
+  {
+   "type": "basic",
+   "front": "Something new that has a foundation in the Sharīʿah: in what sense is it a bidʿah?",
+   "back": "Only linguistically, not technically",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-181"
+  },
+  {
+   "type": "basic",
+   "front": "When the salaf called some innovations good, in what sense did they mean bidʿah?",
+   "back": "The linguistic sense",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-182"
+  },
+  {
+   "type": "basic",
+   "front": "What did ʿUmar RA say of the congregational tarāwīḥ he established?",
+   "back": "“What an excellent bidʿah this is”",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-183"
+  },
+  {
+   "type": "basic",
+   "front": "Who added the first adhān of Jumuʿah, and why?",
+   "back": "ʿUthmān RA, for the people's need. ʿAlī RA kept it, and Muslims still do",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-184"
+  },
+  {
+   "type": "basic",
+   "front": "Why aren't microphones, or the lines on a masjid's carpet, a bidʿah?",
+   "back": "They are means to something already legislated, not new acts of worship; and means take the ruling of their ends",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-185"
+  },
+  {
+   "type": "basic",
+   "front": "Which ḥadīth says every religious innovation is misguidance?",
+   "back": "The farewell admonition",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-186"
+  },
+  {
+   "type": "basic",
+   "front": "The farewell admonition is also in the Arbaʿīn. Which one?",
+   "back": "Arbaʿīn 28",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "farewell",
+    "link"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-187"
+  },
+  {
+   "type": "basic",
+   "front": "What is the chapter on adhering to the Sunnah called in full?",
+   "back": "The command to preserve the Sunnah and its etiquettes",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-188"
+  },
+  {
+   "type": "basic",
+   "front": "What does al-Ḥashr 7 tell you to do with what the Messenger ﷺ brings?",
+   "back": "Take whatever he gives you, and abstain from whatever he forbids you",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-189"
+  },
+  {
+   "type": "basic",
+   "front": "Al-Najm 3–4, “he does not speak from his own desire”, shows that revelation is of two kinds. What are they?",
+   "back": "Recited revelation (waḥy matluww): the Qurʾān. Conveyed revelation (waḥy muballagh): the purified Sunnah",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-190"
+  },
+  {
+   "type": "basic",
+   "front": "Which verse shows that the Sunnah is revelation too?",
+   "back": "Al-Najm 3–4: “he does not speak from his own desire; it is only revelation revealed”",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-191"
+  },
+  {
+   "type": "basic",
+   "front": "According to Āl ʿImrān 31, how does one show love for Allah, and what follows?",
+   "back": "By following the Prophet ﷺ: then Allah loves him and forgives his sins",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-192"
+  },
+  {
+   "type": "basic",
+   "front": "In “you have in the Messenger of Allah an excellent uswah” (al-Aḥzāb 21), what is an uswah, and for whom is he one?",
+   "back": "A righteous model to follow; for whoever hopes in Allah and the Last Day",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-193"
+  },
+  {
+   "type": "cloze",
+   "text": "Al-Nisāʾ 65: they will not believe until they {{c1::make you judge in what they dispute among themselves}}, then {{c2::find no discomfort in themselves over what you decide}}, and {{c3::submit fully}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-194"
+  },
+  {
+   "type": "basic",
+   "front": "In al-Nisāʾ 65, what do shajara (what they dispute) and ḥaraj (discomfort) mean?",
+   "back": "Shajara: what became confusing and unclear to them. Ḥaraj: tightness, or doubt",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-195"
+  },
+  {
+   "type": "basic",
+   "front": "In al-Nisāʾ 59, “refer it to Allah and the Messenger”: what does that mean, the scholars said?",
+   "back": "Refer it to the Book and the Sunnah",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-196"
+  },
+  {
+   "type": "basic",
+   "front": "Which verse says that whoever obeys the Messenger ﷺ has obeyed Allah?",
+   "back": "Al-Nisāʾ 80",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat",
+    "reverse"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-197"
+  },
+  {
+   "type": "basic",
+   "front": "What does al-Shūrā 52–53 say the Prophet ﷺ guides to?",
+   "back": "A straight path: the path of Allah",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-198"
+  },
+  {
+   "type": "basic",
+   "front": "What does al-Nūr 63 warn those who go against his command of, and what does it show?",
+   "back": "A trial, or a painful punishment: so acting on the Sunnah is obligatory",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-199"
+  },
+  {
+   "type": "basic",
+   "front": "What does al-Aḥzāb 34 tell the Prophet's ﷺ wives to remember?",
+   "back": "What is recited in their houses of Allah's verses and the wisdom",
+   "tier": 1,
+   "session": "dec15",
+   "tags": [
+    "riyad",
+    "riyad-sunnah",
+    "ayat",
+    "ayat"
+   ],
+   "science": "Riyāḍ al-Ṣāliḥīn · Adhering to the Sunnah",
+   "id": "riyad-200"
   }
  ]
 }

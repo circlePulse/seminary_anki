@@ -60,6 +60,7 @@ since `drafts/bigpicture_2026-11-27.py`). A new course gets its first set with i
 | qud-433 | map (tree) | Fiqh's three categories, and the books of al-Qudūrī taught so far | A branch for each new book (kitāb) |
 | qud-434 | map (tree) | Ṭahārah, and what removes each impurity: wuḍūʾ, footgear, ghusl, tayammum, ṭahūr water | New lines only if more purity rulings are taught |
 | qud-435 | map (table) | The acts of prayer by level: shurūṭ, arkān, wājib, sunnah, and what missing each does (column added 2026-11-30) | Better examples as the description of prayer goes on |
+| qud-504 | map (table) | Rising to a fifth rakʿah: skipped or sat the final sitting, before or after the fifth's sajdah | Stable |
 | qud-487 | link (table) | Witr, Ḥanafī and Shāfiʿī: ruling, rakʿahs, qunūt | Stable |
 | qud-436 | link | The taḥrīmah is in both the shurūṭ and the arkān lists | Stable |
 | qud-437 | link | Kitāb al-ṭahārah serves the prayer's first condition | Stable |
@@ -69,7 +70,7 @@ since `drafts/bigpicture_2026-11-27.py`). A new course gets its first set with i
 | id | kind | what it shows | grows with |
 |---|---|---|---|
 | arbh-402 | map (table) | Ḥadīth 1–10 by narrator and subject | Complete |
-| arbh-403 | map (table) | Ḥadīth 11 onward by narrator and subject (to 14) | A row for each new ḥadīth up to 20, then a new table for 21–30 |
+| arbh-403 | map (table) | Ḥadīth 11 onward by narrator and subject (to 18) | A row for each new ḥadīth up to 20, then a new table for 21–30 |
 | arbh-404 | map (list) | Ḥadīth Jibrīl's four questions, tied to Ḥadīth 3 | A line when a later ḥadīth details another part |
 | arbh-405 | link | Ḥadīth 11 and Ḥadīth 6 both say to keep away from what is doubtful | Stable |
 | arb-070 | map (table) | The history of ḥadīth, from the Companions' ṣaḥīfahs to al-Nawawī | Stable |

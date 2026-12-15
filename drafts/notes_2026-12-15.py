@@ -1,7 +1,7 @@
 """Everything new in the seminary notes from 2026-12-03 to 2026-12-15 (the UCI decks left out, as asked):
 Arbaʿīn 15–18; Qudūrī from fixing the prayer through the nawāfil; Riyāḍ's review of sincerity, repentance and patience,
 the rest of moderation in worship and the new chapter on adhering to the Sunnah; their vocab; and one Ṣarf line.
-Ḥafṣ had no changes. Women attending the congregation stays held back ("Don't card yet").
+Ḥafṣ had no changes. Women attending the congregation is carded too, at the user's word (2026-12-15).
   python3 drafts/notes_2026-12-15.py OUTDIR    scratch decks in OUTDIR/x/, and the draft report
   python3 drafts/notes_2026-12-15.py --write   append to the decks and apply the edits (after approval)"""
 import json, os, re, sys
@@ -173,6 +173,10 @@ A(18, "Every son of Ādam errs much. Who are the best of those who err?", "Those
 A(18, "What did the Prophet ﷺ say most brings people into Paradise?", "Taqwā and good character", ("akhlaq",))
 A(18, "Who are the believers most complete in faith?", "Those with the best character", ("akhlaq",))
 
+H18 = ("اتَّقِ اللهَ حَيْثُمَا كُنْتَ", "وَأَتْبِعِ السَّيِّئَةَ الحَسَنَةَ تَمْحُهَا", "وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ")
+AC(18, "Arbaʿīn 18:" + ar("، ".join(k(i, x) for i, x in enumerate(H18, 1))), ("matn",))
+A(18, "Recite Arbaʿīn 18 in Arabic.", ar("، ".join(H18)), ("matn", "recite"))
+
 # ---- vocab from Arbaʿīn
 AV = "Arbaʿīn vocab, class notes to 2026-12-14"
 
@@ -323,6 +327,33 @@ R(*SU, "farewell", "The farewell admonition is also in the Arbaʿīn. Which one?
   extra=("link",))
 
 
+AY = ("ayat",)
+R(*SU, "ayat", "What is the chapter on adhering to the Sunnah called in full?",
+  "The command to preserve the Sunnah and its etiquettes", extra=AY)
+R(*SU, "ayat", "What does al-Ḥashr 7 tell you to do with what the Messenger ﷺ brings?",
+  "Take whatever he gives you, and abstain from whatever he forbids you", extra=AY)
+R(*SU, "ayat", "Al-Najm 3–4, “he does not speak from his own desire”, shows that revelation is of two kinds. What are they?",
+  "Recited revelation (waḥy matluww): the Qurʾān. Conveyed revelation (waḥy muballagh): the purified Sunnah", extra=AY)
+R(*SU, "ayat", "Which verse shows that the Sunnah is revelation too?", "Al-Najm 3–4: “he does not speak from his own "
+  "desire; it is only revelation revealed”", extra=AY + ("reverse",))
+R(*SU, "ayat", "According to Āl ʿImrān 31, how does one show love for Allah, and what follows?",
+  "By following the Prophet ﷺ: then Allah loves him and forgives his sins", extra=AY)
+R(*SU, "ayat", "In “you have in the Messenger of Allah an excellent uswah” (al-Aḥzāb 21), what is an uswah, and "
+  "for whom is he one?", "A righteous model to follow; for whoever hopes in Allah and the Last Day", extra=AY)
+RC(*SU, "ayat", f"Al-Nisāʾ 65: they will not believe until they {k(1, 'make you judge in what they dispute among themselves')}, "
+   f"then {k(2, 'find no discomfort in themselves over what you decide')}, and {k(3, 'submit fully')}.", extra=AY)
+R(*SU, "ayat", "In al-Nisāʾ 65, what do shajara (what they dispute) and ḥaraj (discomfort) mean?",
+  "Shajara: what became confusing and unclear to them. Ḥaraj: tightness, or doubt", extra=AY)
+R(*SU, "ayat", "In al-Nisāʾ 59, “refer it to Allah and the Messenger”: what does that mean, the scholars said?",
+  "Refer it to the Book and the Sunnah", extra=AY)
+R(*SU, "ayat", "Which verse says that whoever obeys the Messenger ﷺ has obeyed Allah?", "Al-Nisāʾ 80",
+  extra=AY + ("reverse",))
+R(*SU, "ayat", "What does al-Shūrā 52–53 say the Prophet ﷺ guides to?", "A straight path: the path of Allah", extra=AY)
+R(*SU, "ayat", "What does al-Nūr 63 warn those who go against his command of, and what does it show?",
+  "A trial, or a painful punishment: so acting on the Sunnah is obligatory", extra=AY)
+R(*SU, "ayat", "What does al-Aḥzāb 34 tell the Prophet's ﷺ wives to remember?",
+  "What is recited in their houses of Allah's verses and the wisdom", extra=AY)
+
 def RVb(t, m, kind="verbs", extra=()):
     add("vocab", "vocab", bidir(t, m), ["vocab", kind, *extra, "riyad-iqtisad"], source=RV)
 
@@ -332,6 +363,12 @@ def RVp(*f):
         ["vocab", "verbs", "paradigm", "riyad-iqtisad"], source=RV)
 
 
+add("vocab", "vocab", bidir("أُسْوَة", "a model to follow, an example"), ["vocab", "isms", "riyad-sunnah"],
+    source="Riyāḍ al-Ṣāliḥīn, p. 126, footnotes")
+add("vocab", "vocab", bidir("حَرَج", "tightness, discomfort; also doubt"), ["vocab", "isms", "riyad-sunnah"],
+    source="Riyāḍ al-Ṣāliḥīn, p. 126, footnotes")
+add("vocab", "vocab", bidir("شَجَرَ بَيْنَهُمْ", "it was disputed among them, it became confused for them"),
+    ["vocab", "verbs", "riyad-sunnah"], source="Riyāḍ al-Ṣāliḥīn, p. 126, footnotes")
 RVb("إِرْشَاد", "guidance, directing someone (to what is right)", "isms", ("masdar",))
 RVp("أَرْشَدَ", "يُرْشِدُ", "أَرْشِدْ", "إِرْشَاد")
 RVb("الدَّوَام", "constancy, keeping something up", "isms", ("masdar",))
@@ -395,6 +432,25 @@ Q("What do the Shāfiʿīs and Ḥanbalīs say about following an imam who prays
   "All three cases are fine", IM + ("ikhtilaf",))
 Q("A follower learns afterwards that his imam wasn't in a state of purity. What do the Ḥanafīs say?",
   "He must repeat the prayer; the other schools disagree", IM + ("ikhtilaf",))
+
+WM = ("jamaah", "women")
+Q("What does al-Qudūrī say about women attending the congregation?", "It is disliked", WM)
+Q("For Abū Ḥanīfah, which prayers may an elderly woman attend without dislike, and what do the Ṣāḥibān say?",
+  "Fajr, Maghrib and ʿIshāʾ; the Ṣāḥibān: all of them", WM + ("ikhtilaf",))
+Q("What did ʿUmar RA wish about women and the masjid, as fitan spread?",
+  "That they would pray at home; though his own wife still came to the masjid", WM)
+Q("What did ʿĀʾishah RA say about women coming to the masjid in later times?",
+  "That if the Prophet ﷺ had seen how things were, he would have told them not to come", WM)
+Q("What is said of the reward for a woman praying at home, and how strong is the evidence?",
+  "That it is greater; though the class noted the ḥadīth for it are weak", WM)
+Q("How far have some scholars gone on women attending the masjid?",
+  "Some valid opinions, past and present, prohibit it", WM)
+Q("What is the class's position on women and the masjid today, and why?",
+  "Keeping sisters away does more harm than good: where ḥarām is everywhere, they need tarbiyah, so the next "
+  "generation is raised on the dīn", WM)
+Q("Why can the ruling on women attending change, and what is Sh. Furhan's view?",
+  "It rests on a rationale, and the rationale can change. Sh. Furhan holds that attending is actually encouraged in "
+  "minority communities", WM)
 
 MK = ("makruhat",)
 QC(f"Disliked in prayer: {k(1, 'playing with one’s clothes, or fidgeting')}; {k(2, 'cracking the knuckles')}; "
