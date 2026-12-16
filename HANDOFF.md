@@ -37,16 +37,16 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **3,433 notes across 10 decks.**
+Current state: **3,426 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
 | vocab | 578 | VOCAB |
-| quduri | 554 | HDT-201 |
+| quduri | 551 | HDT-201 |
 | arbaeen_ahadith | 520 | HDT-201 |
 | sarf2 | 399 | ARB-201 |
 | wrel | 360 | RELSTD-5B |
-| nahw2 | 375 | ARB-201 |
+| nahw2 | 371 | ARB-201 |
 | pyth | 296 | ICS-H32 |
 | hafs | 78 | QRN-HAFS |
 | arbaeen | 74 | HDT-201 |

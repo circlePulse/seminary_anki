@@ -3,7 +3,7 @@
  "topic": "quduri",
  "session": "sep09",
  "source": "Qudūrī — Intro to Qudūrī, class notes 2026-09-09",
- "expected_count": 552,
+ "expected_count": 551,
  "cards": [
   {
    "type": "basic",
@@ -2161,22 +2161,7 @@
    "tier": 1,
    "id": "qud-174",
    "session": "sep23",
-   "text": "The <bdi>نَوَاقِض</bdi> of wuḍūʾ (1–4): {{c1::anything exiting the two passageways}}; {{c2::impurity that flows beyond its exit point}}; {{c3::vomit, if it is a mouthful}}; {{c4::deep sleep}}",
-   "extra": "",
-   "tags": [
-    "quduri",
-    "tahara",
-    "wudu",
-    "nawaqid",
-    "spine"
-   ]
-  },
-  {
-   "type": "cloze",
-   "tier": 1,
-   "id": "qud-175",
-   "session": "sep23",
-   "text": "The <bdi>نَوَاقِض</bdi> of wuḍūʾ (5–7): {{c1::unconsciousness overcoming the intellect}}; {{c2::temporary insanity}}; {{c3::laughing out loud in a prayer with rukūʿ and sujūd}}",
+   "text": "<div>The seven <bdi>نَوَاقِض</bdi> of wuḍūʾ:</div><ol><li>{{c1::anything exiting the two passageways}}</li><li>{{c2::impurity that flows beyond its exit point}}</li><li>{{c3::vomit, if it is a mouthful}}</li><li>{{c4::deep sleep}}</li><li>{{c5::unconsciousness overcoming the intellect}}</li><li>{{c6::temporary insanity}}</li><li>{{c7::laughing out loud in a prayer with rukūʿ and sujūd}}</li></ol>",
    "extra": "",
    "tags": [
     "quduri",
@@ -7365,7 +7350,7 @@
   },
   {
    "type": "cloze",
-   "text": "Some of the twelve issues: {{c1::he sees water, after tayammum}}; {{c2::his time for wiping the footgear ends}}; {{c3::he can now bow and prostrate, after praying by gestures}}; {{c4::he remembers a prayer he owed before this one}}; {{c5::the sun rises during Fajr}}; and {{c6::ʿAṣr comes in during Jumuʿah}}.",
+   "text": "<div>The twelve issues: after every rukn is done, before the salām,</div><ol><li>{{c1::he sees water, after tayammum}}</li><li>{{c2::his time for wiping the footgear ends}}</li><li>{{c7::he takes off his footgear with a light action}}</li><li>{{c8::he learns a sūrah, having been unable to recite enough}}</li><li>{{c9::he finds clothes, having prayed without}}</li><li>{{c3::he can now bow and prostrate, after praying by gestures}}</li><li>{{c4::he remembers a prayer he owed before this one}}</li><li>{{c10::the imam, a reciter, loses his wuḍūʾ and puts forward someone who can’t recite}}</li><li>{{c5::the sun rises during Fajr}}</li><li>{{c6::ʿAṣr comes in during Jumuʿah}}</li><li>{{c11::he wiped over a bandage, and it falls off a healed wound}}</li><li>{{c12::a woman’s istiḥāḍah ends}}</li></ol>",
    "extra": "",
    "tier": 1,
    "session": "dec15",

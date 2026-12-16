@@ -3,7 +3,7 @@
  "topic": "tasheel",
  "session": "redo-nov27",
  "source": "IOK Arabic — Tasheel al-Naḥw, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 375,
+ "expected_count": 371,
  "cards": [
   {
    "type": "bidir",
@@ -427,7 +427,7 @@
   },
   {
    "type": "cloze",
-   "text": "Signs of an <bdi>اِسْم</bdi> (1–4): it is preceded by {{c1::<bdi>أَلِف لَام</bdi>}}; it accepts a {{c2::<bdi>جَرّ</bdi>}}; it has {{c3::<bdi>تَنْوِين</bdi>}} on the last letter; it ends with a {{c4::<bdi>تَاء مَرْبُوطَة</bdi>}}",
+   "text": "<div>The twelve signs of an <bdi>اِسْم</bdi>:</div><ol><li>it is preceded by {{c1::<bdi>أَلِف لَام</bdi>}}</li><li>it accepts a {{c2::<bdi>جَرّ</bdi>}}</li><li>it has {{c3::<bdi>تَنْوِين</bdi>}} on the last letter</li><li>it ends with a {{c4::<bdi>تَاء مَرْبُوطَة</bdi>}}</li><li>it is {{c5::<bdi>مُثَنَّى</bdi>}}</li><li>it is {{c6::<bdi>جَمْع</bdi>}}</li><li>it is a {{c7::<bdi>مُسْنَد إِلَيْهِ</bdi>}}</li><li>it is {{c8::<bdi>مُضَاف</bdi>}}</li><li>it is {{c9::<bdi>مَوْصُوف</bdi>}}</li><li>it is {{c10::<bdi>مُنَادَى</bdi>}}</li><li>it is {{c11::<bdi>مُصَغَّر</bdi>}}</li><li>it is {{c12::<bdi>مَنْسُوب</bdi>}}</li></ol>",
    "extra": "",
    "tier": 1,
    "science": "Naḥw › 2 · The ism",
@@ -436,30 +436,6 @@
     "nahw-ism"
    ],
    "id": "nhw-036"
-  },
-  {
-   "type": "cloze",
-   "text": "Signs of an <bdi>اِسْم</bdi> (5–8): it is {{c1::<bdi>مُثَنَّى</bdi>}}; it is {{c2::<bdi>جَمْع</bdi>}}; it is a {{c3::<bdi>مُسْنَد إِلَيْهِ</bdi>}}; it is {{c4::<bdi>مُضَاف</bdi>}}",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 2 · The ism",
-   "tags": [
-    "nahw",
-    "nahw-ism"
-   ],
-   "id": "nhw-037"
-  },
-  {
-   "type": "cloze",
-   "text": "Signs of an <bdi>اِسْم</bdi> (9–12): it is {{c1::<bdi>مَوْصُوف</bdi>}}; it is {{c2::<bdi>مُنَادَى</bdi>}}; it is {{c3::<bdi>مُصَغَّر</bdi>}}; it is {{c4::<bdi>مَنْسُوب</bdi>}}",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 2 · The ism",
-   "tags": [
-    "nahw",
-    "nahw-ism"
-   ],
-   "id": "nhw-038"
   },
   {
    "type": "bidir",
@@ -667,7 +643,7 @@
   },
   {
    "type": "cloze",
-   "text": "Signs of a <bdi>فِعْل</bdi> (1–5): preceded by {{c1::<bdi>قَدْ</bdi>}}; by {{c2::<bdi>سـ</bdi>}}; by {{c3::<bdi>سَوْفَ</bdi>}}; by a {{c4::<bdi>حَرْف جَزْم</bdi>}}; by a {{c5::<bdi>حَرْف نَصْب</bdi>}}",
+   "text": "<div>The nine signs of a <bdi>فِعْل</bdi>:</div><ol><li>preceded by {{c1::<bdi>قَدْ</bdi>}}</li><li>preceded by {{c2::<bdi>سـ</bdi>}}</li><li>preceded by {{c3::<bdi>سَوْفَ</bdi>}}</li><li>preceded by a {{c4::<bdi>حَرْف جَزْم</bdi>}}</li><li>preceded by a {{c5::<bdi>حَرْف نَصْب</bdi>}}</li><li>it has a {{c6::<bdi>ضَمِير مُسْتَتِر</bdi>}}</li><li>it is {{c7::<bdi>أَمْر</bdi>}}</li><li>it is {{c8::<bdi>نَهْي</bdi>}}</li><li>it has a {{c9::<bdi>تَاء التَّأْنِيث</bdi>}}</li></ol>",
    "extra": "",
    "tier": 1,
    "science": "Naḥw › 3 · The fiʿl",
@@ -676,18 +652,6 @@
     "nahw-fil"
    ],
    "id": "nhw-056"
-  },
-  {
-   "type": "cloze",
-   "text": "Signs of a <bdi>فِعْل</bdi> (6–9): it has a {{c1::<bdi>ضَمِير مُسْتَتِر</bdi>}}; it is {{c2::<bdi>أَمْر</bdi>}}; it is {{c3::<bdi>نَهْي</bdi>}}; it has a {{c4::<bdi>تَاء التَّأْنِيث</bdi>}}",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 3 · The fiʿl",
-   "tags": [
-    "nahw",
-    "nahw-fil"
-   ],
-   "id": "nhw-057"
   },
   {
    "type": "basic",
@@ -1833,7 +1797,7 @@
   },
   {
    "type": "cloze",
-   "text": "The ten kinds of jumlah inshāʾiyyah (1–5): {{c1::<bdi>الأَمْر</bdi>}}, {{c2::<bdi>النَّهْي</bdi>}}, {{c3::<bdi>الاِسْتِفْهَام</bdi>}}, {{c4::<bdi>التَّمَنِّي</bdi>}}, {{c5::<bdi>التَّرَجِّي</bdi>}}.",
+   "text": "<div>The ten kinds of jumlah inshāʾiyyah:</div><ol><li>{{c1::<bdi>الأَمْر</bdi>}}</li><li>{{c2::<bdi>النَّهْي</bdi>}}</li><li>{{c3::<bdi>الاِسْتِفْهَام</bdi>}}</li><li>{{c4::<bdi>التَّمَنِّي</bdi>}}</li><li>{{c5::<bdi>التَّرَجِّي</bdi>}}</li><li>{{c6::<bdi>النِّدَاء</bdi>}}</li><li>{{c7::<bdi>العَرْض</bdi>}}</li><li>{{c8::<bdi>القَسَم</bdi>}}</li><li>{{c9::<bdi>التَّعَجُّب</bdi>}}</li><li>{{c10::<bdi>العُقُود</bdi>}}</li></ol>",
    "extra": "",
    "tier": 1,
    "science": "Naḥw › 8 · The jumlah",
@@ -1842,18 +1806,6 @@
     "nahw-jumlah"
    ],
    "id": "nhw-153"
-  },
-  {
-   "type": "cloze",
-   "text": "The ten kinds of jumlah inshāʾiyyah (6–10): {{c1::<bdi>النِّدَاء</bdi>}}, {{c2::<bdi>العَرْض</bdi>}}, {{c3::<bdi>القَسَم</bdi>}}, {{c4::<bdi>التَّعَجُّب</bdi>}}, {{c5::<bdi>العُقُود</bdi>}}.",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 8 · The jumlah",
-   "tags": [
-    "nahw",
-    "nahw-jumlah"
-   ],
-   "id": "nhw-154"
   },
   {
    "type": "bidir",
