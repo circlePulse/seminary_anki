@@ -3,7 +3,7 @@
  "topic": "quduri",
  "session": "sep09",
  "source": "Qudūrī — Intro to Qudūrī, class notes 2026-09-09",
- "expected_count": 554,
+ "expected_count": 552,
  "cards": [
   {
    "type": "basic",
@@ -1759,11 +1759,13 @@
   {
    "type": "cloze",
    "tier": 1,
-   "text": "The <bdi>سُنَن مُؤَكَّدَة</bdi> of wuḍūʾ (1–5): {{c1::washing the hands three times before the container}}; {{c1::mentioning the name of Allah}}; {{c1::the miswāk, before rinsing the mouth}}; {{c1::<bdi>المَضْمَضَة</bdi> — rinsing the mouth}}; {{c1::<bdi>الاِسْتِنْشَاق</bdi> — rinsing the nostrils}}",
+   "text": "<div>The fourteen <bdi>سُنَن مُؤَكَّدَة</bdi> of wuḍūʾ:</div><ol><li>{{c1::washing the hands three times before the container}}</li><li>{{c2::mentioning the name of Allah}}</li><li>{{c3::the miswāk, before rinsing the mouth}}</li><li>{{c4::<bdi>المَضْمَضَة</bdi> — rinsing the mouth}}</li><li>{{c5::<bdi>الاِسْتِنْشَاق</bdi> — rinsing the nostrils}}</li><li>{{c6::wiping the ears, inside and out, after the head}}</li><li>{{c7::running the fingers through the beard — for men}}</li><li>{{c8::<bdi>تَخْلِيل</bdi> — running the fingers through each other and through the toes}}</li><li>{{c9::repeating each washing three times}}</li><li>{{c10::intending purification at the start}}</li><li>{{c11::wiping the whole head}}</li><li>{{c12::doing it in sequence}}</li><li>{{c13::beginning with the right}}</li><li>{{c14::doing it consecutively}}</li></ol>",
    "extra": "",
    "tags": [
     "quduri",
     "tahara",
+    "wudu",
+    "sunan",
     "sunan-wudu",
     "spine"
    ],
@@ -1885,21 +1887,6 @@
    "id": "tah-035",
    "session": "sep21",
    "source": "Mukhtaṣar al-Qudūrī — Kitāb al-Ṭahārah, class notes 2026-09-16"
-  },
-  {
-   "type": "cloze",
-   "tier": 1,
-   "id": "qud-154",
-   "session": "sep23",
-   "text": "The <bdi>سُنَن مُؤَكَّدَة</bdi> of wuḍūʾ (6–9): {{c1::wiping the ears, inside and out, after the head}}; {{c1::running the fingers through the beard — for men}}; {{c1::<bdi>تَخْلِيل</bdi> — running the fingers through each other and through the toes}}; {{c1::repeating each washing three times}}",
-   "extra": "",
-   "tags": [
-    "quduri",
-    "tahara",
-    "wudu",
-    "sunan",
-    "spine"
-   ]
   },
   {
    "type": "basic",
@@ -2079,22 +2066,6 @@
     "wudu",
     "mustahabb",
     "criterion",
-    "relearn-nov12"
-   ]
-  },
-  {
-   "type": "cloze",
-   "tier": 1,
-   "id": "qud-167",
-   "session": "sep23",
-   "text": "The five sunnah muʾakkadah acts of wuḍūʾ (numbers 10–14): {{c1::intending purification at the start}}; {{c1::wiping the whole head}}; {{c1::doing it in sequence}}; {{c1::beginning with the right}}; and {{c1::doing it consecutively}}",
-   "extra": "",
-   "tags": [
-    "quduri",
-    "tahara",
-    "wudu",
-    "sunan",
-    "spine",
     "relearn-nov12"
    ]
   },

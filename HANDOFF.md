@@ -125,7 +125,7 @@ once, and both times was objecting to files that had no reason to exist.
 
 ## Hard rules, each from a real failure
 
-0. **One card per cloze note: never split a note's blanks across cards** (the user, 2026-12-16: "it's driving me crazy when there are cloze cards separated over cards… I end up thinking of something correct, but it's in another card arbitrarily"). Every deletion in a note is `c1`, so all its blanks hide together on one card. This overrides the one-deletion-per-item advice below in `skill/references/card-design.md` and the 2026-11-17 rule on ordered lists. A list too long to recall whole is split into several notes, each with its own heading, not into sibling cards.
+0. **Never split one list across several notes** (the user, 2026-12-16). A list such as the fourteen sunnah muʾakkadah of wuḍūʾ is one note with one deletion per item (c1, c2, c3…), so each card asks one item with the rest of the list visible. Splitting it into notes by range (1–5, 6–9, 10–14) made the user recall a correct item only to find it was on another note's card: "I end up thinking of something correct, but it's in another card arbitrarily." Don't hide a whole list on one card either ("I don't want to memorize all 10 at once"), and don't card only some of a list's items.
 1. **Every card must be self-contained.** "Why is *this* ḥadīth half of knowledge?"
    fits every ḥadīth in the deck. 18 cards shipped with this defect before it was
    caught. Now linted at build time.
