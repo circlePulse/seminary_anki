@@ -1759,7 +1759,7 @@
   {
    "type": "cloze",
    "tier": 1,
-   "text": "The <bdi>سُنَن مُؤَكَّدَة</bdi> of wuḍūʾ (1–5): {{c1::washing the hands three times before the container}}; {{c2::mentioning the name of Allah}}; {{c3::the miswāk, before rinsing the mouth}}; {{c4::<bdi>المَضْمَضَة</bdi> — rinsing the mouth}}; {{c5::<bdi>الاِسْتِنْشَاق</bdi> — rinsing the nostrils}}",
+   "text": "The <bdi>سُنَن مُؤَكَّدَة</bdi> of wuḍūʾ (1–5): {{c1::washing the hands three times before the container}}; {{c1::mentioning the name of Allah}}; {{c1::the miswāk, before rinsing the mouth}}; {{c1::<bdi>المَضْمَضَة</bdi> — rinsing the mouth}}; {{c1::<bdi>الاِسْتِنْشَاق</bdi> — rinsing the nostrils}}",
    "extra": "",
    "tags": [
     "quduri",
@@ -1891,7 +1891,7 @@
    "tier": 1,
    "id": "qud-154",
    "session": "sep23",
-   "text": "The <bdi>سُنَن مُؤَكَّدَة</bdi> of wuḍūʾ (6–9): {{c1::wiping the ears, inside and out, after the head}}; {{c2::running the fingers through the beard — for men}}; {{c3::<bdi>تَخْلِيل</bdi> — running the fingers through each other and through the toes}}; {{c4::repeating each washing three times}}",
+   "text": "The <bdi>سُنَن مُؤَكَّدَة</bdi> of wuḍūʾ (6–9): {{c1::wiping the ears, inside and out, after the head}}; {{c1::running the fingers through the beard — for men}}; {{c1::<bdi>تَخْلِيل</bdi> — running the fingers through each other and through the toes}}; {{c1::repeating each washing three times}}",
    "extra": "",
    "tags": [
     "quduri",
