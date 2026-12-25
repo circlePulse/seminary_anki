@@ -3,7 +3,7 @@
  "topic": "hafs",
  "session": "nov17",
  "source": "Ḥafṣ ijāzah — class notes to 2026-11-17",
- "expected_count": 97,
+ "expected_count": 99,
  "cards": [
   {
    "type": "basic",
@@ -1308,6 +1308,34 @@
    ],
    "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
    "id": "hafs-097"
+  },
+  {
+   "type": "basic",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "front": "When you join <bdi>وَقَالَا الحَمْدُ</bdi>, “the two said, ‘All praise…’” (27:15), which letter takes the nabr?",
+   "back": "The lām, the letter right before the dropped alif",
+   "session": "nabr-dec25b",
+   "id": "hafs-098"
+  },
+  {
+   "type": "basic",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "front": "Why doesn't the qāf of <bdi>الحَقّ</bdi>, “the truth”, take nabr when you stop on it?",
+   "back": "It has qalqalah kubrā, the strongest qalqalah",
+   "session": "nabr-dec25b",
+   "id": "hafs-099"
   }
  ]
 }

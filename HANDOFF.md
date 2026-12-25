@@ -37,7 +37,7 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **3,517 notes across 10 decks.**
+Current state: **3,519 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
@@ -48,7 +48,7 @@ Current state: **3,517 notes across 10 decks.**
 | wrel | 360 | RELSTD-5B |
 | nahw2 | 443 | ARB-201 |
 | pyth | 296 | ICS-H32 |
-| hafs | 97 | QRN-HAFS |
+| hafs | 99 | QRN-HAFS |
 | arbaeen | 74 | HDT-201 |
 | riyad | 199 | HDT-202 |
 
@@ -215,8 +215,9 @@ once, and both times was objecting to files that had no reason to exist.
     (`drafts/draft_2026-11-27_redo.md`): al-afʿāl al-khamsah, the iftiʿāl middle step, the six nouns, and which words
     take a wazn.
 
-- **Ḥafṣ nabr, 2026-12-25** (hafs-079–097), from the user's photographed chart. Open, both for the user's teacher: which letter takes
-  the nabr in the dual verses, and why final qalqalah letters take none. Neither is carded. The ṣifāt of hamza and ha
+- **Ḥafṣ nabr, 2026-12-25** (hafs-079–099), from the user's photographed chart. The user settled two points the chart
+  leaves open: the nabr in the dual verses is on the letter before the dropped alif (the lām of waqālā), and final qalqalah
+  letters take none because they have qalqalah kubrā (hafs-098, 099). The ṣifāt of hamza and ha
   are on the Notion page but not carded.
 - **Ḥafṣ ijāzah (QRN-HAFS, deck `hafs`), new 2026-11-17.** The whole Notion page is carded
   (75 notes, to the al-jawf section). The user rejected the anatomical drawings (side view of

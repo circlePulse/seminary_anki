@@ -1211,7 +1211,7 @@
   "hafs": {
    "course": "QRN-HAFS",
    "topic": "hafs",
-   "count": 97,
+   "count": 99,
    "ids": [
     "hafs-001",
     "hafs-002",
@@ -1309,7 +1309,9 @@
     "hafs-094",
     "hafs-095",
     "hafs-096",
-    "hafs-097"
+    "hafs-097",
+    "hafs-098",
+    "hafs-099"
    ],
    "fp": {
     "hafs-001": "c15d148a58dc",
@@ -1408,7 +1410,9 @@
     "hafs-094": "6442add80b01",
     "hafs-095": "bff9b8d946eb",
     "hafs-096": "cf207f36770c",
-    "hafs-097": "49b2b575fd46"
+    "hafs-097": "49b2b575fd46",
+    "hafs-098": "cce82fd41c97",
+    "hafs-099": "e473e2357cb9"
    }
   },
   "nahw2": {
