@@ -41,16 +41,26 @@ since `drafts/bigpicture_2026-11-27.py`). A new course gets its first set with i
 | nhw-097 | map (table) | The three kinds of kalimah: meaning, tense, signs | Stable |
 | nhw-113 | map (table) | What kāna and inna do to a nominal sentence | A row for each further nāsikh as it is taught |
 | nhw-165 | map (tree) | From a sound to a sentence: lafẓ down to the kinds of jumlah | The two remaining kinds of murakkab nāqiṣ (the notes promise "two more"), and any subdivision of the jumlah |
-| nhw-203 | map (tree) | Every ism has a state: lafẓī (ẓāhir or muqaddar) or maḥallī | Stable |
-| nhw-289 | map (list) | Which words are mabnī: every ḥarf, some verbs, and six kinds of ism | Further mabnī isms as they are taught |
-| nhw-345 | map (table) | How a muʿrab ism's ending carries its state | The remaining categories in table 2.11 (p. 79), once the user sends it |
-| nhw-346 | take-apart | The word القَاضِي in مَرَرْتُ بِالقَاضِي (I passed by the judge) | Stable |
-| nhw-347 | take-apart | The word أَحْمَدَ in مَرَرْتُ بِأَحْمَدَ (I passed by Aḥmad) | Stable |
-| nhw-351 | link | Of the kinds that are maʿrifah by nature, the ḍamīr, ishārah and mawṣūl are also mabnī; the ʿalam is muʿrab | Stable |
-| nhw-353 | map (tree) | Kinds of feminine: ḥaqīqī, and ḥukmī (qiyāsī by a visible or hidden sign, or samāʿī) | A branch if more kinds or signs are taught |
-| nhw-358 | link | Ṭalḥah is ghayr munṣarif: a name plus a tāʾ marbūṭah | Stable |
-| nhw-359 | link | Mufrad's two senses: a single word, and singular in number | Stable |
-| nhw-366 | map (table) | Plurals and isms like them: qillah, kathrah, jamʿ al-jamʿ, ism al-jamʿ, ism al-jins | A row for each further kind of plural taught |
+| nhw-376 | map (list) | The three questions to ask of any word: the thread of chapter 2 | Stable |
+| nhw-385 | map (table) | Muʿrab or mabnī, by kind of word | Stable |
+| nhw-386 | map (table) | Three sets of names: state, sign, fixed ending | Stable |
+| nhw-401 | map (tree) | How a word holds its state: lafẓī (ẓāhir, muqaddar) or maḥallī | Stable |
+| nhw-404 | map (table) | The five kinds of word that hide a sign | Stable |
+| nhw-407 | map (tree) | Which verbs are mabnī, and which are muʿrab | Stable |
+| nhw-408 | map (table) | How the muʿrab muḍāriʿ shows its state, by ending | Stable |
+| nhw-416 | map (list) | The eight families of mabnī isms | A family if the course adds one |
+| nhw-419 | map (table) | The five groups of pronouns | Stable |
+| nhw-434 | take-apart | رَأَيْتُ الَّذِي أُخْتُهُ طَبِيبَةٌ: ism mawṣūl, ṣilah, ʿāʾid | Stable |
+| nhw-507 | map (table) | Directional words: what happens to the muḍāf ilayhi decides the ending | Stable |
+| nhw-513 | map (table) | The two kams and kadhā, with the noun after each | Stable |
+| nhw-539 | map (table) | The six weak causes of form, and what each pairs with | Stable |
+| nhw-560 | map (table) | How each type of ism shows its state (Tasheel's table 2.11) | Stable |
+| nhw-581–586 | take-apart | The three questions on six words: Aḥmad, al-qāḍī, abūka, muslimāt, a kāf, lam yadʿu | A word of each new kind taught |
+| nhw-591 | link | Of the isms definite by nature, only the ʿalam is muʿrab | Stable |
+| nhw-595 | map (tree) | Types of feminine words | A branch if more are taught |
+| nhw-600 | link | Mufrad's two senses | Stable |
+| nhw-603 | map (table) | Types of plurals | A row for each further kind |
+| nhw-611 | map (table) | A number and the noun it counts | Stable |
 | nhw-370 | link | A jamʿ al-jamʿ like aqāwīl has the shape of a muntahā al-jumūʿ, so it is ghayr munṣarif | Stable |
 
 ## Qudūrī (`quduri`)

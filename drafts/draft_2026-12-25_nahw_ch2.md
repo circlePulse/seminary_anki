@@ -1,8 +1,8 @@
 # Draft — Tasheel chapter 2, redone; chapter 1 corrected (2026-12-25)
 
-Status: **draft, awaiting approval.**
+Status: **approved by the user and built on 2026-12-25.**
 
-**Chapter 2: 237 new notes, 453 cards**, replacing all 191 old notes (344 cards). **Chapter 1: 6 cards corrected and 2 added.**
+**Chapter 2: 237 new notes, 453 cards**, replacing 174 old notes (323 cards). 17 old notes stay. **Chapter 1: 6 cards corrected and 2 added.**
 
 ## How it's built
 
@@ -17,7 +17,7 @@ Status: **draft, awaiting approval.**
 1. **"Every ism in a sentence still has a state" has exceptions.** On the common view, isms with verb meanings, sound isms and ḍamīr al-faṣl have no place in iʿrāb. So the three questions stop at number two for them. The cards keep your wording.
 2. **Fam (mouth) takes letters only after its mīm drops:** فُوكَ, not فَمُكَ. Your notes list fam without that, so I added one card.
 3. **"The plural mirrors the gender of the singular"** is carded for the sound plural, as you settled in November.
-4. **Left out:** a few old cards whose content is no longer in your notes, such as the Arabic names for the ways an ism resembles a ḥarf, and some extra examples.
+4. **Old cards that stay:** at your word, the old cards the new set doesn't cover stay, moved to the matching new section. They include the Arabic names for the ways an ism resembles a ḥarf, the terms for the two sound plurals, and the extra practice words, such as رَمَضَان. They're listed at the end of chapter 2.
 5. **What I corrected from the old cards:** they said only هَاتَانِ writes out its alif, but هَاتَيْنِ does too. They also left out the muḍāriʿ with a nūn of emphasis when listing the mabnī verbs.
 
 # Chapter 2
@@ -656,6 +656,26 @@ Status: **draft, awaiting approval.**
 
 
 - **nhw-612**: Why does the number have a tāʾ marbūṭah in أَرْبَعَةُ بُيُوتٍ , four houses, but not in أَرْبَعُ سَيَّارَاتٍ , four cars? → From 3 to 10 the number takes the opposite gender: بَيْت is masculine, and سَيَّارَة feminine
+
+## Old cards that stay
+
+- **nhw-188**: What causes iʿrāb, the change at the end of a muʿrab word? → External factors: the words that govern it, its ʿawāmil
+- **nhw-212** (both ways): الشَّبَه الافْتِقَارِيّ ↔ resembling a ḥarf in dependence: needing other words to complete the meaning
+- **nhw-213** (both ways): الشَّبَه الوَضْعِيّ ↔ resembling a ḥarf in form: being built of fewer than three letters
+- **nhw-300**: How does مَصَابِيح appear in وَلَقَدْ زَيَّنَّا السَّمَاءَ الدُّنْيَا بِمَصَابِيحَ (67:5), and why? → With a fatḥah and no tanwīn, though it's majrūr after بِ . It's a جَمْع مُنْتَهَى الجُمُوع : three letters follow the alif, the middle one sākin.
+- **nhw-321**: Why is أَفْضَل ghayr munṣarif? → Two weak causes: it's a descriptor, and it's on a verb's pattern ( أَفْعَل )
+- **nhw-322**: Why is حَمْزَة ghayr munṣarif? → Two weak causes: it's a name, and it ends in a tāʾ marbūṭah — though it names a man
+- **nhw-323**: Why is سُعَاد ghayr munṣarif? → Two weak causes: it's a name, and it's feminine in meaning
+- **nhw-324**: Why is إِسْمَاعِيل ghayr munṣarif? → Two weak causes: it's a name, and it's non-Arabic
+- **nhw-325**: Why does رَمَضَان end in a fatḥah in شَهْرُ رَمَضَانَ (2:185), though it's a muḍāf ilayhi? → It's ghayr munṣarif by two weak causes — a name, with an added alif and nūn — so its jarr shows as a fatḥah
+- **nhw-326**: Why is عَطْشَان ghayr munṣarif? → Two weak causes: it's a descriptor, with an added alif and nūn ( فَعْلَان )
+- **nhw-328**: Why is دَرَاهِم ghayr munṣarif? → One strong cause: it's a جَمْع مُنْتَهَى الجُمُوع , with two vowelled letters after the alif
+- **nhw-340**: How does the manqūṣ of naḥw differ from the nāqiṣ verb of ṣarf? → The naḥw manqūṣ is an ism ending in a yāʾ after a kasrah. The ṣarf nāqiṣ is a verb whose third root letter is weak
+- **nhw-357**: Which two paired parts of the body are not feminine? → The cheek ( خَدّ ) and the eyebrow ( حَاجِب )
+- **nhw-362** (both ways): جَمْع مُذَكَّر سَالِم (jamʿ mudhakkar sālim) ↔ the sound masculine plural: the singular kept whole, with ـُونَ or ـِينَ added, as in مُسْلِمُونَ
+- **nhw-363** (both ways): جَمْع مُؤَنَّث سَالِم (jamʿ muʾannath sālim) ↔ the sound feminine plural: the singular with ـَات added, as in مُسْلِمَات
+- **nhw-365**: Give a masculine ism whose sound plural is the feminine one. → حَمَّام , a bath: حَمَّامَات
+- **nhw-370** **[big picture]**: A jamʿ al-jamʿ such as أَقَاوِيل takes no tanwīn. Why? → It has the shape of a jamʿ muntahā al-jumūʿ, a strong cause: it is ghayr munṣarif
 
 # Chapter 1
 

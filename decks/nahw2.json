@@ -3,7 +3,7 @@
  "topic": "tasheel",
  "session": "redo-nov27",
  "source": "IOK Arabic — Tasheel al-Naḥw, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 371,
+ "expected_count": 436,
  "cards": [
   {
    "type": "bidir",
@@ -944,7 +944,7 @@
   {
    "type": "bidir",
    "term": "<bdi>حَرْف غَيْر عَامِل</bdi> (ghayr ʿāmil)",
-   "meaning": "non-causative — a ḥarf which causes no change in the grammatical state of the word after it",
+   "meaning": "non-causative — a <bdi>حَرْف</bdi> that causes no change in the state of the word after it, such as <bdi>هَلْ</bdi> and <bdi>وَ</bdi>",
    "tier": 1,
    "science": "Naḥw › 5 · The ḥarf",
    "tags": [
@@ -1449,7 +1449,7 @@
   },
   {
    "type": "cloze",
-   "text": "In a <bdi>التَّوْصِيفِيّ</bdi> phrase the <bdi>صِفَة</bdi> and <bdi>مَوْصُوف</bdi> must correspond in all four of: {{c1::grammatical state}}, {{c2::gender}}, {{c3::number}}, and {{c4::type — proper or not}}",
+   "text": "In a <bdi>التَّوْصِيفِيّ</bdi> phrase the <bdi>صِفَة</bdi> and <bdi>مَوْصُوف</bdi> must correspond in all four of: {{c1::grammatical state}}, {{c2::gender}}, {{c3::number}}, and {{c4::definiteness: maʿrifah or nakirah}}",
    "extra": "",
    "tier": 1,
    "science": "Naḥw › 7 · The murakkab: incomplete phrases",
@@ -1509,6 +1509,19 @@
   },
   {
    "type": "basic",
+   "front": "What do a dual and a sound masculine plural drop when they become a <bdi>مُضَاف</bdi>?",
+   "back": "Their final nūn",
+   "science": "Naḥw › 7 · The murakkab: incomplete phrases",
+   "tags": [
+    "nahw",
+    "nahw-murakkab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-613"
+  },
+  {
+   "type": "basic",
    "front": "What is the grammatical state of the <bdi>مُضَاف إِلَيْهِ</bdi>?",
    "back": "Always <bdi>مَجْرُور</bdi>",
    "tier": 1,
@@ -1533,8 +1546,8 @@
   },
   {
    "type": "basic",
-   "front": "Why must the <bdi>صِفَة</bdi> of a <bdi>مُضَاف</bdi> be <bdi>مَعْرِفَة</bdi>?",
-   "back": "Because the <bdi>مُضَاف</bdi> is technically <bdi>مَعْرِفَة</bdi>, and the two must correspond",
+   "front": "When must the <bdi>صِفَة</bdi> of a <bdi>مُضَاف</bdi> be <bdi>مَعْرِفَة</bdi>, and why?",
+   "back": "When the <bdi>مُضَاف إِلَيْهِ</bdi> is <bdi>مَعْرِفَة</bdi>: that makes the <bdi>مُضَاف</bdi> <bdi>مَعْرِفَة</bdi> too, and a <bdi>صِفَة</bdi> must match",
    "tier": 1,
    "science": "Naḥw › 7 · The murakkab: incomplete phrases",
    "tags": [
@@ -1590,6 +1603,19 @@
     "nahw-murakkab"
    ],
    "id": "nhw-135"
+  },
+  {
+   "type": "basic",
+   "front": "How does the alif lām change the meaning between <bdi>هٰذَا الكِتَابُ</bdi> and <bdi>هٰذَا كِتَابٌ</bdi>?",
+   "back": "With it, a phrase: “this book”. Without it, a full sentence: “this is a book”",
+   "science": "Naḥw › 7 · The murakkab: incomplete phrases",
+   "tags": [
+    "nahw",
+    "nahw-murakkab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-614"
   },
   {
    "type": "cloze",
@@ -1822,7 +1848,7 @@
   {
    "type": "bidir",
    "term": "<bdi>التَّمَنِّي</bdi> (al-tamannī)",
-   "meaning": "desire — wanting what you do not deserve or expect",
+   "meaning": "desire — wishing for something impossible or very unlikely, with <bdi>لَيْتَ</bdi>",
    "tier": 1,
    "science": "Naḥw › 8 · The jumlah",
    "tags": [
@@ -1834,7 +1860,7 @@
   {
    "type": "bidir",
    "term": "<bdi>التَّرَجِّي</bdi> (al-tarajjī)",
-   "meaning": "hope — wanting what you think is possible",
+   "meaning": "hope — wanting something you think is possible, with <bdi>لَعَلَّ</bdi>",
    "tier": 1,
    "science": "Naḥw › 8 · The jumlah",
    "tags": [
@@ -1846,7 +1872,7 @@
   {
    "type": "bidir",
    "term": "<bdi>النِّدَاء</bdi> (al-nidāʾ)",
-   "meaning": "exclamation — calling out to someone",
+   "meaning": "calling out to someone, as in <bdi>يَا زَيْدُ</bdi>, O Zayd",
    "tier": 1,
    "science": "Naḥw › 8 · The jumlah",
    "tags": [
@@ -2169,339 +2195,610 @@
    "id": "nhw-184"
   },
   {
-   "type": "basic",
-   "front": "Which topic does Tasheel call the core of naḥw?",
-   "back": "Al-muʿrab wa-l-mabnī: which words change their ending, and which don't",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "type": "cloze",
+   "text": "<div>The three questions to ask of any word, in order:</div><ol><li>{{c1::Is it muʿrab or mabnī?}}</li><li>{{c2::What is its state?}}</li><li>{{c3::How does it show that state?}}</li></ol>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
    "tags": [
     "nahw",
+    "nahw-ch2",
+    "nahw-questions",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-376"
+  },
+  {
+   "type": "basic",
+   "front": "Where does a word's state come from?",
+   "back": "Its job in the sentence, not its ending",
+   "science": "Naḥw › 11 · Three questions for any word",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-questions"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-377"
+  },
+  {
+   "type": "basic",
+   "front": "How do you describe <bdi>زَيْدٌ</bdi> in <bdi>جَاءَ زَيْدٌ</bdi>, “Zayd came”?",
+   "back": "Marfūʿ with a visible ḍammah",
+   "science": "Naḥw › 11 · Three questions for any word",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-questions"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-378"
+  },
+  {
+   "type": "basic",
+   "front": "How do you describe <bdi>الفَتَى</bdi> in <bdi>جَاءَ الفَتَى</bdi>, “the young man came”?",
+   "back": "Marfūʿ with a hidden ḍammah: it is muʿrab, but its alif can't carry the sign",
+   "science": "Naḥw › 11 · Three questions for any word",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-questions"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-379"
+  },
+  {
+   "type": "basic",
+   "front": "How do you describe <bdi>هٰذَا</bdi> in <bdi>جَاءَ هٰذَا</bdi>, “this one came”?",
+   "back": "In the place of rafʿ, <bdi>فِي مَحَلِّ رَفْعٍ</bdi>: it is mabnī, so it has no sign at all",
+   "science": "Naḥw › 11 · Three questions for any word",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-questions"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-380"
+  },
+  {
+   "type": "basic",
+   "front": "What does Tasheel call the core of naḥw?",
+   "back": "Al-muʿrab wa-l-mabnī: the words that change and the words that don't",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
     "nahw-irab"
    ],
-   "id": "nhw-185"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-381"
   },
   {
    "type": "bidir",
    "term": "<bdi>مُعْرَب</bdi> (muʿrab)",
-   "meaning": "a word whose ending changes with its grammatical state",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "meaning": "a word whose ending changes because of outside factors",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-irab"
    ],
-   "id": "nhw-186"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-382"
   },
   {
    "type": "bidir",
    "term": "<bdi>مَبْنِيّ</bdi> (mabnī)",
-   "meaning": "a word whose ending does not change — it has no <bdi>إِعْرَاب</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "meaning": "a word whose ending stays the same, whatever comes before it",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-irab"
    ],
-   "id": "nhw-187"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-383"
+  },
+  {
+   "type": "basic",
+   "front": "From which verb does the word muʿrab come?",
+   "back": "أَعْرَبَ يُعْرِبُ",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-384"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Muʿrab or mabnī, by kind of word:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">muʿrab or mabnī?</th></tr><tr><th style=\"padding: 6px 8px\">ism</th><td style=\"padding: 6px 8px\">{{c1::muʿrab by default; a few families are mabnī}}</td></tr><tr><th style=\"padding: 6px 8px\">fiʿl</th><td style=\"padding: 6px 8px\">{{c2::only the muḍāriʿ is muʿrab, and not in all its forms}}</td></tr><tr><th style=\"padding: 6px 8px\">ḥarf</th><td style=\"padding: 6px 8px\">{{c3::always mabnī, and it never has a state}}</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-385"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Three sets of names, not to be mixed:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">state: the word's job</th><th style=\"padding: 6px 8px\">sign on a muʿrab word</th><th style=\"padding: 6px 8px\">fixed ending of a mabnī word</th></tr><tr><th style=\"padding: 6px 8px\">rafʿ</th><td style=\"padding: 6px 8px\">{{c1::ḍammah}}</td><td style=\"padding: 6px 8px\">{{c1::mabnī ʿalā al-ḍamm}}</td></tr><tr><th style=\"padding: 6px 8px\">naṣb</th><td style=\"padding: 6px 8px\">{{c2::fatḥah}}</td><td style=\"padding: 6px 8px\">{{c2::mabnī ʿalā al-fatḥ}}</td></tr><tr><th style=\"padding: 6px 8px\">jarr</th><td style=\"padding: 6px 8px\">{{c3::kasrah}}</td><td style=\"padding: 6px 8px\">{{c3::mabnī ʿalā al-kasr}}</td></tr><tr><th style=\"padding: 6px 8px\">jazm</th><td style=\"padding: 6px 8px\">{{c4::sukūn}}</td><td style=\"padding: 6px 8px\">{{c4::mabnī ʿalā al-sukūn}}</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-386"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>أَنْوَاع الإِعْرَاب</bdi> (anwāʿ al-iʿrāb)",
+   "meaning": "the four states: rafʿ, naṣb, jarr and jazm",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-387"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>أَنْوَاع البِنَاء</bdi> (anwāʿ al-bināʾ)",
+   "meaning": "the four fixed endings: ḍamm, fatḥ, kasr and sukūn",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-388"
+  },
+  {
+   "type": "basic",
+   "front": "What is wrong with calling a word “mabnī ʿalā al-rafʿ”?",
+   "back": "Rafʿ is a state, a job. A fixed ending is only a sound, so it is mabnī ʿalā al-ḍamm",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-389"
+  },
+  {
+   "type": "cloze",
+   "text": "What a word is called in each state: in rafʿ, {{c1::marfūʿ}}; in naṣb, {{c2::manṣūb}}; in jarr, {{c3::majrūr}}; in jazm, {{c4::majzūm}}.",
+   "extra": "",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-390"
+  },
+  {
+   "type": "basic",
+   "front": "Which state belongs to isms only?",
+   "back": "Jarr",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-391"
+  },
+  {
+   "type": "basic",
+   "front": "Which state belongs to fiʿls only?",
+   "back": "Jazm",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-392"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>عَلَامَات الإِعْرَاب</bdi> (ʿalāmāt al-iʿrāb)",
+   "meaning": "the signs that show a word's state",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-393"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>بِالحَرَكَات</bdi> (bi-l-ḥarakāt)",
+   "meaning": "showing the state by a vowel sign: ḍammah, fatḥah, kasrah or sukūn",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-394"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>بِالحُرُوف</bdi> (bi-l-ḥurūf)",
+   "meaning": "showing the state by a letter that changes: wāw, alif or yāʾ",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-395"
+  },
+  {
+   "type": "basic",
+   "front": "In <bdi>جَاءَ أَبُوكَ</bdi>, “your father came”, what is the sign of rafʿ?",
+   "back": "The wāw, and only the wāw: it shows its state by a letter",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-396"
   },
   {
    "type": "basic",
    "front": "What causes iʿrāb, the change at the end of a muʿrab word?",
    "back": "External factors: the words that govern it, its ʿawāmil",
    "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-irab"
    ],
    "id": "nhw-188"
   },
   {
    "type": "basic",
-   "front": "Iʿrāb is the maṣdar of which verb?",
-   "back": "<div class=\"arabic\">أَعْرَبَ يُعْرِبُ</div>",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "<bdi>إِعْرَاب لَفْظِيّ</bdi> (iʿrāb lafẓī)",
+   "back": "a muʿrab word's own ending carries the state, whether or not you can hear it",
+   "science": "Naḥw › 13 · Lafẓī and maḥallī",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-lafzi"
    ],
-   "id": "nhw-189"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-397"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>إِعْرَاب مَحَلِّيّ</bdi> (iʿrāb maḥallī)",
+   "back": "a mabnī word's place in the sentence has a state, though its ending never changes",
+   "science": "Naḥw › 13 · Lafẓī and maḥallī",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-lafzi"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-398"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>إِعْرَاب ظَاهِر</bdi> (iʿrāb ẓāhir)",
+   "back": "visible: you can hear the sign on the ending",
+   "science": "Naḥw › 13 · Lafẓī and maḥallī",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-lafzi"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-399"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>إِعْرَاب مُقَدَّر</bdi> (iʿrāb muqaddar)",
+   "back": "hidden: the sign is there, but the ending can't carry it",
+   "science": "Naḥw › 13 · Lafẓī and maḥallī",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-lafzi"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-400"
   },
   {
    "type": "cloze",
-   "text": "{{c1::All}} <bdi>أَسْمَاء</bdi> have <bdi>إِعْرَاب</bdi> (a mabnī one only by its position); {{c2::no}} <bdi>حُرُوف</bdi> do; and {{c3::some but not all}} <bdi>أَفْعَال</bdi> do",
+   "text": "<div>How a word holds its state:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::lafẓī}}: on its own ending, because it is muʿrab<ul style=\"display: block; padding-left: 1.1em\"><li>{{c2::ẓāhir}}: you hear the sign, as in <bdi>جَاءَ زَيْدٌ</bdi></li><li>{{c3::muqaddar}}: the ending can't carry it, as in <bdi>جَاءَ الفَتَى</bdi></li></ul></li><li>{{c4::maḥallī}}: by its position only, because it is mabnī, as in <bdi>جَاءَ هٰذَا</bdi></li></ul>",
    "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-190"
-  },
-  {
-   "type": "basic",
-   "front": "What are the four anwāʿ al-bināʾ, the endings a mabnī word can be fixed on?",
-   "back": "Sukūn, fatḥah, kasrah and ḍammah",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-191"
-  },
-  {
-   "type": "basic",
-   "front": "What are the four anwāʿ al-iʿrāb?",
-   "back": "Rafʿ, naṣb, jarr and jazm",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-192"
-  },
-  {
-   "type": "cloze",
-   "text": "The sign of each state: rafʿ, {{c1::a ḍammah}}; naṣb, {{c2::a fatḥah}}; jarr, {{c3::a kasrah}}; jazm, {{c4::a sukūn}}. Each can be replaced by a substitute, such as a letter.",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-193"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>بِالحَرَكَات</bdi> (bi-l-ḥarakāt)",
-   "meaning": "iʿrāb shown by vowel signs: ḍammah, fatḥah, kasrah or sukūn",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-194"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>بِالحُرُوف</bdi> (bi-l-ḥurūf)",
-   "meaning": "iʿrāb shown by letters, such as <bdi>و</bdi> or <bdi>ا</bdi>: only the changing letter is the sign",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-195"
-  },
-  {
-   "type": "basic",
-   "front": "Which iʿrāb state belongs only to the ism?",
-   "back": "Jarr",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-196"
-  },
-  {
-   "type": "basic",
-   "front": "Which iʿrāb state belongs only to the fiʿl?",
-   "back": "Jazm",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-197"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>إِعْرَاب لَفْظِيّ</bdi> (iʿrāb lafẓī)",
-   "meaning": "the iʿrāb a <bdi>مُعْرَب</bdi> word carries on its own ending, whether you can hear it or not — as opposed to the iʿrāb of a position",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-198"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>إِعْرَاب مَحَلِّيّ</bdi> (iʿrāb maḥallī)",
-   "meaning": "iʿrāb of position — a <bdi>مَبْنِيّ</bdi> word fills a slot that has a state, but can't show it",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-199"
-  },
-  {
-   "type": "basic",
-   "front": "Why does a <bdi>مَبْنِيّ اِسْم</bdi> still have <bdi>إِعْرَاب مَحَلِّيّ</bdi>?",
-   "back": "Every <bdi>اِسْم</bdi> in a sentence fills a position that has a grammatical state. The <bdi>مَبْنِيّ</bdi> word can't show it, so its state is one of position: in <bdi>جَاءَ هَذَا</bdi>, <bdi>هَذَا</bdi> is <bdi>مَبْنِيّ</bdi> but stands in the place of <bdi>رَفْع</bdi>, as the <bdi>فَاعِل</bdi>.",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-200"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>إِعْرَاب ظَاهِر</bdi> (iʿrāb ẓāhir)",
-   "meaning": "visible iʿrāb — the ending of a <bdi>مُعْرَب</bdi> word shows its state",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-201"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>إِعْرَاب مُقَدَّر</bdi> (iʿrāb muqaddar)",
-   "meaning": "hidden iʿrāb — a <bdi>مُعْرَب</bdi> word whose ending can't show its state",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
-   "tags": [
-    "nahw",
-    "nahw-irab"
-   ],
-   "id": "nhw-202"
-  },
-  {
-   "type": "cloze",
-   "text": "<div>Every ism has a grammatical state, held in one of two ways:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::<bdi>إِعْرَاب لَفْظِيّ</bdi>}}: on a muʿrab word's own ending<ul style=\"display: block; padding-left: 1.1em\"><li>{{c2::<bdi>ظَاهِر</bdi>}}: the ending shows it, as in <bdi>جَاءَ زَيْدٌ</bdi></li><li>{{c3::<bdi>مُقَدَّر</bdi>}}: the ending can't show it, as in <bdi>جَاءَ الفَتَى</bdi></li></ul></li><li>{{c4::<bdi>إِعْرَاب مَحَلِّيّ</bdi>}}: by its position only, for a mabnī word, as in <bdi>جَاءَ هٰذَا</bdi></li></ul>",
-   "extra": "",
-   "tier": 1,
    "science": "Naḥw › Big picture",
    "tags": [
     "nahw",
-    "nahw-irab",
+    "nahw-ch2",
+    "nahw-lafzi",
     "nahw-overview"
    ],
-   "id": "nhw-203"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-401"
   },
   {
    "type": "basic",
-   "front": "What decides whether a word that shows no iʿrāb has <bdi>إِعْرَاب مُقَدَّر</bdi> or <bdi>إِعْرَاب مَحَلِّيّ</bdi>?",
-   "back": "Whether it is <bdi>مَبْنِيّ</bdi>. In <bdi>جَاءَ الفَتَى</bdi>, the word <bdi>الفَتَى</bdi> is <bdi>مُعْرَب</bdi>: it has a ḍammah that its alif can't carry, so its iʿrāb is <bdi>مُقَدَّر</bdi>. In <bdi>جَاءَ هَذَا</bdi>, the word <bdi>هَذَا</bdi> is <bdi>مَبْنِيّ</bdi> on sukūn: it has no ḍammah at all, and only its position is in the place of <bdi>رَفْع</bdi>, so its iʿrāb is <bdi>مَحَلِّيّ</bdi>.",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "Neither <bdi>الفَتَى</bdi> nor <bdi>هٰذَا</bdi> shows its state. What question tells you which is muqaddar and which maḥallī?",
+   "back": "Is the word mabnī? <bdi>الفَتَى</bdi> isn't: it has a sign that can't be pronounced (muqaddar). <bdi>هٰذَا</bdi> is: it has no sign, only a position (maḥallī)",
+   "science": "Naḥw › 13 · Lafẓī and maḥallī",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-lafzi"
    ],
-   "id": "nhw-204"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-402"
   },
   {
    "type": "basic",
-   "front": "Which words have <bdi>إِعْرَاب مُقَدَّر</bdi>?",
-   "back": "The <bdi>اِسْم مَقْصُور</bdi>, ending in an alif (<bdi>الفَتَى</bdi>); the <bdi>اِسْم مَنْقُوص</bdi>, ending in a <bdi>ي</bdi> after a kasrah (<bdi>القَاضِي</bdi>); an <bdi>اِسْم</bdi> joined to the speaker's <bdi>ي</bdi> (<bdi>كِتَابِي</bdi>); and a <bdi>مُضَارِع</bdi> ending in a weak letter (<bdi>يَسْعَى</bdi>, <bdi>يَدْعُو</bdi>, <bdi>يَرْمِي</bdi>).",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "Why do we give a mabnī ism a state at all, when its ending can't show one?",
+   "back": "Every ism in a sentence needs a state, so we describe its position",
+   "science": "Naḥw › 13 · Lafẓī and maḥallī",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-lafzi"
    ],
-   "id": "nhw-205"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-403"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Five kinds of word hide a sign:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">the word</th><th style=\"padding: 6px 8px\">hidden in</th><th style=\"padding: 6px 8px\">for example</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::ism maqṣūr: ends in an alif}}</th><td style=\"padding: 6px 8px\">rafʿ, naṣb, jarr</td><td style=\"padding: 6px 8px\">{{c1::<bdi>الفَتَى</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">{{c2::an ism joined to “my” yāʾ}}</th><td style=\"padding: 6px 8px\">rafʿ, naṣb, jarr</td><td style=\"padding: 6px 8px\">{{c2::<bdi>كِتَابِي</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">{{c3::ism manqūṣ: ends in a yāʾ after a kasrah}}</th><td style=\"padding: 6px 8px\">rafʿ, jarr</td><td style=\"padding: 6px 8px\">{{c3::<bdi>القَاضِي</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">{{c4::a muḍāriʿ ending in an alif}}</th><td style=\"padding: 6px 8px\">rafʿ, naṣb</td><td style=\"padding: 6px 8px\">{{c4::<bdi>يَسْعَى</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">{{c5::a muḍāriʿ ending in a wāw or yāʾ}}</th><td style=\"padding: 6px 8px\">rafʿ</td><td style=\"padding: 6px 8px\">{{c5::<bdi>يَدْعُو</bdi>}}</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-lafzi",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-404"
   },
   {
    "type": "basic",
-   "front": "Why does <bdi>الفَتَى</bdi> never show its state, while <bdi>القَاضِي</bdi> shows one of the three?",
-   "back": "<bdi>الفَتَى</bdi> ends in an alif, which can't carry any vowel, so all three states are <bdi>مُقَدَّر</bdi>. The <bdi>ي</bdi> of <bdi>القَاضِي</bdi> carries a fatḥah (<bdi>رَأَيْتُ القَاضِيَ</bdi>), but a ḍammah or kasrah on it is too heavy, so <bdi>رَفْع</bdi> and <bdi>جَرّ</bdi> are <bdi>مُقَدَّر</bdi>.",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "Some books divide iʿrāb into lafẓī, taqdīrī and maḥallī. What do lafẓī and taqdīrī mean there?",
+   "back": "Lafẓī is only the visible kind (our ẓāhir), and taqdīrī is the hidden kind (our muqaddar)",
+   "science": "Naḥw › 13 · Lafẓī and maḥallī",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-lafzi"
    ],
-   "id": "nhw-206"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-405"
   },
   {
    "type": "basic",
-   "front": "What does a parser mean by <bdi>لَا مَحَلَّ لَهُ مِنَ الإِعْرَاب</bdi>, said of a <bdi>حَرْف</bdi>?",
-   "back": "That it has no place in iʿrāb at all: a <bdi>حَرْف</bdi> is always <bdi>مَبْنِيّ</bdi>, and never fills a position that has a grammatical state.",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "What do we say of a ḥarf's iʿrāb, since it never has a state?",
+   "back": "<bdi>لَا مَحَلَّ لَهُ مِنَ الإِعْرَابِ</bdi>: it has no place in iʿrāb",
+   "science": "Naḥw › 13 · Lafẓī and maḥallī",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-lafzi"
    ],
-   "id": "nhw-207"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-406"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Which verbs are mabnī, and which are muʿrab:</div><ul style=\"padding-left: 1.3em\"><li>always mabnī: {{c1::the māḍī}} and {{c2::the amr}}</li><li>muʿrab: {{c3::the muḍāriʿ}}, with {{c4::rafʿ}} as its default, except<ul style=\"display: block; padding-left: 1.1em\"><li>with the feminine plural nūn, <bdi>يَكْتُبْنَ</bdi>: {{c5::mabnī ʿalā al-sukūn}}</li><li>with the nūn of emphasis attached directly, <bdi>لَيَكْتُبَنَّ</bdi>: {{c6::mabnī ʿalā al-fatḥ}}</li></ul></li></ul>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-fil-irab",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-407"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>How the muʿrab muḍāriʿ shows its state:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">the ending</th><th style=\"padding: 6px 8px\">rafʿ</th><th style=\"padding: 6px 8px\">naṣb</th><th style=\"padding: 6px 8px\">jazm</th></tr><tr><th style=\"padding: 6px 8px\">sound</th><td style=\"padding: 6px 8px\">ḍammah</td><td style=\"padding: 6px 8px\">fatḥah</td><td style=\"padding: 6px 8px\">sukūn</td></tr><tr><th style=\"padding: 6px 8px\">an alif</th><td style=\"padding: 6px 8px\">{{c1::hidden ḍammah}}</td><td style=\"padding: 6px 8px\">{{c1::hidden fatḥah}}</td><td style=\"padding: 6px 8px\">{{c2::the alif drops}}</td></tr><tr><th style=\"padding: 6px 8px\">a wāw or yāʾ</th><td style=\"padding: 6px 8px\">{{c3::hidden ḍammah}}</td><td style=\"padding: 6px 8px\">{{c4::fatḥah}}</td><td style=\"padding: 6px 8px\">{{c5::the last letter drops}}</td></tr><tr><th style=\"padding: 6px 8px\">the nūn of iʿrāb</th><td style=\"padding: 6px 8px\">{{c6::the nūn stays}}</td><td style=\"padding: 6px 8px\">{{c7::the nūn drops}}</td><td style=\"padding: 6px 8px\">{{c7::the nūn drops}}</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-fil-irab",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-408"
   },
   {
    "type": "basic",
-   "front": "Which verbs are mabnī?",
-   "back": "The māḍī, the amr, and the muḍāriʿ's two feminine plurals",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "Which forms of the muḍāriʿ end in the nūn of iʿrāb?",
+   "back": "The duals, the masculine plurals, and “you” feminine singular",
+   "science": "Naḥw › 14 · Which verbs are muʿrab",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-fil-irab"
    ],
-   "id": "nhw-208"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-409"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>نُون الوِقَايَة</bdi> (nūn al-wiqāyah)",
+   "meaning": "the nūn of protection, between a verb and the speaker's yāʾ",
+   "science": "Naḥw › 14 · Which verbs are muʿrab",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-fil-irab"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-410"
   },
   {
    "type": "basic",
-   "front": "Which two endings make a <bdi>مُضَارِع مَبْنِيّ</bdi>, and on what is it built?",
-   "back": "<bdi>نُون النِّسْوَة</bdi>, on sukūn (<bdi>يَكْتُبْنَ</bdi>); and <bdi>نُون التَّوْكِيد</bdi> joined directly, on fatḥah (<bdi>لَيَكْتُبَنَّ</bdi>)",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "Why is there a nūn in <bdi>ضَرَبَنِي</bdi>, “he hit me”?",
+   "back": "The speaker's yāʾ needs a kasrah before it, and a verb can't take one there. The nūn carries it instead",
+   "science": "Naḥw › 14 · Which verbs are muʿrab",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-fil-irab"
    ],
-   "id": "nhw-209"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-411"
   },
   {
    "type": "basic",
-   "front": "Why is the relative pronoun <bdi>الَّذِي مَبْنِيّ</bdi>?",
-   "back": "It resembles a ḥarf in dependence: it needs other words, its <bdi>صِلَة</bdi>, to complete its meaning",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "Isms are muʿrab by default. Why are some of them mabnī?",
+   "back": "They resemble a ḥarf: in dependence, in form, or in meaning",
+   "science": "Naḥw › 15 · Why some isms are mabnī",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-mabni"
    ],
-   "id": "nhw-210"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-412"
   },
   {
    "type": "basic",
-   "front": "Why are pronouns such as <bdi>تُ</bdi> and <bdi>نَا مَبْنِيّ</bdi>?",
-   "back": "They resemble a ḥarf in form: each is built of fewer than three letters",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "Why is <bdi>الَّذِي</bdi> mabnī?",
+   "back": "It resembles a ḥarf in dependence: it needs another word, its ṣilah, to complete its meaning",
+   "science": "Naḥw › 15 · Why some isms are mabnī",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-mabni"
    ],
-   "id": "nhw-211"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-413"
+  },
+  {
+   "type": "basic",
+   "front": "Why are pronouns such as <bdi>تُ</bdi> and <bdi>نَا</bdi> mabnī?",
+   "back": "They resemble a ḥarf in form: they have fewer than three letters",
+   "science": "Naḥw › 15 · Why some isms are mabnī",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-mabni"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-414"
+  },
+  {
+   "type": "basic",
+   "front": "Why is a question word such as <bdi>مَتَى</bdi> mabnī?",
+   "back": "It resembles a ḥarf in meaning: it does the job of one, asking a question",
+   "science": "Naḥw › 15 · Why some isms are mabnī",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-mabni"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-415"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The eight families of mabnī isms:</div><ol><li>{{c1::pronouns}}: <bdi>هُوَ</bdi></li><li>{{c2::relative isms}}: <bdi>الَّذِي</bdi></li><li>{{c3::pointing isms}}: <bdi>هٰذَا</bdi></li><li>{{c4::isms with verb meanings}}: <bdi>آمِينَ</bdi></li><li>{{c5::sound isms}}: <bdi>أُفّ</bdi></li><li>{{c6::some time and place words}}: <bdi>إِذَا</bdi></li><li>{{c7::stand-in words}}: <bdi>كَمْ</bdi></li><li>{{c8::compound numbers}}: <bdi>أَحَدَ عَشَرَ</bdi></li></ol>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-mabni",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-416"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">الشَّبَه الافْتِقَارِيّ</div>",
    "meaning": "resembling a ḥarf in dependence: needing other words to complete the meaning",
    "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "science": "Naḥw › 15 · Why some isms are mabnī",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-mabni"
    ],
    "id": "nhw-212"
   },
@@ -2510,1306 +2807,2043 @@
    "term": "<div class=\"arabic\">الشَّبَه الوَضْعِيّ</div>",
    "meaning": "resembling a ḥarf in form: being built of fewer than three letters",
    "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "science": "Naḥw › 15 · Why some isms are mabnī",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-mabni"
    ],
    "id": "nhw-213"
   },
   {
    "type": "bidir",
-   "term": "<bdi>نُون الوِقَايَة</bdi> (nūn al-wiqāyah)",
-   "meaning": "“the nūn of protection”: the nūn between a verb and the speaker's <bdi>ي</bdi>, as in <bdi>ضَرَبَنِي</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "term": "<bdi>ضَمِير مُنْفَصِل</bdi> (ḍamīr munfaṣil)",
+   "meaning": "a pronoun that stands alone",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-damair"
    ],
-   "id": "nhw-214"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-417"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ضَمِير مُتَّصِل</bdi> (ḍamīr muttaṣil)",
+   "meaning": "a pronoun attached to a word",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-damair"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-418"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The five groups of pronouns:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">state</th><th style=\"padding: 6px 8px\">separate</th><th style=\"padding: 6px 8px\">attached</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::rafʿ}}</th><td style=\"padding: 6px 8px\"><bdi>هُوَ</bdi>, he</td><td style=\"padding: 6px 8px\">the tāʾ in <bdi>نَصَرْتُ</bdi>, I helped</td></tr><tr><th style=\"padding: 6px 8px\">{{c2::naṣb}}</th><td style=\"padding: 6px 8px\"><bdi>إِيَّاكَ</bdi>, you</td><td style=\"padding: 6px 8px\">the kāf in <bdi>نَصَرَكَ</bdi>, he helped you</td></tr><tr><th style=\"padding: 6px 8px\">{{c3::jarr}}</th><td style=\"padding: 6px 8px\">{{c4::none: always attached}}</td><td style=\"padding: 6px 8px\">the kāf in <bdi>لَكَ</bdi>, for you</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-damair",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-419"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ضَمِير بَارِز</bdi> (ḍamīr bāriz)",
+   "meaning": "a visible pronoun: it is written in the wording",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-damair"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-420"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>ضَمِير مُسْتَتِر</bdi> (ḍamīr mustatir)",
+   "meaning": "a hidden pronoun: it is understood from the verb",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-damair"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-421"
+  },
+  {
+   "type": "cloze",
+   "text": "Where the subject pronoun is hidden: in the māḍī, {{c1::he and she}}; in the muḍāriʿ, {{c2::he, she, you (masculine singular), I and we}}; in the amr, {{c3::you (masculine singular)}}.",
+   "extra": "",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-damair"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-422"
   },
   {
    "type": "basic",
-   "front": "Why does a verb take a nūn before the speaker's <bdi>ي</bdi>, as in <bdi>ضَرَبَنِي</bdi>?",
-   "back": "The <bdi>ي</bdi> needs a kasrah before it, and a verb can't take a kasrah. So <bdi>نُون الوِقَايَة</bdi> is added to carry it, protecting the verb's own ending.",
-   "tier": 1,
-   "science": "Naḥw › 11 · Muʿrab and mabnī",
+   "front": "In <bdi>نَصَرَتْ</bdi>, “she helped”, what is the tāʾ?",
+   "back": "Only the mark of the feminine. The pronoun, she, is hidden",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
    "tags": [
     "nahw",
-    "nahw-irab"
+    "nahw-ch2",
+    "nahw-damair"
    ],
-   "id": "nhw-215"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-423"
   },
   {
    "type": "basic",
-   "front": "What is ḍamīr al-shaʾn?",
-   "back": "A pronoun that refers ahead, to the sentence that follows, rather than back to something already mentioned",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "front": "What makes ḍamīr al-shaʾn different from a normal pronoun?",
+   "back": "It opens a sentence and is explained by what comes after it. A normal pronoun refers back to something already mentioned",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
    "tags": [
     "nahw",
-    "nahw-mawsul"
+    "nahw-ch2",
+    "nahw-damair"
    ],
-   "id": "nhw-216"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-424"
   },
   {
    "type": "basic",
-   "front": "How does ḍamīr al-qiṣṣah differ from ḍamīr al-shaʾn?",
-   "back": "Only in gender: it is the feminine form",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "front": "In <bdi>قُلْ هُوَ اللَّهُ أَحَدٌ</bdi> (112:1), what kind of pronoun is <bdi>هُوَ</bdi>?",
+   "back": "Ḍamīr al-shaʾn",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
    "tags": [
     "nahw",
-    "nahw-mawsul"
+    "nahw-ch2",
+    "nahw-damair"
    ],
-   "id": "nhw-217"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-425"
+  },
+  {
+   "type": "basic",
+   "front": "In <bdi>فَإِنَّهَا لَا تَعْمَى الأَبْصَارُ</bdi> (22:46), what kind of pronoun is the <bdi>هَا</bdi>?",
+   "back": "Ḍamīr al-qiṣṣah: the same thing as ḍamīr al-shaʾn, but feminine",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-damair"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-426"
   },
   {
    "type": "bidir",
    "term": "<bdi>ضَمِير الفَصْل</bdi> (ḍamīr al-faṣl)",
-   "meaning": "“the pronoun of separation”: a pronoun between the mubtadaʾ and the khabar, for emphasis and separation — <bdi>أُولَٰئِكَ هُمُ المُفْلِحُونَ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "meaning": "the separating pronoun: it comes between a mubtadaʾ and a definite khabar",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
    "tags": [
     "nahw",
-    "nahw-mawsul"
+    "nahw-ch2",
+    "nahw-damair"
    ],
-   "id": "nhw-218"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-427"
+  },
+  {
+   "type": "basic",
+   "front": "In <bdi>أُولٰئِكَ هُمُ المُفْلِحُونَ</bdi> (2:5), what does the pronoun <bdi>هُمُ</bdi> do?",
+   "back": "It adds emphasis, and shows that <bdi>المُفْلِحُونَ</bdi> is the khabar, not a ṣifah",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-damair"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-428"
   },
   {
    "type": "bidir",
    "term": "<bdi>اِسْم مَوْصُول</bdi> (ism mawṣūl)",
-   "meaning": "a relative pronoun — it can't form a complete part of the sentence without its ṣilah",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "meaning": "a relative ism: it can't be a complete part of a sentence without its ṣilah",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-mawsul"
    ],
-   "id": "nhw-219"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-429"
   },
   {
    "type": "bidir",
    "term": "<bdi>صِلَة</bdi> (ṣilah)",
-   "meaning": "the clause that completes an ism mawṣūl — generally a jumlah khabariyyah, with a pronoun referring back to it",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "meaning": "the statement after an ism mawṣūl that completes its meaning, generally a jumlah khabariyyah",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-mawsul"
    ],
-   "id": "nhw-220"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-430"
   },
   {
    "type": "bidir",
    "term": "<bdi>عَائِد</bdi> (ʿāʾid)",
-   "meaning": "the pronoun in the ṣilah that refers back to the ism mawṣūl — it can be bāriz or mustatir",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "meaning": "the pronoun inside the ṣilah that refers back to the ism mawṣūl",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-mawsul"
    ],
-   "id": "nhw-221"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-431"
+  },
+  {
+   "type": "basic",
+   "front": "What is the ṣilah's place in iʿrāb?",
+   "back": "It has none",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-mawsul"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-432"
+  },
+  {
+   "type": "basic",
+   "front": "In which two ways can the ʿāʾid appear?",
+   "back": "Visible (bāriz) or hidden (mustatir)",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-mawsul"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-433"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Taking apart <bdi>رَأَيْتُ الَّذِي أُخْتُهُ طَبِيبَةٌ</bdi>, “I saw the one whose sister is a doctor”:</div><ul style=\"padding-left: 1.3em\"><li><bdi>الَّذِي</bdi>: {{c1::the ism mawṣūl}}, {{c2::in the place of naṣb, as the mafʿūl bihi}}</li><li><bdi>أُخْتُهُ طَبِيبَةٌ</bdi>: {{c3::the ṣilah}}</li><li>the <bdi>ـهُ</bdi> of <bdi>أُخْتُهُ</bdi>: {{c4::the ʿāʾid}}</li></ul>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-mawsul",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-434"
   },
   {
    "type": "cloze",
    "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><th class=\"arabic\"></th><th class=\"arabic\">مُفْرَد</th><th class=\"arabic\">مُثَنًّى</th><th class=\"arabic\">جَمْع</th></tr><tr><th class=\"arabic\">مُذَكَّر</th><td class=\"arabic\">{{c1::الَّذِي}}</td><td class=\"arabic\">{{c2::اللَّذَانِ / اللَّذَيْنِ}}</td><td class=\"arabic\">{{c3::الَّذِينَ}}</td></tr><tr><th class=\"arabic\">مُؤَنَّث</th><td class=\"arabic\">{{c4::الَّتِي}}</td><td class=\"arabic\">{{c5::اللَّتَانِ / اللَّتَيْنِ}}</td><td class=\"arabic\">{{c6::اللَّاتِي / اللَّوَاتِي}}</td></tr></table></div>",
    "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-mawsul"
    ],
-   "id": "nhw-222"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-435"
   },
   {
    "type": "basic",
-   "front": "Which relative pronouns are muʿrab?",
-   "back": "Only the duals: <bdi>اللَّذَانِ</bdi> and <bdi>اللَّتَانِ</bdi> in rafʿ, <bdi>اللَّذَيْنِ</bdi> and <bdi>اللَّتَيْنِ</bdi> in naṣb and jarr. The rest are mabnī",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "front": "Which relative isms change their ending with the state?",
+   "back": "The duals: <bdi>اللَّذَانِ</bdi> and <bdi>اللَّتَانِ</bdi> in rafʿ, <bdi>اللَّذَيْنِ</bdi> and <bdi>اللَّتَيْنِ</bdi> in naṣb and jarr. <bdi>أَيٌّ</bdi> and <bdi>أَيَّةٌ</bdi> are normally muʿrab too",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-mawsul"
    ],
-   "id": "nhw-223"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-436"
   },
   {
    "type": "basic",
-   "front": "Which relative pronouns serve every gender and number?",
+   "front": "Without vowels, how does the spelling tell <bdi>اللذين</bdi>, the dual, from <bdi>الذين</bdi>, the plural?",
+   "back": "The dual is written with two lāms, the plural with one",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-mawsul"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-437"
+  },
+  {
+   "type": "basic",
+   "front": "Which relative isms are used for every gender and number?",
    "back": "<bdi>مَنْ</bdi> and <bdi>مَا</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-mawsul"
    ],
-   "id": "nhw-224"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-438"
   },
   {
    "type": "basic",
-   "front": "How are <bdi>مَنْ</bdi> and <bdi>مَا</bdi> divided?",
-   "back": "<bdi>مَنْ</bdi> is for intelligent beings; <bdi>مَا</bdi> for non-intelligent ones",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "front": "How are the relative isms <bdi>مَنْ</bdi> and <bdi>مَا</bdi> divided?",
+   "back": "<bdi>مَنْ</bdi> is for intelligent beings, <bdi>مَا</bdi> for non-intelligent ones",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-mawsul"
    ],
-   "id": "nhw-225"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-439"
   },
   {
    "type": "basic",
-   "front": "Which two relative pronouns are formed from <bdi>أَيّ</bdi>, and what do they mean?",
-   "back": "<bdi>أَيٌّ</bdi>, meaning <bdi>الَّذِي</bdi>, and <bdi>أَيَّةٌ</bdi>, meaning <bdi>الَّتِي</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "front": "As relative isms, what do <bdi>أَيٌّ</bdi> and <bdi>أَيَّةٌ</bdi> mean?",
+   "back": "<bdi>أَيٌّ</bdi> means <bdi>الَّذِي</bdi>, and <bdi>أَيَّةٌ</bdi> means <bdi>الَّتِي</bdi>",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-mawsul"
    ],
-   "id": "nhw-226"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-440"
   },
   {
    "type": "basic",
-   "front": "What effect does al- have before an ism fāʿil or ism mafʿūl?",
-   "back": "It works like an ism mawṣūl: <bdi>الضَّارِبُ</bdi> means <bdi>الَّذِي ضَرَبَ</bdi>, “the one who struck”",
-   "tier": 1,
-   "science": "Naḥw › 12 · Mabnī isms: special pronouns and relatives",
+   "front": "In <bdi>الضَّارِبُ</bdi>, “the one who hits”, what is the al-?",
+   "back": "An ism mawṣūl, not simply “the”: it does this before an ism fāʿil or ism mafʿūl",
+   "science": "Naḥw › 17 · Mabnī isms: relative isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-mawsul"
    ],
-   "id": "nhw-227"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-441"
   },
   {
    "type": "cloze",
-   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><th class=\"arabic\" colspan=4>اِسْمُ الإِشَارَةِ لِلْقَرِيبِ</th></tr><tr><th class=\"arabic\"></th><th class=\"arabic\">مُفْرَد</th><th class=\"arabic\">مُثَنًّى</th><th class=\"arabic\">جَمْع</th></tr><tr><th class=\"arabic\">مُذَكَّر</th><td class=\"arabic\">{{c1::هٰذَا}}</td><td class=\"arabic\">{{c2::هٰذَانِ / هٰذَيْنِ}}</td><td class=\"arabic\" rowspan=2>{{c3::هٰؤُلَاءِ}}</td></tr><tr><th class=\"arabic\">مُؤَنَّث</th><td class=\"arabic\">{{c4::هٰذِهِ}}</td><td class=\"arabic\">{{c5::هَاتَانِ / هَاتَيْنِ}}</td></tr></table></div>",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><th class=\"arabic\" colspan=4>لِلْقَرِيبِ</th></tr><tr><th class=\"arabic\"></th><th class=\"arabic\">مُفْرَد</th><th class=\"arabic\">مُثَنًّى</th><th class=\"arabic\">جَمْع</th></tr><tr><th class=\"arabic\">مُذَكَّر</th><td class=\"arabic\">{{c1::هٰذَا}}</td><td class=\"arabic\">{{c2::هٰذَانِ / هٰذَيْنِ}}</td><td class=\"arabic\" rowspan=2>{{c3::هٰؤُلَاءِ}}</td></tr><tr><th class=\"arabic\">مُؤَنَّث</th><td class=\"arabic\">{{c4::هٰذِهِ}}</td><td class=\"arabic\">{{c5::هَاتَانِ / هَاتَيْنِ}}</td></tr></table></div>",
    "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 13 · Mabnī isms: demonstratives",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-ishara"
    ],
-   "id": "nhw-228"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-442"
   },
   {
    "type": "cloze",
-   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><th class=\"arabic\" colspan=4>اِسْمُ الإِشَارَةِ لِلْبَعِيدِ</th></tr><tr><th class=\"arabic\"></th><th class=\"arabic\">مُفْرَد</th><th class=\"arabic\">مُثَنًّى</th><th class=\"arabic\">جَمْع</th></tr><tr><th class=\"arabic\">مُذَكَّر</th><td class=\"arabic\">{{c1::ذٰلِكَ}}</td><td class=\"arabic\">{{c2::ذَانِكَ / ذَيْنِكَ}}</td><td class=\"arabic\" rowspan=2>{{c3::أُولٰئِكَ}}</td></tr><tr><th class=\"arabic\">مُؤَنَّث</th><td class=\"arabic\">{{c4::تِلْكَ}}</td><td class=\"arabic\">{{c5::تَانِكَ / تَيْنِكَ}}</td></tr></table></div>",
+   "text": "<div class=\"arabic\"><table dir=\"rtl\" style=\"color: inherit\"><tr><th class=\"arabic\" colspan=4>لِلْبَعِيدِ</th></tr><tr><th class=\"arabic\"></th><th class=\"arabic\">مُفْرَد</th><th class=\"arabic\">مُثَنًّى</th><th class=\"arabic\">جَمْع</th></tr><tr><th class=\"arabic\">مُذَكَّر</th><td class=\"arabic\">{{c1::ذٰلِكَ}}</td><td class=\"arabic\">{{c2::ذَانِكَ / ذَيْنِكَ}}</td><td class=\"arabic\" rowspan=2>{{c3::أُولٰئِكَ}}</td></tr><tr><th class=\"arabic\">مُؤَنَّث</th><td class=\"arabic\">{{c4::تِلْكَ}}</td><td class=\"arabic\">{{c5::تَانِكَ / تَيْنِكَ}}</td></tr></table></div>",
    "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 13 · Mabnī isms: demonstratives",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-ishara"
    ],
-   "id": "nhw-229"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-443"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>القَرِيب</bdi> (al-qarīb), of pointing isms",
+   "meaning": "the near ones, such as <bdi>هٰذَا</bdi>",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-ishara"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-444"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>البَعِيد</bdi> (al-baʿīd), of pointing isms",
+   "meaning": "the far ones, such as <bdi>ذٰلِكَ</bdi>",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-ishara"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-445"
   },
   {
    "type": "basic",
-   "front": "Which demonstratives are muʿrab?",
-   "back": "Only the duals: <bdi>هٰذَانِ</bdi> and <bdi>هَاتَانِ</bdi> in rafʿ, <bdi>هٰذَيْنِ</bdi> and <bdi>هَاتَيْنِ</bdi> in naṣb and jarr, and the far ones likewise. The rest are mabnī",
-   "tier": 1,
-   "science": "Naḥw › 13 · Mabnī isms: demonstratives",
+   "front": "Which pointing isms change their ending with the state?",
+   "back": "The duals: an alif in rafʿ (<bdi>هٰذَانِ</bdi>), a yāʾ in naṣb and jarr (<bdi>هٰذَيْنِ</bdi>), and the others likewise",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-ishara"
    ],
-   "id": "nhw-230"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-446"
   },
   {
    "type": "basic",
-   "front": "Which near demonstratives are written with an implied (dagger) alif after the <bdi>هـ</bdi>, and which with a written one?",
-   "back": "An implied alif in <bdi>هٰذَا</bdi>, <bdi>هٰذِهِ</bdi>, <bdi>هٰذَانِ</bdi> and <bdi>هٰؤُلَاءِ</bdi>; a written one only in <bdi>هَاتَانِ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 13 · Mabnī isms: demonstratives",
+   "front": "Which near pointing isms write out the alif after the hāʾ, instead of a small dagger alif?",
+   "back": "Only the feminine duals: <bdi>هَاتَانِ</bdi> and <bdi>هَاتَيْنِ</bdi>",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-ishara"
    ],
-   "id": "nhw-231"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-447"
   },
   {
    "type": "basic",
-   "front": "Which far demonstratives are written with an implied (dagger) alif?",
-   "back": "<bdi>ذٰلِكَ</bdi>, after the <bdi>ذ</bdi>, and <bdi>أُولٰئِكَ</bdi>, after the <bdi>ل</bdi> — whose <bdi>و</bdi> is written but silent. <bdi>ذَانِكَ</bdi> and <bdi>تَانِكَ</bdi> write theirs, and <bdi>تِلْكَ</bdi> has none.",
-   "tier": 1,
-   "science": "Naḥw › 13 · Mabnī isms: demonstratives",
+   "front": "Which far pointing isms have a dagger alif?",
+   "back": "<bdi>ذٰلِكَ</bdi> and <bdi>أُولٰئِكَ</bdi>",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-ishara"
    ],
-   "id": "nhw-232"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-448"
   },
   {
    "type": "basic",
-   "front": "What is the core of every ism al-ishārah?",
-   "back": "<bdi>ذَا</bdi>: prefixes and suffixes are added to it",
-   "tier": 1,
-   "science": "Naḥw › 13 · Mabnī isms: demonstratives",
+   "front": "Which letter of <bdi>أُولٰئِكَ</bdi> is written but silent?",
+   "back": "The wāw",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-ishara"
    ],
-   "id": "nhw-233"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-449"
+  },
+  {
+   "type": "basic",
+   "front": "Which part of <bdi>هٰذَا</bdi> and <bdi>ذٰلِكَ</bdi> is the actual ism ishārah?",
+   "back": "<bdi>ذَا</bdi>: the rest is added before or after it",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-ishara"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-450"
   },
   {
    "type": "basic",
    "front": "What is the <bdi>هَا</bdi> at the start of <bdi>هٰذَا</bdi>?",
-   "back": "A <bdi>حَرْف تَنْبِيه</bdi>, a particle that calls attention — so common that it's usually counted as part of the word",
-   "tier": 1,
-   "science": "Naḥw › 13 · Mabnī isms: demonstratives",
+   "back": "A ḥarf of tanbīh, for getting attention; it isn't part of the ism ishārah",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-ishara"
    ],
-   "id": "nhw-234"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-451"
   },
   {
    "type": "basic",
-   "front": "What is the <bdi>كَ</bdi> of <bdi>ذٰلِكَ</bdi> called?",
-   "back": "<bdi>حَرْف الخِطَاب</bdi>: the particle of address",
-   "tier": 1,
-   "science": "Naḥw › 13 · Mabnī isms: demonstratives",
+   "front": "What is the kāf at the end of <bdi>ذٰلِكَ</bdi>?",
+   "back": "Ḥarf al-khiṭāb, for addressing someone; it isn't a pronoun",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-ishara"
    ],
-   "id": "nhw-235"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-452"
   },
   {
    "type": "basic",
-   "front": "How can the ḥarf al-khiṭāb change?",
-   "back": "With the person addressed: <bdi>ذٰلِكُمْ</bdi> for a group, as in <bdi>ذٰلِكُمُ اللهُ رَبُّكُمْ</bdi> (6:102)",
-   "tier": 1,
-   "science": "Naḥw › 13 · Mabnī isms: demonstratives",
+   "front": "<bdi>ذٰلِكَ</bdi> can become <bdi>ذٰلِكُمْ</bdi>. What does the ending match?",
+   "back": "The people being spoken to, here a group; not the thing pointed at",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-ishara"
    ],
-   "id": "nhw-236"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-453"
+  },
+  {
+   "type": "basic",
+   "front": "What does the lām in <bdi>ذٰلِكَ</bdi> mark?",
+   "back": "Distance",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-ishara"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-454"
   },
   {
    "type": "bidir",
    "term": "<bdi>أَسْمَاء الأَفْعَال</bdi> (asmāʾ al-afʿāl)",
-   "meaning": "isms with the meaning of a verb that don't accept a verb's signs",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "isms that have the meaning of a fiʿl but don't accept its signs",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-237"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-455"
   },
   {
    "type": "basic",
-   "front": "What does an ism fiʿl carry that other isms don't?",
-   "back": "A tense, like a verb",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "front": "How did the grammarians class words like <bdi>هَيْهَاتَ</bdi>, which fit neither the ism nor the fiʿl?",
+   "back": "As isms that carry a tense",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-238"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-456"
   },
   {
    "type": "basic",
-   "front": "Why is an ism fiʿl still classed as an ism?",
-   "back": "It takes none of a verb's signs, so puzzled grammarians made it an ism with a tense",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "front": "After an ism fiʿl with a māḍī meaning, what is the noun?",
+   "back": "Its fāʿil, so it is marfūʿ",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-239"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-457"
+  },
+  {
+   "type": "basic",
+   "front": "In an ism fiʿl with an amr meaning, where is the doer, and what state is the object in?",
+   "back": "The doer is a hidden “you”; any object is manṣūb",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-asma-afal"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-458"
   },
   {
    "type": "bidir",
-   "term": "<div class=\"arabic\">آمِينَ</div>",
-   "meaning": "answer (our prayer)! — like <bdi>اِسْتَجِبْ</bdi>; also said <bdi>أَمِينَ</bdi>, with a short alif",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "term": "<div class=\"arabic\">هَيْهَاتَ</div>",
+   "meaning": "it is far off, far from happening (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-240"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-459"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">شَتَّانَ</div>",
-   "meaning": "how different (they are)! — like <bdi>اِفْتَرَقَ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "how different they are (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-241"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-460"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">سَرْعَانَ</div>",
-   "meaning": "how quickly! — like <bdi>سَرُعَ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "how quickly it happened (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-242"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-461"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">آمِينَ</div>",
+   "meaning": "answer, accept (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-asma-afal"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-462"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">رُوَيْدَ</div>",
-   "meaning": "gently! slowly! — like <bdi>أَمْهِلْ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "go easy, give respite (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-243"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-463"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">بَلْهَ</div>",
-   "meaning": "let alone, leave aside — like <bdi>دَعْ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "leave it (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-244"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-464"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">دُونَكَ ، هَا</div>",
-   "meaning": "take it! here you are — like <bdi>خُذْ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "take it (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-245"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-465"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">عَلَيْكَ</div>",
-   "meaning": "hold to! keep to! — like <bdi>اِلْزَمْ</bdi>: <bdi>عَلَيْكُمْ أَنْفُسَكُمْ</bdi> (5:105)",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "hold on to it (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-246"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-466"
   },
   {
    "type": "bidir",
-   "term": "<div class=\"arabic\">حَيَّهَلْ ، حَيَّ</div>",
-   "meaning": "hasten to! — like <bdi>أَقْبِلْ</bdi>: <bdi>حَيَّ عَلَى الصَّلَاةِ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "term": "<div class=\"arabic\">حَيَّ ، حَيَّهَلْ</div>",
+   "meaning": "come to it, hurry to it (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-247"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-467"
   },
   {
    "type": "bidir",
-   "term": "<div class=\"arabic\">هَيْتَ ، هَلُمَّ</div>",
-   "meaning": "come here! — like <bdi>تَعَالَ</bdi>, which most grammarians count as a verb: <bdi>هَيْتَ لَكَ</bdi> (12:23)",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "term": "<div class=\"arabic\">هَيْتَ</div>",
+   "meaning": "come (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-248"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-468"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">هَلُمَّ</div>",
+   "meaning": "come, or bring (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-asma-afal"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-469"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">صَهْ</div>",
-   "meaning": "hush! be quiet! — like <bdi>اُسْكُتْ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "be quiet (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-249"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-470"
   },
   {
    "type": "bidir",
-   "term": "<div class=\"arabic\">هَاتِ</div>",
-   "meaning": "give! bring! — <bdi>قُلْ هَاتُوا بُرْهَانَكُمْ</bdi> (2:111). Most grammarians count it as a verb, since it takes <bdi>هَاتِي</bdi> and <bdi>هَاتُوا</bdi>.",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "term": "<div class=\"arabic\">مَهْ</div>",
+   "meaning": "stop that (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-250"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-471"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">فَقَطْ</div>",
-   "meaning": "only — its <bdi>قَطْ</bdi> means “enough”",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "only, that's enough (an ism fiʿl)",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-251"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-472"
+  },
+  {
+   "type": "basic",
+   "front": "Which words for “come” and “give” do most grammarians count as verbs, not as asmāʾ al-afʿāl?",
+   "back": "<bdi>تَعَالَ</bdi> and <bdi>هَاتِ</bdi>",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-asma-afal"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-473"
   },
   {
    "type": "bidir",
    "term": "<bdi>أَسْمَاء الأَصْوَات</bdi> (asmāʾ al-aṣwāt)",
-   "meaning": "words that stand for sounds",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "sound isms: words that stand for sounds",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-252"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-474"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">أُحْ أُحْ</div>",
-   "meaning": "the sound of a cough",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "the sound of coughing",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-253"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-475"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">أُفّ</div>",
-   "meaning": "ugh! — a sound of pain or annoyance: <bdi>فَلَا تَقُلْ لَهُمَا أُفٍّ</bdi> (17:23)",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "a sound of pain, discomfort or annoyance",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-254"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-476"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">بَخْ</div>",
-   "meaning": "a sound of delight and approval — doubled, <bdi>بَخٍ بَخٍ</bdi>, “excellent!”",
-   "tier": 1,
-   "science": "Naḥw › 14 · Mabnī isms: verb-nouns and sound-words",
+   "meaning": "a sound of happiness or pleasure",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-asma-afal"
    ],
-   "id": "nhw-255"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-477"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">نَخْ</div>",
+   "meaning": "the sound for making a camel sit",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-asma-afal"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-478"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">غَاقْ</div>",
+   "meaning": "the caw of a crow",
+   "science": "Naḥw › 19 · Mabnī isms: verb meanings and sounds",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-asma-afal"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-479"
   },
   {
    "type": "cloze",
-   "text": "Ẓarf has three meanings: {{c1::a word meaning a time or place}}; {{c2::a derived ism on a time-or-place pattern, ṣarf's ism al-ẓarf}}; and {{c3::the mafʿūl fīh}}.",
+   "text": "<div>The word ẓarf has three meanings:</div><ol><li>{{c1::a word that means a time or place}}</li><li>{{c2::in Ṣarf, a derived ism on a pattern of time or place}}</li><li>{{c3::another name for the mafʿūl fīhi}}</li></ol>",
    "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-256"
-  },
-  {
-   "type": "basic",
-   "front": "Which ẓurūf does the chapter on the mabnī cover?",
-   "back": "Words of time or place that are mabnī; not every ẓarf is, since <bdi>يَوْم</bdi> is muʿrab",
    "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
-   "tags": [
-    "nahw",
-    "nahw-zuruf"
-   ],
-   "id": "nhw-257"
-  },
-  {
-   "type": "basic",
-   "front": "What role do these ẓurūf usually play in a sentence?",
-   "back": "The mafʿūl fīh",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
-   "tags": [
-    "nahw",
-    "nahw-zuruf"
-   ],
-   "id": "nhw-258"
+   "session": "redo-dec25",
+   "id": "nhw-480"
   },
   {
    "type": "bidir",
    "term": "<bdi>ظَرْف زَمَان</bdi> (ẓarf zamān)",
-   "meaning": "a ẓarf of time, such as <bdi>أَمْسِ</bdi>, yesterday",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "a word of time: it answers “when?”",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-259"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-481"
   },
   {
    "type": "bidir",
    "term": "<bdi>ظَرْف مَكَان</bdi> (ẓarf makān)",
-   "meaning": "a ẓarf of place, such as <bdi>خَلْفَ</bdi>, behind",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "a word of place: it answers “where?”",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-260"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-482"
+  },
+  {
+   "type": "basic",
+   "front": "Name a ẓarf that isn't mabnī.",
+   "back": "<bdi>يَوْم</bdi>, day: it is muʿrab",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-483"
+  },
+  {
+   "type": "basic",
+   "front": "What is a mabnī ẓarf's usual job, and so its usual place?",
+   "back": "Mafʿūl fīhi, so it is usually in the place of naṣb",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-484"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">إِذْ</div>",
-   "meaning": "when (in the past) — even before a muḍāriʿ: <bdi>وَإِذْ يَرْفَعُ إِبْرَاهِيمُ القَوَاعِدَ</bdi> (2:127)",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "when (in the past)",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-261"
-  },
-  {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">إِذِ الفُجَائِيَّة</div>",
-   "meaning": "idh of suddenness: “when suddenly”",
    "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
-   "tags": [
-    "nahw",
-    "nahw-zuruf"
-   ],
-   "id": "nhw-262"
-  },
-  {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">إِذِ التَّعْلِيلِيَّة</div>",
-   "meaning": "idh of cause: “because”",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
-   "tags": [
-    "nahw",
-    "nahw-zuruf"
-   ],
-   "id": "nhw-263"
+   "session": "redo-dec25",
+   "id": "nhw-485"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">إِذَا</div>",
-   "meaning": "when (in the future), if — even before a māḍī: <bdi>إِذَا جَاءَ نَصْرُ اللهِ</bdi> (110:1)",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "when (in the future), or if",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-264"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-486"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">مَتَى</div>",
-   "meaning": "when? — and, as a conditional, whenever: <bdi>مَتَى تَذْهَبْ أَذْهَبْ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "when? or, as a conditional, whenever",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-265"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-487"
   },
   {
-   "type": "basic",
-   "front": "Both <bdi>إِذَا</bdi> and <bdi>مَتَى</bdi> can set a condition and its answer. How do they differ?",
-   "back": "<bdi>مَتَى</bdi> makes both verbs majzūm; <bdi>إِذَا</bdi> gives the meaning of a condition but makes neither majzūm",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "type": "bidir",
+   "term": "<div class=\"arabic\">أَيَّانَ</div>",
+   "meaning": "when? usually about the future",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-266"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-488"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">كَيْفَ</div>",
-   "meaning": "how",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "how? asking about a state or condition",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-267"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-489"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">أَمْسِ</div>",
    "meaning": "yesterday",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-268"
-  },
-  {
-   "type": "basic",
-   "front": "Besides ḥurūf jarr, what can <bdi>مُنْذُ</bdi> and <bdi>مُذْ</bdi> be?",
-   "back": "Ẓurūf — though the class treats them as ḥurūf jarr",
    "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
-   "tags": [
-    "nahw",
-    "nahw-zuruf"
-   ],
-   "id": "nhw-269"
+   "session": "redo-dec25",
+   "id": "nhw-490"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">قَطُّ</div>",
-   "meaning": "never (in the past) — stressing a negated past: <bdi>مَا فَعَلْتُهُ قَطُّ</bdi>, I have never done it",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "never (in the past)",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-270"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-491"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">عَوْضُ</div>",
-   "meaning": "never (in the future) — stressing a negated future: <bdi>لَا أَفْعَلُهُ عَوْضُ</bdi>, I will never do it",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "never (in the future)",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-271"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-492"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">حَيْثُ</div>",
+   "meaning": "where, followed by a sentence",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-493"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">أَيْنَ</div>",
+   "meaning": "where? or, as a conditional, wherever",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-494"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">لَدَى ، لَدُنْ</div>",
+   "meaning": "close in meaning to <bdi>عِنْدَ</bdi>: at, with, from",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-495"
   },
   {
    "type": "basic",
-   "front": "What does a directional ẓarf like <bdi>قَبْلَ</bdi> need after it?",
-   "back": "A muḍāf ilayhi",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "front": "<bdi>إِذْ</bdi> can come before a muḍāriʿ, and <bdi>إِذَا</bdi> before a māḍī. What time does each still give?",
+   "back": "<bdi>إِذْ</bdi> gives the past, and <bdi>إِذَا</bdi> the future, whatever verb follows",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-272"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-496"
   },
   {
    "type": "basic",
-   "front": "A directional ẓarf's obvious muḍāf ilayhi is left out. What is the ẓarf built on?",
-   "back": "A ḍammah: <bdi>لِلَّهِ الأَمْرُ مِنْ قَبْلُ وَمِنْ بَعْدُ</bdi> (30:4)",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "front": "Besides “when”, what two things can <bdi>إِذْ</bdi> show?",
+   "back": "Suddenness (fujāʾiyyah), or a reason, “because” (taʿlīliyyah)",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-273"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-497"
+  },
+  {
+   "type": "basic",
+   "front": "Both <bdi>مَتَى</bdi> and <bdi>إِذَا</bdi> can set a condition and its result. How do they differ?",
+   "back": "<bdi>مَتَى</bdi> makes both verbs majzūm; <bdi>إِذَا</bdi> makes neither",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-498"
+  },
+  {
+   "type": "basic",
+   "front": "What does <bdi>قَطُّ</bdi> emphasise, and what does <bdi>عَوْضُ</bdi>?",
+   "back": "<bdi>قَطُّ</bdi>, a negated māḍī; <bdi>عَوْضُ</bdi>, a negated muḍāriʿ",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-499"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>مُنْذُ</bdi> can be a ẓarf. How do we class it instead?",
+   "back": "As a ḥarf of jarr",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-500"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">قَبْلَ</div>",
-   "meaning": "before — a directional ẓarf",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "before",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-274"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-501"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">بَعْدَ</div>",
-   "meaning": "after — a directional ẓarf",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "after",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-275"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-502"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">قُدَّامَ</div>",
-   "meaning": "in front of — a directional ẓarf",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "in front of",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-276"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-503"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">خَلْفَ</div>",
-   "meaning": "behind — a directional ẓarf",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "behind",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-277"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-504"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">تَحْتَ</div>",
-   "meaning": "under, below — a directional ẓarf",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "under",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-278"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-505"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">فَوْقَ</div>",
-   "meaning": "above, over — a directional ẓarf",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "above",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-279"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-506"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>A directional word, of place or time, needs a muḍāf ilayhi. What happens to it decides the ending:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">the muḍāf ilayhi is</th><th style=\"padding: 6px 8px\">so the word is</th></tr><tr><th style=\"padding: 6px 8px\">mentioned:<br><bdi>بَعْدَ الصَّلَاةِ</bdi></th><td style=\"padding: 6px 8px\">{{c1::muʿrab: a fatḥah, or a kasrah after a ḥarf of jarr}}</td></tr><tr><th style=\"padding: 6px 8px\">left out, but understood:<br><bdi>مِنْ بَعْدُ</bdi></th><td style=\"padding: 6px 8px\">{{c2::mabnī ʿalā al-ḍamm}}</td></tr><tr><th style=\"padding: 6px 8px\">left out, and not intended:<br><bdi>قَبْلًا</bdi></th><td style=\"padding: 6px 8px\">{{c3::muʿrab, with tanwīn}}</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-507"
+  },
+  {
+   "type": "basic",
+   "front": "In <bdi>لِلَّهِ الأَمْرُ مِنْ قَبْلُ وَمِنْ بَعْدُ</bdi> (30:4), why are <bdi>قَبْلُ</bdi> and <bdi>بَعْدُ</bdi> mabnī?",
+   "back": "They are waiting for a muḍāf ilayhi that is understood but left out, so they depend on another word, just like a ḥarf",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-508"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">عِنْدَ</div>",
-   "meaning": "at, with — never cut off from its muḍāf ilayhi",
-   "tier": 1,
-   "science": "Naḥw › 15 · Mabnī isms: ẓurūf",
+   "meaning": "at, with",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-zuruf"
    ],
-   "id": "nhw-280"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-509"
+  },
+  {
+   "type": "basic",
+   "front": "Why does <bdi>عِنْدَ</bdi> never take the fixed ḍamm of <bdi>قَبْلُ</bdi> and <bdi>بَعْدُ</bdi>?",
+   "back": "It always keeps its muḍāf ilayhi",
+   "science": "Naḥw › 20 · Mabnī isms: time and place words",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-zuruf"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-510"
   },
   {
    "type": "bidir",
    "term": "<bdi>الكِنَايَات</bdi> (al-kināyāt)",
-   "meaning": "isms that stand in for something left unnamed: an amount, or words and events",
-   "tier": 1,
-   "science": "Naḥw › 16 · Mabnī isms: kināyāt",
+   "meaning": "stand-in words: isms that stand in for something left unnamed",
+   "science": "Naḥw › 21 · Mabnī isms: stand-in words and compound numbers",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-kinayat"
    ],
-   "id": "nhw-281"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-511"
   },
   {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">كَمْ</div>",
-   "meaning": "how many? how much?",
-   "tier": 1,
-   "science": "Naḥw › 16 · Mabnī isms: kināyāt",
+   "type": "cloze",
+   "text": "The stand-in words <bdi>كَمْ</bdi> and <bdi>كَذَا</bdi> stand for {{c1::an unspecified amount}}; <bdi>كَيْتَ</bdi> and <bdi>ذَيْتَ</bdi> stand for {{c2::unspecified words or events}}.",
+   "extra": "",
+   "science": "Naḥw › 21 · Mabnī isms: stand-in words and compound numbers",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-kinayat"
    ],
-   "id": "nhw-282"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-512"
   },
   {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">كَمِ الاِسْتِفْهَامِيَّة</div>",
-   "meaning": "kam that asks how many: <bdi>كَمْ كِتَابًا قَرَأْتَ؟</bdi>, “how many books did you read?”",
-   "tier": 1,
-   "science": "Naḥw › 16 · Mabnī isms: kināyāt",
+   "type": "cloze",
+   "text": "<div>Kam and kadhā:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">its job</th><th style=\"padding: 6px 8px\">the noun after it</th></tr><tr><th style=\"padding: 6px 8px\">kam al-istifhāmiyyah</th><td style=\"padding: 6px 8px\">{{c1::asks “how many?”}}</td><td style=\"padding: 6px 8px\">{{c2::singular and manṣūb:<br><bdi>كَمْ كِتَابًا قَرَأْتَ</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">kam al-khabariyyah</th><td style=\"padding: 6px 8px\">{{c3::exclaims “so many!”}}</td><td style=\"padding: 6px 8px\">{{c4::majrūr, singular or plural:<br><bdi>كَمْ كِتَابٍ قَرَأْتُ</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">kadhā</th><td style=\"padding: 6px 8px\">{{c5::states an unnamed amount}}</td><td style=\"padding: 6px 8px\">{{c6::singular and manṣūb:<br><bdi>عِنْدِي كَذَا دِرْهَمًا</bdi>}}</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
    "tags": [
     "nahw",
-    "nahw-kinayat"
+    "nahw-ch2",
+    "nahw-kinayat",
+    "nahw-overview"
    ],
-   "id": "nhw-283"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-513"
   },
   {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">كَمِ الخَبَرِيَّة</div>",
-   "meaning": "kam that exclaims: <bdi>كَمْ كِتَابٍ قَرَأْتُ!</bdi>, “how many a book I've read!”",
-   "tier": 1,
-   "science": "Naḥw › 16 · Mabnī isms: kināyāt",
+   "type": "basic",
+   "front": "How does the noun after <bdi>كَمْ</bdi> tell you which kam it is?",
+   "back": "Naṣb means a question, and jarr an exclamation",
+   "science": "Naḥw › 21 · Mabnī isms: stand-in words and compound numbers",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-kinayat"
    ],
-   "id": "nhw-284"
-  },
-  {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">كَذَا</div>",
-   "meaning": "so many, so much — such-and-such an amount: <bdi>عِنْدِي كَذَا دِرْهَمًا</bdi>, I have such-and-such dirhams",
    "tier": 1,
-   "science": "Naḥw › 16 · Mabnī isms: kināyāt",
-   "tags": [
-    "nahw",
-    "nahw-kinayat"
-   ],
-   "id": "nhw-285"
+   "session": "redo-dec25",
+   "id": "nhw-514"
   },
   {
    "type": "bidir",
    "term": "<div class=\"arabic\">كَيْتَ وَكَيْتَ</div>",
-   "meaning": "such and such — standing in for words or events, like <bdi>ذَيْتَ وَذَيْتَ</bdi>: <bdi>قَالَ كَيْتَ وَكَيْتَ</bdi>, he said such and such",
-   "tier": 1,
-   "science": "Naḥw › 16 · Mabnī isms: kināyāt",
+   "meaning": "such and such: <bdi>قَالَ كَيْتَ وَكَيْتَ</bdi>, he said such and such",
+   "science": "Naḥw › 21 · Mabnī isms: stand-in words and compound numbers",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-kinayat"
    ],
-   "id": "nhw-286"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-515"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>المُرَكَّب البِنَائِيّ</bdi> (al-murakkab al-bināʾī)",
+   "meaning": "the compound numbers, 11 to 19",
+   "science": "Naḥw › 21 · Mabnī isms: stand-in words and compound numbers",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-kinayat"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-516"
   },
   {
    "type": "basic",
-   "front": "What do kam and kadhā stand in for?",
-   "back": "An unnamed amount",
-   "tier": 1,
-   "science": "Naḥw › 16 · Mabnī isms: kināyāt",
+   "front": "What is the ending of <bdi>أَحَدَ عَشَرَ</bdi>, eleven, fixed on?",
+   "back": "Both parts are mabnī ʿalā al-fatḥ",
+   "science": "Naḥw › 21 · Mabnī isms: stand-in words and compound numbers",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-kinayat"
    ],
-   "id": "nhw-287"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-517"
   },
   {
    "type": "basic",
-   "front": "What do kayta and dhayta stand in for?",
-   "back": "Unnamed words or events",
-   "tier": 1,
-   "science": "Naḥw › 16 · Mabnī isms: kināyāt",
+   "front": "Which number from 11 to 19 has a muʿrab part, and how does it change?",
+   "back": "Twelve. Its first part changes like a dual: <bdi>اِثْنَا</bdi> in rafʿ, <bdi>اِثْنَيْ</bdi> in naṣb and jarr",
+   "science": "Naḥw › 21 · Mabnī isms: stand-in words and compound numbers",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-kinayat"
    ],
-   "id": "nhw-288"
-  },
-  {
-   "type": "cloze",
-   "text": "<div>Which words are mabnī:</div><ul style=\"padding-left: 1.3em\"><li>every ḥarf</li><li>of the verbs: the māḍī, the amr, and a muḍāriʿ with nūn al-niswah or a directly joined nūn al-tawkīd</li><li>of the isms, those that resemble a ḥarf:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c1::pronouns}}</li><li>{{c2::relatives}}</li><li>{{c3::demonstratives}}</li><li>{{c4::verb-nouns and sound-words}}</li><li>{{c5::some ẓurūf}}</li><li>{{c6::kināyāt}}</li></ul></li></ul><div>Every other ism is muʿrab.</div>",
-   "extra": "",
    "tier": 1,
-   "science": "Naḥw › Big picture",
-   "tags": [
-    "nahw",
-    "nahw-kinayat",
-    "nahw-overview"
-   ],
-   "id": "nhw-289"
-  },
-  {
-   "type": "basic",
-   "front": "When is an ism ghayr munṣarif?",
-   "back": "Only when a cause makes it so; otherwise it is munṣarif",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-290"
+   "session": "redo-dec25",
+   "id": "nhw-518"
   },
   {
    "type": "bidir",
    "term": "<bdi>مُنْصَرِف</bdi> (munṣarif)",
-   "meaning": "fully declinable: a muʿrab ism that takes tanwīn and all three endings, like <bdi>كِتَابٌ</bdi>, <bdi>كِتَابًا</bdi>, <bdi>كِتَابٍ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "meaning": "a muʿrab ism that takes tanwīn and all three vowels, such as <bdi>كِتَابٌ</bdi>",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
-   "id": "nhw-291"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-519"
   },
   {
    "type": "bidir",
    "term": "<bdi>غَيْر مُنْصَرِف</bdi> (ghayr munṣarif), also <bdi>المَمْنُوع مِنَ الصَّرْف</bdi>",
-   "meaning": "partly declinable: a muʿrab ism that never takes tanwīn or a kasrah",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "meaning": "a muʿrab ism that takes neither tanwīn nor a kasrah, such as <bdi>أَحْمَدُ</bdi>",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
-   "id": "nhw-292"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-520"
+  },
+  {
+   "type": "basic",
+   "front": "What does ṣarf mean in <bdi>المَمْنُوع مِنَ الصَّرْف</bdi>?",
+   "back": "Tanwīn, not the science of Ṣarf",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-521"
+  },
+  {
+   "type": "basic",
+   "front": "With which sign does a ghayr munṣarif ism show jarr?",
+   "back": "A fatḥah: <bdi>مَرَرْتُ بِأَحْمَدَ</bdi>",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-522"
+  },
+  {
+   "type": "basic",
+   "front": "When is an ism ghayr munṣarif?",
+   "back": "Only when a cause makes it so. The default is munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-523"
+  },
+  {
+   "type": "basic",
+   "front": "In which two cases does a ghayr munṣarif ism take its kasrah back?",
+   "back": "With al-, as in <bdi>فِي المَسَاجِدِ</bdi>; and as a muḍāf, as in <bdi>فِي أَحْسَنِ تَقْوِيمٍ</bdi> (95:4)",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-524"
+  },
+  {
+   "type": "basic",
+   "front": "How many causes make an ism ghayr munṣarif?",
+   "back": "One strong cause, or two weak ones: a strong cause counts as two",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-525"
+  },
+  {
+   "type": "basic",
+   "front": "How is being ghayr munṣarif a separate question from having a hidden sign?",
+   "back": "A hidden sign is about whether you can hear it. Ghayr munṣarif is about whether the word accepts tanwīn and kasrah",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-526"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>الفَتَى</bdi> and <bdi>الذِّكْرَى</bdi> both end in an alif maqṣūrah. How do you tell which one is ghayr munṣarif?",
+   "back": "Take off the al-: <bdi>فَتًى</bdi> gets tanwīn, so it is munṣarif; <bdi>ذِكْرَى</bdi> never does",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-527"
   },
   {
    "type": "cloze",
-   "text": "A <bdi>غَيْر مُنْصَرِف</bdi> ism shows rafʿ with {{c1::a ḍammah}}, naṣb with {{c2::a fatḥah}} and jarr with {{c3::a fatḥah, in place of the kasrah}} — and never takes tanwīn",
+   "text": "The two strong causes: {{c1::being a jamʿ muntahā al-jumūʿ}}, and {{c2::ending in the alif of femininity}}.",
    "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
-   "id": "nhw-293"
-  },
-  {
-   "type": "basic",
-   "front": "What does <bdi>الصَّرْف</bdi> mean in <bdi>المَمْنُوع مِنَ الصَّرْف</bdi>?",
-   "back": "Tanwīn, not the science of ṣarf: the word is “barred from tanwīn”",
    "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-294"
-  },
-  {
-   "type": "basic",
-   "front": "When does a ghayr munṣarif ism take a kasrah after all?",
-   "back": "When it has <bdi>ال</bdi> or is muḍāf: <bdi>فِي المَسَاجِدِ</bdi> (2:187), <bdi>فِي أَحْسَنِ تَقْوِيمٍ</bdi> (95:4)",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-295"
-  },
-  {
-   "type": "basic",
-   "front": "How many causes does it take to make an ism ghayr munṣarif?",
-   "back": "One strong cause, or two weak causes together. A strong cause counts as two on its own.",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-296"
-  },
-  {
-   "type": "basic",
-   "front": "What are the two strong causes, each enough on its own to make an ism ghayr munṣarif?",
-   "back": "Being a <bdi>جَمْع مُنْتَهَى الجُمُوع</bdi>, and ending in an alif of taʾnīth",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-297"
+   "session": "redo-dec25",
+   "id": "nhw-528"
   },
   {
    "type": "bidir",
    "term": "<bdi>جَمْع مُنْتَهَى الجُمُوع</bdi> (jamʿ muntahā al-jumūʿ)",
-   "meaning": "the “ultimate plural”: a broken plural shaped like <bdi>مَفَاعِل</bdi> or <bdi>مَفَاعِيل</bdi>, such as <bdi>مَسَاجِد</bdi> and <bdi>مَفَاتِيح</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "meaning": "the ultimate plural: a broken plural shaped like <bdi>مَفَاعِل</bdi> or <bdi>مَفَاعِيل</bdi>",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
-   "id": "nhw-298"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-529"
   },
   {
    "type": "cloze",
-   "text": "After its alif of the plural, a <bdi>جَمْع مُنْتَهَى الجُمُوع</bdi> has one of three things: {{c1::two vowelled letters}}, {{c2::one doubled letter}}, or {{c3::three letters, the middle one sākin}}",
+   "text": "<div>After its alif, a jamʿ muntahā al-jumūʿ has one of these:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::two voweled letters}}: <bdi>مَسَاجِدُ</bdi></li><li>{{c2::one letter with a shaddah}}: <bdi>دَوَابُّ</bdi></li><li>{{c3::three letters, the middle one sākin}}: <bdi>مَفَاتِيحُ</bdi></li></ul>",
    "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
-   "id": "nhw-299"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-530"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>أَسَاتِذَةٌ</bdi>, teachers, has the shape of an ultimate plural. Why does it take tanwīn?",
+   "back": "It ends in a tāʾ marbūṭah, and that makes it munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-531"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>أَلِف مَقْصُورَة</bdi> (alif maqṣūrah)",
+   "meaning": "a final alif with no hamzah after it, as in <bdi>ذِكْرَى</bdi> and <bdi>حُبْلَى</bdi>",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-532"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>أَلِف مَمْدُودَة</bdi> (alif mamdūdah)",
+   "meaning": "a final alif followed by a hamzah, as in <bdi>صَحْرَاء</bdi> and <bdi>حَمْرَاء</bdi>",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-533"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>عُلَمَاء</bdi>, scholars, isn't a name and isn't feminine by biology. Why is it ghayr munṣarif?",
+   "back": "It ends in an alif mamdūdah, and the alif of femininity is a strong cause in any word",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-534"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>مَدْرَسَةٌ</bdi> ends in a sign of femininity. Why does it take tanwīn?",
+   "back": "A tāʾ marbūṭah isn't a strong cause. It only works together with being a name",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-535"
+  },
+  {
+   "type": "basic",
+   "front": "How must two weak causes pair up?",
+   "back": "One from the meaning, being a name or an adjective, with one from the form",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-536"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>العَلَمِيَّة</bdi> (al-ʿalamiyyah)",
+   "meaning": "being a proper name: a weak cause of meaning",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-537"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>الوَصْفِيَّة</bdi> (al-waṣfiyyah)",
+   "meaning": "being an adjective: a weak cause of meaning",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-538"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The six weak causes of form, and what each can pair with:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">cause</th><th style=\"padding: 6px 8px\">pairs with</th><th style=\"padding: 6px 8px\">for example</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::leaving an original form (al-ʿadl)}}</th><td rowspan=\"3\" style=\"padding: 6px 8px\">{{c7::a name or an adjective}}</td><td style=\"padding: 6px 8px\"><bdi>عُمَر، ثُلَاث</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c2::the pattern of a verb (wazn al-fiʿl)}}</th><td style=\"padding: 6px 8px\"><bdi>أَحْمَد، أَكْبَر</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c3::an extra alif and nūn}}</th><td style=\"padding: 6px 8px\"><bdi>عُثْمَان، سَكْرَان</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c4::being feminine (al-taʾnīth)}}</th><td rowspan=\"3\" style=\"padding: 6px 8px\">{{c8::a name only}}</td><td style=\"padding: 6px 8px\"><bdi>فَاطِمَة، زَيْنَب</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c5::being non-Arab (al-ʿujmah)}}</th><td style=\"padding: 6px 8px\"><bdi>إِبْرَاهِيم، يُوسُف</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c6::being a compound (al-tarkīb)}}</th><td style=\"padding: 6px 8px\"><bdi>بَعْلَبَكّ، حَضْرَمَوْت</bdi></td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-539"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>العَدْل</bdi> (al-ʿadl), as a cause",
+   "back": "the word is said to have left its original form",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-540"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>وَزْن الفِعْل</bdi> (wazn al-fiʿl), as a cause",
+   "back": "the word is on the pattern of a verb",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-541"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>التَّأْنِيث</bdi> (al-taʾnīth), as a cause",
+   "back": "the word is feminine, by its tāʾ marbūṭah or by its meaning only",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-542"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>العُجْمَة</bdi> (al-ʿujmah), as a cause",
+   "back": "the word is a non-Arab name",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-543"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>التَّرْكِيب</bdi> (al-tarkīb), as a cause",
+   "back": "the word is two words fused into one name",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-544"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>مُحَمَّدٌ</bdi> munṣarif, though it is a name?",
+   "back": "Being a name is only one weak cause, and it has no cause of form beside it",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-545"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>أَحْمَد</bdi> ghayr munṣarif?",
+   "back": "It is a name, on the pattern of a verb",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-546"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>أَكْبَر</bdi> ghayr munṣarif?",
+   "back": "It is an adjective, on the pattern of a verb",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-547"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>طَلْحَة</bdi> ghayr munṣarif?",
+   "back": "It is a name, and it ends in a tāʾ marbūṭah, though it names a man",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-548"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>زَيْنَب</bdi> ghayr munṣarif?",
+   "back": "It is a name, and it is feminine by its meaning",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-549"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>إِبْرَاهِيم</bdi> ghayr munṣarif?",
+   "back": "It is a name, and it is non-Arab",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-550"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>عُثْمَان</bdi> ghayr munṣarif?",
+   "back": "It is a name, with an extra alif and nūn",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-551"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>أُخَر</bdi> ghayr munṣarif?",
+   "back": "It is an adjective, “others”, that has left its original form",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-552"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>مَفَاتِيح</bdi> ghayr munṣarif?",
+   "back": "One strong cause: it is a jamʿ muntahā al-jumūʿ",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-553"
+  },
+  {
+   "type": "basic",
+   "front": "Why do <bdi>نُوحٌ</bdi> and <bdi>لُوطٌ</bdi> take tanwīn, though they are non-Arab names?",
+   "back": "A non-Arab name of three letters with a sākin middle stays munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-554"
+  },
+  {
+   "type": "basic",
+   "front": "How is <bdi>هِنْد</bdi> treated, a feminine name of three letters with a sākin middle?",
+   "back": "Either way: munṣarif or ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-555"
+  },
+  {
+   "type": "basic",
+   "front": "What must be true of the alif and nūn for them to count as a cause?",
+   "back": "They must be extra, not part of the root",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-556"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>سَكْرَان</bdi> is ghayr munṣarif, but <bdi>سَيْفَانٌ</bdi>, tall and slim, isn't. What makes the difference?",
+   "back": "The feminine. <bdi>سَيْفَان</bdi> adds a tāʾ marbūṭah, <bdi>سَيْفَانَة</bdi>; <bdi>سَكْرَان</bdi> doesn't, it has <bdi>سَكْرَى</bdi>",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-557"
+  },
+  {
+   "type": "basic",
+   "front": "Why did the grammarians say that <bdi>عُمَر</bdi> came from <bdi>عَامِر</bdi>?",
+   "back": "<bdi>عُمَر</bdi> never takes tanwīn, yet shows only one cause, being a name. Leaving an original form gave it a second",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-558"
+  },
+  {
+   "type": "basic",
+   "front": "What does the adjective <bdi>ثُلَاث</bdi> stand for, showing its change of form (al-ʿadl)?",
+   "back": "“Three, three”: three at a time",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-munsarif"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-559"
   },
   {
    "type": "basic",
    "front": "How does <bdi>مَصَابِيح</bdi> appear in <bdi>وَلَقَدْ زَيَّنَّا السَّمَاءَ الدُّنْيَا بِمَصَابِيحَ</bdi> (67:5), and why?",
    "back": "With a fatḥah and no tanwīn, though it's majrūr after <bdi>بِ</bdi>. It's a <bdi>جَمْع مُنْتَهَى الجُمُوع</bdi>: three letters follow the alif, the middle one sākin.",
    "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
    "id": "nhw-300"
   },
   {
    "type": "basic",
-   "front": "Which sign of femininity is a strong cause on its own?",
-   "back": "The alif of taʾnīth",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-301"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>أَلِف مَقْصُورَة</bdi> (alif maqṣūrah)",
-   "meaning": "a final alif with no hamzah after it: <bdi>ذِكْرَى</bdi>, <bdi>حُبْلَى</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-302"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>أَلِف مَمْدُودَة</bdi> (alif mamdūdah)",
-   "meaning": "a final alif followed by a hamzah: <bdi>صَحْرَاء</bdi>, <bdi>حَمْرَاء</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-303"
-  },
-  {
-   "type": "basic",
-   "front": "<bdi>مَدْرَسَةٌ</bdi> ends in a sign of femininity, yet it takes tanwīn. Why?",
-   "back": "A tāʾ marbūṭah is only a weak cause, so it needs a second: being a name, as in <bdi>فَاطِمَةُ</bdi>. Only the alif of taʾnīth is strong enough alone.",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-304"
-  },
-  {
-   "type": "basic",
-   "front": "A word ending in an alif maqṣūrah hides all its endings anyway. How can you tell a ghayr munṣarif one from a munṣarif one?",
-   "back": "By tanwīn. A munṣarif one takes it when indefinite: <bdi>فَتًى</bdi>, <bdi>هُدًى</bdi>. A ghayr munṣarif one never does: <bdi>ذِكْرَى</bdi>, <bdi>حُبْلَى</bdi>.",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-305"
-  },
-  {
-   "type": "basic",
-   "front": "How must two weak causes pair up to make an ism ghayr munṣarif?",
-   "back": "One of meaning — being a name or a descriptor — with one of form",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-306"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>العَلَمِيَّة</bdi> (al-ʿalamiyyah)",
-   "meaning": "being a proper name — one of the two weak causes of meaning",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-307"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>الوَصْفِيَّة</bdi> (al-waṣfiyyah)",
-   "meaning": "being a descriptor, an adjective — one of the two weak causes of meaning",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-308"
-  },
-  {
-   "type": "cloze",
-   "text": "The six weak causes of form: {{c1::taʾnīth without the alif — a tāʾ marbūṭah, or a feminine meaning}}, {{c2::being non-Arabic}}, {{c3::being a compound}}, {{c4::an added alif and nūn}}, {{c5::a verb's pattern}} and {{c6::having left its original form}}",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-309"
-  },
-  {
-   "type": "basic",
-   "front": "A tāʾ marbūṭah, or a feminine meaning: which cause of meaning must it pair with, and what are examples?",
-   "back": "Only being a name. By the tāʾ: <bdi>فَاطِمَة</bdi>, <bdi>طَلْحَة</bdi>, <bdi>مَكَّة</bdi>. By meaning: <bdi>زَيْنَب</bdi>, <bdi>مَرْيَم</bdi>.",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-310"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>العُجْمَة</bdi> (al-ʿujmah)",
-   "meaning": "being non-Arabic — a weak cause of form that pairs only with being a name, as in <bdi>إِبْرَاهِيم</bdi> and <bdi>يُوسُف</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-311"
-  },
-  {
-   "type": "basic",
-   "front": "<bdi>إِبْرَاهِيم</bdi> is ghayr munṣarif as a non-Arabic name. Why do <bdi>نُوح</bdi> and <bdi>لُوط</bdi> still take tanwīn?",
-   "back": "A three-letter name with a sākin middle letter is light enough to stay munṣarif: <bdi>وَلَقَدْ أَرْسَلْنَا نُوحًا</bdi> (11:25)",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-312"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>التَّرْكِيب</bdi> (al-tarkīb), as a cause",
-   "meaning": "being a compound: two words fused into one name, such as <bdi>حَضْرَمَوْت</bdi> and <bdi>بَعْلَبَكّ</bdi> — a weak cause of form, only for names",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-313"
-  },
-  {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">الأَلِف وَالنُّون الزَّائِدَتَان</div>",
-   "meaning": "an added alif and nūn at the end, as a weak cause of form",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-314"
-  },
-  {
-   "type": "basic",
-   "front": "An added alif and nūn: which causes of meaning can it pair with, and what are examples?",
-   "back": "Either. A name: <bdi>عُثْمَان</bdi>, <bdi>مَرْوَان</bdi>. A descriptor on <bdi>فَعْلَان</bdi>: <bdi>سَكْرَان</bdi>, <bdi>غَضْبَان</bdi>. The two letters must be added, not part of the root.",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-315"
-  },
-  {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">وَزْن الفِعْل</div>",
-   "meaning": "being on a verb's pattern, as a weak cause of form",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-316"
-  },
-  {
-   "type": "basic",
-   "front": "A verb's pattern: which causes of meaning can it pair with, and what are examples?",
-   "back": "Either. A name: <bdi>يَزِيد</bdi>, <bdi>يَثْرِب</bdi>. A descriptor on <bdi>أَفْعَل</bdi>: <bdi>أَحْمَر</bdi>, <bdi>أَكْبَر</bdi>.",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-317"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>العَدْل</bdi> (al-ʿadl), as a cause",
-   "meaning": "an ism having left its original form, as <bdi>عُمَر</bdi> is said to come from <bdi>عَامِر</bdi> — a weak cause of form",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-318"
-  },
-  {
-   "type": "basic",
-   "front": "Why did the grammarians posit <bdi>العَدْل</bdi>?",
-   "back": "Names like <bdi>عُمَر</bdi> and <bdi>زُفَر</bdi> never take tanwīn, yet show only one cause: being a name. So the grammarians judged that such a word must have left an original form, and counted that as its second cause.",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-319"
-  },
-  {
-   "type": "basic",
-   "front": "Why is <bdi>أَحْمَد</bdi> ghayr munṣarif?",
-   "back": "Two weak causes: it's a name, and it's on a verb's pattern",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-320"
-  },
-  {
-   "type": "basic",
    "front": "Why is <bdi>أَفْضَل</bdi> ghayr munṣarif?",
    "back": "Two weak causes: it's a descriptor, and it's on a verb's pattern (<bdi>أَفْعَل</bdi>)",
    "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
    "id": "nhw-321"
@@ -3819,9 +4853,10 @@
    "front": "Why is <bdi>حَمْزَة</bdi> ghayr munṣarif?",
    "back": "Two weak causes: it's a name, and it ends in a tāʾ marbūṭah — though it names a man",
    "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
    "id": "nhw-322"
@@ -3831,9 +4866,10 @@
    "front": "Why is <bdi>سُعَاد</bdi> ghayr munṣarif?",
    "back": "Two weak causes: it's a name, and it's feminine in meaning",
    "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
    "id": "nhw-323"
@@ -3843,9 +4879,10 @@
    "front": "Why is <bdi>إِسْمَاعِيل</bdi> ghayr munṣarif?",
    "back": "Two weak causes: it's a name, and it's non-Arabic",
    "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
    "id": "nhw-324"
@@ -3855,9 +4892,10 @@
    "front": "Why does <bdi>رَمَضَان</bdi> end in a fatḥah in <bdi>شَهْرُ رَمَضَانَ</bdi> (2:185), though it's a muḍāf ilayhi?",
    "back": "It's ghayr munṣarif by two weak causes — a name, with an added alif and nūn — so its jarr shows as a fatḥah",
    "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
    "id": "nhw-325"
@@ -3867,453 +4905,424 @@
    "front": "Why is <bdi>عَطْشَان</bdi> ghayr munṣarif?",
    "back": "Two weak causes: it's a descriptor, with an added alif and nūn (<bdi>فَعْلَان</bdi>)",
    "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
    "id": "nhw-326"
   },
   {
    "type": "basic",
-   "front": "Why is <bdi>عُلَمَاء</bdi> ghayr munṣarif?",
-   "back": "One strong cause: it ends in an alif mamdūdah of taʾnīth — though it isn't feminine in meaning",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-327"
-  },
-  {
-   "type": "basic",
    "front": "Why is <bdi>دَرَاهِم</bdi> ghayr munṣarif?",
    "back": "One strong cause: it's a <bdi>جَمْع مُنْتَهَى الجُمُوع</bdi>, with two vowelled letters after the alif",
    "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
+   "science": "Naḥw › 22 · Munṣarif and ghayr munṣarif",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-munsarif"
    ],
    "id": "nhw-328"
   },
   {
-   "type": "basic",
-   "front": "<bdi>مُحَمَّدٌ</bdi> is a name. Why does it still take tanwīn?",
-   "back": "Being a name is only one weak cause, of meaning. With no cause of form beside it, the word stays munṣarif.",
-   "tier": 1,
-   "science": "Naḥw › 17 · Munṣarif and ghayr munṣarif",
-   "tags": [
-    "nahw",
-    "nahw-munsarif"
-   ],
-   "id": "nhw-329"
-  },
-  {
    "type": "cloze",
-   "text": "Categories of muʿrab ism in your notes: {{c1::al-ism al-ṣaḥīḥ}}, {{c2::al-ism al-qāʾim maqām al-ṣaḥīḥ}}, {{c3::al-asmāʾ al-sittah al-mukabbarah}}, {{c4::al-ism al-maqṣūr}} and {{c5::al-ism al-manqūṣ}}.",
+   "text": "<div>How each type of ism shows its state:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 5px\">type</th><th style=\"padding: 6px 5px\">rafʿ</th><th style=\"padding: 6px 5px\">naṣb</th><th style=\"padding: 6px 5px\">jarr</th></tr><tr><th style=\"padding: 6px 5px\">ṣaḥīḥ, or a broken plural:<br><bdi>رَجُلٌ، رِجَالٌ</bdi></th><td style=\"padding: 6px 5px\">ḍammah</td><td style=\"padding: 6px 5px\">fatḥah</td><td style=\"padding: 6px 5px\">kasrah</td></tr><tr><th style=\"padding: 6px 5px\">sound feminine plural:<br><bdi>مُسْلِمَاتٌ</bdi></th><td style=\"padding: 6px 5px\">{{c1::ḍammah}}</td><td style=\"padding: 6px 5px\">{{c1::kasrah}}</td><td style=\"padding: 6px 5px\">{{c1::kasrah}}</td></tr><tr><th style=\"padding: 6px 5px\">ghayr munṣarif:<br><bdi>عُمَرُ</bdi></th><td style=\"padding: 6px 5px\">{{c2::ḍammah}}</td><td style=\"padding: 6px 5px\">{{c2::fatḥah}}</td><td style=\"padding: 6px 5px\">{{c2::fatḥah}}</td></tr><tr><th style=\"padding: 6px 5px\">the six isms, muḍāf:<br><bdi>أَخُوكَ</bdi></th><td style=\"padding: 6px 5px\">{{c3::wāw}}</td><td style=\"padding: 6px 5px\">{{c3::alif}}</td><td style=\"padding: 6px 5px\">{{c3::yāʾ}}</td></tr><tr><th style=\"padding: 6px 5px\">dual:<br><bdi>رَجُلَانِ</bdi></th><td style=\"padding: 6px 5px\">{{c4::alif}}</td><td style=\"padding: 6px 5px\">{{c4::yāʾ}}</td><td style=\"padding: 6px 5px\">{{c4::yāʾ}}</td></tr><tr><th style=\"padding: 6px 5px\">sound masculine plural:<br><bdi>مُسْلِمُونَ</bdi></th><td style=\"padding: 6px 5px\">{{c5::wāw}}</td><td style=\"padding: 6px 5px\">{{c5::yāʾ}}</td><td style=\"padding: 6px 5px\">{{c5::yāʾ}}</td></tr><tr><th style=\"padding: 6px 5px\">maqṣūr, or joined to “my”:<br><bdi>الهُدَى، كِتَابِي</bdi></th><td style=\"padding: 6px 5px\">{{c6::hidden}}</td><td style=\"padding: 6px 5px\">{{c6::hidden}}</td><td style=\"padding: 6px 5px\">{{c6::hidden}}</td></tr><tr><th style=\"padding: 6px 5px\">manqūṣ:<br><bdi>القَاضِي</bdi></th><td style=\"padding: 6px 5px\">{{c7::hidden}}</td><td style=\"padding: 6px 5px\">{{c7::fatḥah}}</td><td style=\"padding: 6px 5px\">{{c7::hidden}}</td></tr><tr><th style=\"padding: 6px 5px\">sound masculine plural with “my”:<br><bdi>مُسْلِمِيَّ</bdi></th><td style=\"padding: 6px 5px\">{{c8::hidden wāw}}</td><td style=\"padding: 6px 5px\">{{c8::yāʾ}}</td><td style=\"padding: 6px 5px\">{{c8::yāʾ}}</td></tr></table>",
    "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
+   "science": "Naḥw › Big picture",
    "tags": [
     "nahw",
-    "nahw-endings"
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-overview"
    ],
-   "id": "nhw-330"
-  },
-  {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">الاِسْم الصَّحِيح</div>",
-   "meaning": "an ism that doesn't end in a weak letter",
    "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
-   "tags": [
-    "nahw",
-    "nahw-endings"
-   ],
-   "id": "nhw-331"
+   "session": "redo-dec25",
+   "id": "nhw-560"
   },
   {
    "type": "basic",
-   "front": "How does ṣaḥīḥ in naḥw differ from ṣaḥīḥ in ṣarf?",
-   "back": "In naḥw, an ism that doesn't end in a weak letter. In ṣarf, a verb with no hamzah, doubled letter or weak letter among its root letters",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
+   "front": "<bdi>رَجُلَيْنِ</bdi> and <bdi>مُسْلِمِينَ</bdi> both end in a yāʾ and nūn. How do you tell the dual from the plural?",
+   "back": "By the vowel before the yāʾ: a fatḥah in the dual, a kasrah in the plural",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-endings"
    ],
-   "id": "nhw-332"
-  },
-  {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">الاِسْم القَائِم مَقَامَ الصَّحِيح</div>",
-   "meaning": "an ism ending in a wāw or yāʾ after a sukūn, such as <bdi>دَلْو</bdi> and <bdi>ظَبْي</bdi>: it takes its vowels like a ṣaḥīḥ ism",
    "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
-   "tags": [
-    "nahw",
-    "nahw-endings"
-   ],
-   "id": "nhw-333"
-  },
-  {
-   "type": "bidir",
-   "term": "<div class=\"arabic\">الأَسْمَاء السِّتَّة المُكَبَّرَة</div>",
-   "meaning": "six nouns, not in diminutive form, that show their iʿrāb with long letters when muḍāf",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
-   "tags": [
-    "nahw",
-    "nahw-endings"
-   ],
-   "id": "nhw-334"
-  },
-  {
-   "type": "cloze",
-   "text": "The six nouns: {{c1::<bdi>أَبٌ</bdi>}}, {{c2::<bdi>أَخٌ</bdi>}}, {{c3::<bdi>حَمٌ</bdi>}}, {{c4::<bdi>هَنٌ</bdi>}}, {{c5::<bdi>فُو</bdi>}} and {{c6::<bdi>ذُو</bdi>}}.",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
-   "tags": [
-    "nahw",
-    "nahw-endings"
-   ],
-   "id": "nhw-335"
+   "session": "redo-dec25",
+   "id": "nhw-561"
   },
   {
    "type": "basic",
-   "front": "Why are the six nouns called mukabbarah?",
-   "back": "They aren't in the diminutive (muṣaghghar) form",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
+   "front": "Which words take the dual's endings without being duals of a noun?",
+   "back": "<bdi>اِثْنَانِ</bdi> and <bdi>اِثْنَتَانِ</bdi>, two; and <bdi>كِلَا</bdi> and <bdi>كِلْتَا</bdi>, both, when attached to a pronoun",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-endings"
    ],
-   "id": "nhw-336"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-562"
+  },
+  {
+   "type": "basic",
+   "front": "Which words take the sound masculine plural's endings without being one?",
+   "back": "<bdi>أُولُو</bdi>, possessors of; and the tens from <bdi>عِشْرُونَ</bdi>, 20, to <bdi>تِسْعُونَ</bdi>, 90",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-563"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>الاِسْم الصَّحِيح</bdi> (al-ism al-ṣaḥīḥ), in Naḥw",
+   "meaning": "an ism that doesn't end in a ḥarf ʿillah",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-564"
+  },
+  {
+   "type": "basic",
+   "front": "How does ṣaḥīḥ in Naḥw differ from ṣaḥīḥ in Ṣarf?",
+   "back": "In Naḥw only the last letter matters",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-565"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>القَائِم مَقَامَ الصَّحِيح</bdi> (al-qāʾim maqām al-ṣaḥīḥ)",
+   "meaning": "an ism ending in a wāw or yāʾ after a sukūn, such as <bdi>ظَبْيٌ</bdi>: easy to pronounce, so it acts like a ṣaḥīḥ",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-566"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>الأَسْمَاء السِّتَّة المُكَبَّرَة</bdi> (al-asmāʾ al-sittah al-mukabbarah)",
+   "meaning": "six isms, not diminutive, that show their state by letters when they are muḍāf",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-567"
   },
   {
    "type": "cloze",
-   "text": "The six nouns' iʿrāb: when not muḍāf, {{c1::by vowels: <bdi>أَبٌ، أَبًا، أَبٍ</bdi>}}; when muḍāf to the speaker's yāʾ, {{c2::hidden: <bdi>أَبِي</bdi>}}; when muḍāf to anything else, {{c3::by long letters: <bdi>أَبُو، أَبَا، أَبِي</bdi>}}.",
+   "text": "<div>The six isms:</div><ol><li>father: {{c1::<bdi>أَب</bdi>}}</li><li>brother: {{c2::<bdi>أَخ</bdi>}}</li><li>in-law: {{c3::<bdi>حَم</bdi>}}</li><li>mouth: {{c4::<bdi>فَم</bdi>}}</li><li>a thing left unnamed: {{c5::<bdi>هَن</bdi>}}</li><li>possessor of: {{c6::<bdi>ذُو</bdi>}}</li></ol>",
    "extra": "",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-endings"
    ],
-   "id": "nhw-337"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-568"
+  },
+  {
+   "type": "basic",
+   "front": "What does mukabbarah mean, of the six isms?",
+   "back": "Not diminutive (muṣaghghar)",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-569"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The six isms, by what they are joined to:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">signs</th><th style=\"padding: 6px 8px\">for example</th></tr><tr><th style=\"padding: 6px 8px\">muḍāf to anything but “my” yāʾ</th><td style=\"padding: 6px 8px\">{{c1::letters: wāw, alif, yāʾ}}</td><td style=\"padding: 6px 8px\">{{c1::<bdi>أَبُوكَ، أَبَاكَ، أَبِيكَ</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāf to “my” yāʾ</th><td style=\"padding: 6px 8px\">{{c2::hidden}}</td><td style=\"padding: 6px 8px\"><bdi>أَبِي</bdi></td></tr><tr><th style=\"padding: 6px 8px\">not muḍāf</th><td style=\"padding: 6px 8px\">{{c3::ḍammah, fatḥah, kasrah}}</td><td style=\"padding: 6px 8px\">{{c3::<bdi>أَبٌ، أَبًا، أَبٍ</bdi>}}</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-570"
+  },
+  {
+   "type": "basic",
+   "front": "Besides being muḍāf and not diminutive, what must one of the six isms be to take letters?",
+   "back": "Singular",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-571"
+  },
+  {
+   "type": "basic",
+   "front": "What must happen to <bdi>فَم</bdi>, mouth, before it takes letters as its signs?",
+   "back": "Its mīm drops: <bdi>فُوكَ</bdi>, <bdi>فَاكَ</bdi>, <bdi>فِيكَ</bdi>",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-572"
+  },
+  {
+   "type": "basic",
+   "front": "Which of the six isms is always muḍāf?",
+   "back": "<bdi>ذُو</bdi>, possessor of",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-573"
+  },
+  {
+   "type": "basic",
+   "front": "What is the plural of <bdi>ذُو</bdi>, and how does it show its state?",
+   "back": "<bdi>أُولُو</bdi>; like the sound masculine plural",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-574"
   },
   {
    "type": "bidir",
-   "term": "<div class=\"arabic\">الاِسْم المَقْصُور</div>",
-   "meaning": "an ism ending in an alif maqṣūrah, such as <bdi>الفَتَى</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
+   "term": "<bdi>الاِسْم المَقْصُور</bdi> (al-ism al-maqṣūr)",
+   "meaning": "an ism that ends in alif maqṣūrah, such as <bdi>الفَتَى</bdi>",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-endings"
    ],
-   "id": "nhw-338"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-575"
+  },
+  {
+   "type": "basic",
+   "front": "Why does an ism maqṣūr hide all three signs?",
+   "back": "An alif can't carry any vowel",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-576"
   },
   {
    "type": "bidir",
-   "term": "<div class=\"arabic\">الاِسْم المَنْقُوص</div>",
-   "meaning": "in naḥw: an ism ending in a yāʾ after a kasrah, such as <bdi>القَاضِي</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
+   "term": "<bdi>الاِسْم المَنْقُوص</bdi> (al-ism al-manqūṣ), in Naḥw",
+   "meaning": "an ism that ends in a yāʾ after a kasrah, such as <bdi>القَاضِي</bdi>",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-endings"
    ],
-   "id": "nhw-339"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-577"
+  },
+  {
+   "type": "basic",
+   "front": "Why does an ism manqūṣ hide its ḍammah and kasrah, but show its fatḥah?",
+   "back": "On its yāʾ, a ḍammah or kasrah is heavy, and a fatḥah is light",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-578"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The yāʾ of the ism manqūṣ:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">state</th><th style=\"padding: 6px 8px\">nakirah</th><th style=\"padding: 6px 8px\">with al-, or muḍāf</th></tr><tr><th style=\"padding: 6px 8px\">rafʿ</th><td style=\"padding: 6px 8px\">{{c1::it drops:<br><bdi>قَاضٍ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c2::it stays:<br><bdi>القَاضِي</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">naṣb</th><td style=\"padding: 6px 8px\">{{c3::it returns, with an alif:<br><bdi>قَاضِيًا</bdi>}}</td><td style=\"padding: 6px 8px\">{{c4::it takes a fatḥah:<br><bdi>القَاضِيَ</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">jarr</th><td style=\"padding: 6px 8px\">{{c1::it drops:<br><bdi>قَاضٍ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c2::it stays:<br><bdi>القَاضِي</bdi>}}</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-579"
+  },
+  {
+   "type": "basic",
+   "front": "What does the tanwīn of <bdi>قَاضٍ</bdi> tell you about its state?",
+   "back": "Nothing: <bdi>قَاضٍ</bdi> is its form in both rafʿ and jarr",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-580"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Three questions on <bdi>أَحْمَدَ</bdi> in <bdi>مَرَرْتُ بِأَحْمَدَ</bdi>, “I passed by Aḥmad”:</div><ol><li>Muʿrab or mabnī? {{c1::Muʿrab, but ghayr munṣarif: a name on the pattern of a verb}}</li><li>Its state? {{c2::Jarr, after <bdi>بِ</bdi>}}</li><li>How does it show it? {{c3::A visible fatḥah, in place of the kasrah}}</li></ol>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-581"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Three questions on <bdi>القَاضِي</bdi> in <bdi>مَرَرْتُ بِالقَاضِي</bdi>, “I passed by the judge”:</div><ol><li>Muʿrab or mabnī? {{c1::Muʿrab: an ism manqūṣ}}</li><li>Its state? {{c2::Jarr, after <bdi>بِ</bdi>}}</li><li>How does it show it? {{c3::A hidden kasrah: it is too heavy on the yāʾ}}</li></ol>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-582"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Three questions on <bdi>أَبُوكَ</bdi> in <bdi>جَاءَ أَبُوكَ</bdi>, “your father came”:</div><ol><li>Muʿrab or mabnī? {{c1::Muʿrab: one of the six isms, and muḍāf}}</li><li>Its state? {{c2::Rafʿ: it is the fāʿil}}</li><li>How does it show it? {{c3::A visible wāw}}</li></ol>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-583"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Three questions on <bdi>مُسْلِمَاتٍ</bdi> in <bdi>رَأَيْتُ مُسْلِمَاتٍ</bdi>, “I saw Muslim women”:</div><ol><li>Muʿrab or mabnī? {{c1::Muʿrab: a sound feminine plural}}</li><li>Its state? {{c2::Naṣb: it is the mafʿūl bihi}}</li><li>How does it show it? {{c3::A visible kasrah, in place of the fatḥah}}</li></ol>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-584"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Three questions on the kāf in <bdi>نَصَرَكَ</bdi>, “he helped you”:</div><ol><li>Muʿrab or mabnī? {{c1::Mabnī: a pronoun}}</li><li>Its state? {{c2::Naṣb: it is the mafʿūl bihi}}</li><li>How does it show it? {{c3::It doesn't: it is only in the place of naṣb}}</li></ol>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-585"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Three questions on <bdi>يَدْعُ</bdi> in <bdi>لَمْ يَدْعُ</bdi>, “he didn't call”:</div><ol><li>Muʿrab or mabnī? {{c1::Muʿrab: a muḍāriʿ with neither of the two nūns that make it mabnī}}</li><li>Its state? {{c2::Jazm, after <bdi>لَمْ</bdi>}}</li><li>How does it show it? {{c3::Its last letter, the wāw, has dropped}}</li></ol>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-586"
   },
   {
    "type": "basic",
    "front": "How does the manqūṣ of naḥw differ from the nāqiṣ verb of ṣarf?",
    "back": "The naḥw manqūṣ is an ism ending in a yāʾ after a kasrah. The ṣarf nāqiṣ is a verb whose third root letter is weak",
    "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-endings"
    ],
    "id": "nhw-340"
-  },
-  {
-   "type": "basic",
-   "front": "When is the yāʾ of an ism manqūṣ written and kept?",
-   "back": "When the word is maʿrifah, with al- or as a muḍāf: <bdi>القَاضِي</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
-   "tags": [
-    "nahw",
-    "nahw-endings"
-   ],
-   "id": "nhw-341"
-  },
-  {
-   "type": "basic",
-   "front": "In the rule for the manqūṣ's yāʾ, what does maʿrifah mean?",
-   "back": "Having al-, or being muḍāf",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
-   "tags": [
-    "nahw",
-    "nahw-endings"
-   ],
-   "id": "nhw-342"
-  },
-  {
-   "type": "basic",
-   "front": "What happens to the yāʾ of an indefinite manqūṣ in rafʿ and jarr?",
-   "back": "It drops, and the tanwīn goes on the letter before it: <bdi>قَاضٍ</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
-   "tags": [
-    "nahw",
-    "nahw-endings"
-   ],
-   "id": "nhw-343"
-  },
-  {
-   "type": "basic",
-   "front": "In which state does an indefinite manqūṣ get its yāʾ back?",
-   "back": "Naṣb, with an alif after it: <bdi>قَاضِيًا</bdi>",
-   "tier": 1,
-   "science": "Naḥw › 18 · Muʿrab isms by their ending",
-   "tags": [
-    "nahw",
-    "nahw-endings"
-   ],
-   "id": "nhw-344"
-  },
-  {
-   "type": "cloze",
-   "text": "<div>How a muʿrab ism's ending carries its state:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">example</th><th style=\"padding: 6px 8px\">its state shows</th></tr><tr><th style=\"padding: 6px 8px\">ṣaḥīḥ, and the ism treated as ṣaḥīḥ</th><td style=\"padding: 6px 8px\"><bdi>كِتَابٌ، دَلْوٌ</bdi></td><td style=\"padding: 6px 8px\">in its vowels, all visible</td></tr><tr><th style=\"padding: 6px 8px\">the six nouns, muḍāf (not to the speaker's yāʾ)</th><td style=\"padding: 6px 8px\"><bdi>أَبُوكَ</bdi></td><td style=\"padding: 6px 8px\">{{c1::in long letters: <bdi>و، ا، ي</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">maqṣūr</th><td style=\"padding: 6px 8px\"><bdi>الفَتَى</bdi></td><td style=\"padding: 6px 8px\">{{c2::never: all three states are hidden}}</td></tr><tr><th style=\"padding: 6px 8px\">manqūṣ</th><td style=\"padding: 6px 8px\"><bdi>القَاضِي</bdi></td><td style=\"padding: 6px 8px\">{{c3::only in naṣb: rafʿ and jarr are hidden}}</td></tr></table>",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › Big picture",
-   "tags": [
-    "nahw",
-    "nahw-endings",
-    "nahw-overview"
-   ],
-   "id": "nhw-345"
-  },
-  {
-   "type": "cloze",
-   "text": "<div>Placing <bdi>القَاضِي</bdi> in <bdi>مَرَرْتُ بِالقَاضِي</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>after <bdi>بِ</bdi>, its state is {{c1::jarr}}</li><li>it ends in a yāʾ after a kasrah, so it is {{c2::<bdi>مَنْقُوص</bdi>}}</li><li>so its iʿrāb is {{c3::<bdi>مُقَدَّر</bdi>}}</li></ul>",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › Big picture",
-   "tags": [
-    "nahw",
-    "nahw-endings",
-    "nahw-overview"
-   ],
-   "id": "nhw-346"
-  },
-  {
-   "type": "cloze",
-   "text": "<div>Placing <bdi>أَحْمَدَ</bdi> in <bdi>مَرَرْتُ بِأَحْمَدَ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>after <bdi>بِ</bdi>, its state is jarr</li><li>two weak causes: it is a name, and it is {{c1::on a verb’s pattern, <bdi>أَفْعَلُ</bdi>}}; so it is {{c2::ghayr munṣarif}}</li><li>so its jarr shows as {{c3::a fatḥah}}, and it has no tanwīn</li></ul>",
-   "extra": "",
-   "tier": 1,
-   "science": "Naḥw › Big picture",
-   "tags": [
-    "nahw",
-    "nahw-endings",
-    "nahw-overview"
-   ],
-   "id": "nhw-347"
-  },
-  {
-   "type": "basic",
-   "front": "When is an ism maʿrifah rather than nakirah?",
-   "back": "When it denotes something specific. Nakirah is the default",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-348"
-  },
-  {
-   "type": "cloze",
-   "text": "<div>The seven kinds of maʿrifah:</div><ul style=\"padding-left: 1.3em\"><li>maʿrifah by nature:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c1::the ḍamīr}}</li><li>{{c2::the ʿalam, a proper noun}}</li><li>{{c3::the ism al-ishārah}}</li><li>{{c4::the ism mawṣūl}}</li></ul></li><li>made maʿrifah:<ul style=\"display: block; padding-left: 1.1em\"><li>by {{c5::al-}}</li><li>by {{c6::being muḍāf to a maʿrifah}}</li><li>{{c7::the munādā}}</li></ul></li></ul>",
-   "extra": "",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-349"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>عَلَم</bdi> (ʿalam)",
-   "meaning": "a proper noun: the name of a particular person, place or thing",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-350"
-  },
-  {
-   "type": "basic",
-   "front": "Which of the kinds that are maʿrifah by nature are also mabnī?",
-   "back": "The ḍamīr, the ism al-ishārah and the ism mawṣūl. The ʿalam is muʿrab",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › Big picture",
-   "tags": [
-    "nahw",
-    "nahw-review",
-    "nahw-overview"
-   ],
-   "id": "nhw-351"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>مُذَكَّر</bdi> (mudhakkar)",
-   "meaning": "masculine: an ism with no sign of taʾnīth",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-352"
-  },
-  {
-   "type": "cloze",
-   "text": "<div>Kinds of feminine ism:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::<bdi>حَقِيقِيّ</bdi>}}: a female, with a masculine counterpart</li><li>{{c2::<bdi>حُكْمِيّ</bdi>}}: feminine by grammar alone, with no sex and no masculine counterpart<ul style=\"display: block; padding-left: 1.1em\"><li>{{c3::<bdi>قِيَاسِيّ</bdi>}}: feminine by a sign of taʾnīth<ul style=\"display: block; padding-left: 1.1em\"><li>{{c4::<bdi>لَفْظِيّ</bdi>}}, a visible sign: a tāʾ marbūṭah, an alif maqṣūrah or an alif mamdūdah</li><li>{{c5::<bdi>تَقْدِيرِيّ</bdi>}}, a hidden sign that shows only in the taṣghīr: <bdi>أَرْض</bdi> gives <bdi>أُرَيْضَة</bdi></li></ul></li><li>{{c6::<bdi>سَمَاعِيّ</bdi>}}: feminine by usage alone</li></ul></li></ul>",
-   "extra": "",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › Big picture",
-   "tags": [
-    "nahw",
-    "nahw-review",
-    "nahw-overview"
-   ],
-   "id": "nhw-353"
-  },
-  {
-   "type": "cloze",
-   "text": "The visible signs of taʾnīth: {{c1::a tāʾ marbūṭah}}, {{c2::an alif maqṣūrah}} and {{c3::an alif mamdūdah}}.",
-   "extra": "",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-354"
-  },
-  {
-   "type": "basic",
-   "front": "Why is <bdi>أَرْض</bdi> feminine, though it shows no sign?",
-   "back": "Its sign is hidden (taqdīrī): it appears in the taṣghīr, <bdi>أُرَيْضَة</bdi>",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-355"
-  },
-  {
-   "type": "basic",
-   "front": "Name any three kinds of word that are always feminine.",
-   "back": "Any three of: names of females; words for the female sex; names of countries, cities, towns and tribes; parts of the body that come in pairs; names of winds; names of Jahannam; and sometimes the letters of the alphabet",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-356"
-  },
-  {
-   "type": "basic",
-   "front": "Which two paired parts of the body are not feminine?",
-   "back": "The cheek (<bdi>خَدّ</bdi>) and the eyebrow (<bdi>حَاجِب</bdi>)",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-357"
-  },
-  {
-   "type": "basic",
-   "front": "Why is <bdi>طَلْحَة</bdi> ghayr munṣarif, though it names a man?",
-   "back": "Two weak causes: it is a name (ʿalamiyyah), and it ends in a tāʾ marbūṭah, which counts as a sign of taʾnīth even on a man's name",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › Big picture",
-   "tags": [
-    "nahw",
-    "nahw-review",
-    "nahw-overview"
-   ],
-   "id": "nhw-358"
-  },
-  {
-   "type": "basic",
-   "front": "Mufrad means a single word, as against the murakkab. What else does it mean?",
-   "back": "Singular in number, as against the muthannā and the jamʿ",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › Big picture",
-   "tags": [
-    "nahw",
-    "nahw-review",
-    "nahw-overview"
-   ],
-   "id": "nhw-359"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>مُثَنًّى</bdi> (muthannā), also <bdi>تَثْنِيَة</bdi>",
-   "meaning": "the dual: denoting two of something",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-360"
-  },
-  {
-   "type": "bidir",
-   "term": "<bdi>جَمْع</bdi> (jamʿ)",
-   "meaning": "the plural: denoting more than two",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-361"
   },
   {
    "type": "bidir",
@@ -4321,10 +5330,11 @@
    "meaning": "the sound masculine plural: the singular kept whole, with <bdi>ـُونَ</bdi> or <bdi>ـِينَ</bdi> added, as in <bdi>مُسْلِمُونَ</bdi>",
    "tier": 1,
    "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
    "tags": [
     "nahw",
-    "nahw-review"
+    "nahw-ch2",
+    "nahw-endings"
    ],
    "id": "nhw-362"
   },
@@ -4334,25 +5344,197 @@
    "meaning": "the sound feminine plural: the singular with <bdi>ـَات</bdi> added, as in <bdi>مُسْلِمَات</bdi>",
    "tier": 1,
    "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
    "tags": [
     "nahw",
-    "nahw-review"
+    "nahw-ch2",
+    "nahw-endings"
    ],
    "id": "nhw-363"
   },
   {
-   "type": "basic",
-   "front": "What decides whether an ism takes the sound masculine plural or the sound feminine one?",
-   "back": "Generally, the gender of its singular, though there are exceptions",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "type": "bidir",
+   "term": "<bdi>نَكِرَة</bdi> (nakirah)",
+   "meaning": "an indefinite ism: the default",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-review"
    ],
-   "id": "nhw-364"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-587"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مَعْرِفَة</bdi> (maʿrifah)",
+   "meaning": "a definite ism: it refers to something specific",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-588"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The seven types of maʿrifah:</div><ul style=\"padding-left: 1.3em\"><li>definite by nature:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c1::the ḍamīr, a pronoun}}</li><li>{{c2::the ʿalam, a proper name}}</li><li>{{c3::the ism ishārah}}</li><li>{{c4::the ism mawṣūl}}</li></ul></li><li>made definite:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c5::with al- added}}</li><li>{{c6::muḍāf to a maʿrifah}}</li><li>{{c7::the munādā, the one being called}}</li></ul></li></ul>",
+   "extra": "",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-589"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>عَلَم</bdi> (ʿalam)",
+   "meaning": "a proper name",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-590"
+  },
+  {
+   "type": "basic",
+   "front": "Of the four isms that are definite by nature, which one is muʿrab?",
+   "back": "The ʿalam. The other three are mabnī families",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-591"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُذَكَّر</bdi> (mudhakkar)",
+   "meaning": "masculine: an ism without any sign of femininity",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-592"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُؤَنَّث</bdi> (muʾannath)",
+   "meaning": "feminine",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-593"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Isms that are always feminine:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::names of females, and words that mean a female}}</li><li>{{c2::names of countries, cities, towns and tribes}}</li><li>{{c3::parts of the body found in pairs, except the cheek and the eyebrow}}</li><li>{{c4::names of the types of winds}}</li><li>{{c5::names of Jahannam}}</li><li>{{c6::sometimes, letters of the alphabet}}</li></ul>",
+   "extra": "",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-594"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Types of feminine words:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::ḥaqīqī}}: literally female, with a male counterpart</li><li>{{c2::ḥukmī}}: no male counterpart, but treated as feminine<ul style=\"display: block; padding-left: 1.1em\"><li>{{c3::qiyāsī}}: there is a sign<ul style=\"display: block; padding-left: 1.1em\"><li>{{c4::lafẓī}}: the sign is visible</li><li>{{c5::taqdīrī}}: the sign appears only in the diminutive</li></ul></li><li>{{c6::samāʿī}}: no sign; the Arabs simply used it that way</li></ul></li></ul>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-595"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The three visible signs of femininity:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::a tāʾ marbūṭah}}, even in a man's name</li><li>{{c2::an alif maqṣūrah}} that isn't from the root</li><li>{{c3::an alif mamdūdah}}: an alif that isn't from the root, then a hamzah</li></ul>",
+   "extra": "",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-596"
+  },
+  {
+   "type": "basic",
+   "front": "<bdi>أَرْض</bdi>, earth, shows no sign of femininity. How do we know it is feminine by a hidden one?",
+   "back": "A tāʾ marbūṭah appears in its diminutive: <bdi>أُرَيْضَة</bdi>",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-597"
+  },
+  {
+   "type": "basic",
+   "front": "Generally, what gender is a sound plural?",
+   "back": "The gender of its singular, with some exceptions",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-598"
+  },
+  {
+   "type": "basic",
+   "front": "Which two paired parts of the body are not feminine?",
+   "back": "The cheek (<bdi>خَدّ</bdi>) and the eyebrow (<bdi>حَاجِب</bdi>)",
+   "tier": 1,
+   "session": "nov28",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-review"
+   ],
+   "id": "nhw-357"
   },
   {
    "type": "basic",
@@ -4360,65 +5542,212 @@
    "back": "<bdi>حَمَّام</bdi>, a bath: <bdi>حَمَّامَات</bdi>",
    "tier": 1,
    "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "science": "Naḥw › 24 · Review: definiteness and gender",
    "tags": [
     "nahw",
+    "nahw-ch2",
     "nahw-review"
    ],
    "id": "nhw-365"
   },
   {
-   "type": "cloze",
-   "text": "<div>Plurals, and isms like them:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">what it is</th><th style=\"padding: 6px 8px\">for example</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::jamʿ qillah}}</th><td style=\"padding: 6px 8px\">a restricted plural, for 3 to 10, on four patterns</td><td style=\"padding: 6px 8px\"><bdi>أَفْعَال</bdi>: <bdi>أَقْوَال</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c2::jamʿ kathrah}}</th><td style=\"padding: 6px 8px\">an unrestricted plural, on many patterns</td><td style=\"padding: 6px 8px\"><bdi>رِجَال</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c3::jamʿ al-jamʿ}}</th><td style=\"padding: 6px 8px\">the plural of a plural</td><td style=\"padding: 6px 8px\"><bdi>أَقَاوِيل</bdi>, from <bdi>أَقْوَال</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c4::ism al-jamʿ}}</th><td style=\"padding: 6px 8px\">singular in form, plural in meaning</td><td style=\"padding: 6px 8px\"><bdi>قَوْم</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c5::ism al-jins}}</th><td style=\"padding: 6px 8px\">names a whole genus</td><td style=\"padding: 6px 8px\"><bdi>شَجَر</bdi></td></tr></table>",
-   "extra": "",
+   "type": "bidir",
+   "term": "<bdi>مُفْرَد</bdi> (mufrad), also <bdi>وَاحِد</bdi>, in number",
+   "meaning": "singular",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number"
+   ],
    "tier": 1,
-   "session": "nov28",
+   "session": "redo-dec25",
+   "id": "nhw-599"
+  },
+  {
+   "type": "basic",
+   "front": "Mufrad means singular in number. What else does it mean in Naḥw?",
+   "back": "A single word, as against the murakkab",
    "science": "Naḥw › Big picture",
    "tags": [
     "nahw",
-    "nahw-review",
+    "nahw-ch2",
+    "nahw-number",
     "nahw-overview"
    ],
-   "id": "nhw-366"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-600"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>مُثَنًّى</bdi> (muthannā), also <bdi>تَثْنِيَة</bdi>",
+   "meaning": "dual: two of something",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-601"
+  },
+  {
+   "type": "bidir",
+   "term": "<bdi>جَمْع</bdi> (jamʿ)",
+   "meaning": "plural: three or more",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-602"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Types of plurals:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">type</th><th style=\"padding: 6px 8px\">meaning</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::jamʿ qillah}}</th><td style=\"padding: 6px 8px\">a restricted plural, for 3 to 10</td></tr><tr><th style=\"padding: 6px 8px\">{{c2::jamʿ kathrah}}</th><td style=\"padding: 6px 8px\">an unrestricted plural, on many patterns</td></tr><tr><th style=\"padding: 6px 8px\">{{c3::jamʿ al-jamʿ}}</th><td style=\"padding: 6px 8px\">the plural of a plural</td></tr><tr><th style=\"padding: 6px 8px\">{{c4::ism al-jamʿ}}</th><td style=\"padding: 6px 8px\">a singular ism that conveys a plural meaning: <bdi>قَوْم</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c5::ism al-jins}}</th><td style=\"padding: 6px 8px\">an ism for a whole kind: <bdi>شَجَر</bdi></td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-603"
   },
   {
    "type": "cloze",
    "text": "The four patterns of the jamʿ qillah:<div class=\"arabic\">{{c1::أَفْعُل}}، {{c2::أَفْعَال}}، {{c3::أَفْعِلَة}}، {{c4::فِعْلَة}}</div>",
    "extra": "",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
    "tags": [
     "nahw",
-    "nahw-review"
+    "nahw-ch2",
+    "nahw-number"
    ],
-   "id": "nhw-367"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-604"
   },
   {
    "type": "basic",
-   "front": "When is a sound plural a jamʿ qillah?",
+   "front": "When does a sound plural count as a jamʿ qillah?",
    "back": "When it has no al-",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
    "tags": [
     "nahw",
-    "nahw-review"
+    "nahw-ch2",
+    "nahw-number"
    ],
-   "id": "nhw-368"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-605"
   },
   {
    "type": "basic",
-   "front": "In which two shapes can a jamʿ al-jamʿ come?",
-   "back": "The shape of a jamʿ muntahā al-jumūʿ (<bdi>أَقَاوِيل</bdi>), or a sound plural (<bdi>جِمَالَات</bdi>)",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
+   "front": "Which two shapes can a jamʿ al-jamʿ take?",
+   "back": "A muntahā al-jumūʿ, or a normal sound plural",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
    "tags": [
     "nahw",
-    "nahw-review"
+    "nahw-ch2",
+    "nahw-number"
    ],
-   "id": "nhw-369"
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-606"
+  },
+  {
+   "type": "basic",
+   "front": "How can an ism al-jamʿ such as <bdi>قَوْم</bdi> be treated?",
+   "back": "As singular or as plural, depending on the context",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-607"
+  },
+  {
+   "type": "basic",
+   "front": "What is the plural of <bdi>قَوْم</bdi>, a people?",
+   "back": "أَقْوَام",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-608"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>شَجَر</bdi>, trees as a kind, how do you say one tree, and several trees?",
+   "back": "<bdi>شَجَرَة</bdi> and <bdi>أَشْجَار</bdi>",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-609"
+  },
+  {
+   "type": "basic",
+   "front": "Give a plural that doesn't share its singular's root letters.",
+   "back": "<bdi>نِسَاء</bdi>, women, from <bdi>اِمْرَأَة</bdi>",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-610"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>A number and the noun it counts:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">number</th><th style=\"padding: 6px 8px\">its own gender</th><th style=\"padding: 6px 8px\">the counted noun</th></tr><tr><th style=\"padding: 6px 8px\">3 to 10</th><td style=\"padding: 6px 8px\">{{c1::the opposite of the noun's singular}}</td><td style=\"padding: 6px 8px\">{{c2::plural and majrūr}}</td></tr><tr><th style=\"padding: 6px 8px\">11 to 99</th><td style=\"padding: 6px 8px\">depends on the number</td><td style=\"padding: 6px 8px\">{{c3::singular and manṣūb}}</td></tr><tr><th style=\"padding: 6px 8px\">100 and 1,000</th><td style=\"padding: 6px 8px\">{{c4::no change}}</td><td style=\"padding: 6px 8px\">{{c5::singular and majrūr}}</td></tr></table>",
+   "extra": "",
+   "science": "Naḥw › Big picture",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number",
+    "nahw-overview"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-611"
+  },
+  {
+   "type": "basic",
+   "front": "Why does the number have a tāʾ marbūṭah in <bdi>أَرْبَعَةُ بُيُوتٍ</bdi>, four houses, but not in <bdi>أَرْبَعُ سَيَّارَاتٍ</bdi>, four cars?",
+   "back": "From 3 to 10 the number takes the opposite gender: <bdi>بَيْت</bdi> is masculine, and <bdi>سَيَّارَة</bdi> feminine",
+   "science": "Naḥw › 25 · Review: singular, dual, plural and numbers",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-number"
+   ],
+   "tier": 1,
+   "session": "redo-dec25",
+   "id": "nhw-612"
   },
   {
    "type": "basic",
@@ -4429,75 +5758,11 @@
    "science": "Naḥw › Big picture",
    "tags": [
     "nahw",
-    "nahw-review",
+    "nahw-ch2",
+    "nahw-number",
     "nahw-overview"
    ],
    "id": "nhw-370"
-  },
-  {
-   "type": "basic",
-   "front": "How can an ism al-jamʿ such as <bdi>قَوْم</bdi> be treated grammatically?",
-   "back": "As singular or as plural, depending on the context",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-371"
-  },
-  {
-   "type": "basic",
-   "front": "What is the plural of <bdi>قَوْم</bdi>?",
-   "back": "<bdi>أَقْوَام</bdi>",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-372"
-  },
-  {
-   "type": "basic",
-   "front": "What is one tree, from the ism al-jins <bdi>شَجَر</bdi>?",
-   "back": "<bdi>شَجَرَة</bdi>, with a tāʾ",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-373"
-  },
-  {
-   "type": "basic",
-   "front": "What is the plural of <bdi>شَجَرَة</bdi>?",
-   "back": "<bdi>أَشْجَار</bdi>",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-374"
-  },
-  {
-   "type": "basic",
-   "front": "Give a plural whose root differs from its singular's.",
-   "back": "<bdi>نِسَاء</bdi>, the plural of <bdi>امْرَأَة</bdi>",
-   "tier": 1,
-   "session": "nov28",
-   "science": "Naḥw › 19 · Review: definiteness, gender and number",
-   "tags": [
-    "nahw",
-    "nahw-review"
-   ],
-   "id": "nhw-375"
   }
  ]
 }

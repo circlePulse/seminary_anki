@@ -37,7 +37,7 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **3,426 notes across 10 decks.**
+Current state: **3,491 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
@@ -46,7 +46,7 @@ Current state: **3,426 notes across 10 decks.**
 | arbaeen_ahadith | 520 | HDT-201 |
 | sarf2 | 399 | ARB-201 |
 | wrel | 360 | RELSTD-5B |
-| nahw2 | 371 | ARB-201 |
+| nahw2 | 436 | ARB-201 |
 | pyth | 296 | ICS-H32 |
 | hafs | 78 | QRN-HAFS |
 | arbaeen | 74 | HDT-201 |
@@ -177,6 +177,14 @@ once, and both times was objecting to files that had no reason to exist.
   waiting for is `registry/big-picture.md`; the conventions and HTML helpers are in `skill/scripts/maps.py`. Every deck
   has them since 2026-11-27 (23 more, from `drafts/bigpicture_2026-11-27.py`); a new course gets its first set with
   its first batch.
+- **Tasheel chapter 2 was redone on 2026-12-25** from the user's restructured notes: nhw-376–612, plus 17 older cards
+  the new set doesn't cover (the user: old cards whose content is no longer in the notes stay). The other 174 old
+  chapter 2 cards were retired from the deck and the lock, and sent in a package that tags them `delete-me`. Chapter 1:
+  six cards corrected, nhw-613–614 added. Table 2.11 is no longer missing (nhw-560). Script and record:
+  `drafts/nahw_ch2_2026-12-25.py`, `drafts/draft_2026-12-25_nahw_ch2.md`.
+- **`--dry-run` skips the card checks** (REVIEW, BIDI, REVERSED). Before calling a draft clean, build it for real into a
+  scratch folder. Batches from 2026-12-02 to 12-15 were only dry-run; their flags were read on 2026-12-25, and two
+  vague fronts fixed (riyad-113, riyad-156).
 - **Ṣarf and Tasheel were rebuilt on 2026-11-27, and the user approved and was sent both packages.** `sarf2`
   (srf-, 371 notes) and `nahw2` (nhw-, 347) replace `sarf` and `nahw`. The user asked for it because "cards were not
   in the context of the whole subject". So:
@@ -198,7 +206,7 @@ once, and both times was objecting to files that had no reason to exist.
   - Carded 2026-11-28: Tasheel's review of the ism (nhw-348–375: definiteness, gender, number, with maps and links)
     and srf-398 (ḥadhf is always applied last), from `drafts/draft_2026-11-28_review.md`. The user read the notes'
     "the plural mirrors the gender of the singular" as being about the sound plural, and it is carded that way.
-  - Open: table 2.11 (p. 79) isn't in Notion, nor are the book's ajwaf/mithāl tables ("See tables"). The notes' ḥadhf
+  - Open: the book's ajwaf/mithāl tables aren't in Notion ("See tables"). The notes' ḥadhf
     line for the muḍāriʿ is cut off. The 11/12 recording is still unwatched. Four corrections are flagged in the draft
     (`drafts/draft_2026-11-27_redo.md`): al-afʿāl al-khamsah, the iftiʿāl middle step, the six nouns, and which words
     take a wazn.

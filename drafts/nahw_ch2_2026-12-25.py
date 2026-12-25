@@ -15,7 +15,12 @@ ol = lambda *items: "<ol>" + "".join(f"<li>{i}</li>" for i in items) + "</ol>"
 D = json.load(open("decks/nahw2.json"))
 if any(c.get("session") == SESSION for c in D["cards"]):
     sys.exit("chapter 2 was already redone; edit the cards in place instead")
-CH2 = {f"nhw-{n:03d}" for n in list(range(185, 376))}   # every old chapter 2 card, its big-picture cards included
+# Old chapter 2 cards that stay, because the new set doesn't cover what they ask (the user, 2026-12-25: "if there are
+# old cards whose content is no longer in the notes, they stay right?"). Each moves to the section named here.
+STAY = {"irab": [188], "mabni": [212, 213], "munsarif": [300, 321, 322, 323, 324, 325, 326, 328], "endings": [340, 362, 363],
+        "review": [357, 365], "number": [370]}
+STAYS = {f"nhw-{n}": slug for slug, ns in STAY.items() for n in ns}
+CH2 = {f"nhw-{n}" for n in range(185, 376)} - set(STAYS)   # the old chapter 2 cards to retire
 NEW, SEC, CUR = [], [], [None, None]   # cards; (slug, title) in order; the current section
 
 
@@ -236,7 +241,7 @@ for w, m in (("هَيْهَاتَ", "it is far off, far from happening"), ("شَ
              ("فَقَطْ", "only, that's enough")):
     WORD(w, f"{m} (an ism fiʿl)")
 B("Which words for “come” and “give” do most grammarians count as verbs, not as asmāʾ al-afʿāl?",
-  "تَعَالَ, come, and هَاتِ, give")
+  "تَعَالَ and هَاتِ")
 T("أَسْمَاء الأَصْوَات (asmāʾ al-aṣwāt)", "sound isms: words that stand for sounds")
 for w, m in (("أُحْ أُحْ", "the sound of coughing"), ("أُفّ", "a sound of pain, discomfort or annoyance"),
              ("بَخْ", "a sound of happiness or pleasure"), ("نَخْ", "the sound for making a camel sit"),
@@ -523,7 +528,13 @@ C1("nhw-135", "How does the alif lām change the meaning between هٰذَا ال
 
 # ===================================================================== assemble
 old2 = [c for c in D["cards"] if c["id"] in CH2]
-keep = [c for c in D["cards"] if c["id"] not in CH2]
+stay = [c for c in D["cards"] if c["id"] in STAYS]
+keep = [c for c in D["cards"] if c["id"] not in CH2 and c["id"] not in STAYS]
+TITLE = dict(SEC)
+for c in stay:   # same id and wording, under the new section
+    slug, big = STAYS[c["id"]], "nahw-overview" in c["tags"]
+    c["science"] = "Naḥw › Big picture" if big else f"Naḥw › {TITLE[slug]}"
+    c["tags"] = ["nahw", "nahw-ch2", f"nahw-{slug}"] + (["nahw-overview"] if big else [])
 n = max(int(c["id"].split("-")[1]) for c in D["cards"])
 for x in [x for x in NEW if x["at"] is None] + [x for x in NEW if x["at"]]:
     n += 1
@@ -531,7 +542,10 @@ for x in [x for x in NEW if x["at"] is None] + [x for x in NEW if x["at"]]:
 for x in NEW:
     if x["at"]:
         keep.insert([c["id"] for c in keep].index(x["at"]) + 1, x["card"])
-D["cards"] = keep + [x["card"] for x in NEW if x["at"] is None]
+body = []
+for slug, _ in SEC:
+    body += [x["card"] for x in NEW if x["at"] is None and x["slug"] == slug] + [c for c in stay if STAYS[c["id"]] == slug]
+D["cards"] = keep + body
 D["expected_count"] = len(D["cards"])
 out = json.dumps(D, ensure_ascii=False, indent=1) + "\n"
 if W:
@@ -565,13 +579,14 @@ def line(x):
     return [f"- **{c['id']}**{tag} (cloze): " + re.sub(r"\{\{c\d+::(.*?)\}\}", r"[\1]", show(c["text"]))]
 
 
-R = ["# Draft — Tasheel chapter 2, redone; chapter 1 corrected (2026-12-25)", "", "Status: **draft, awaiting approval.**", "",
-     f"**Chapter 2: {len(ch2)} new notes, {sum(nc(x['card']) for x in ch2)} cards**, replacing all {len(old2)} old notes "
-     f"({sum(nc(c) for c in old2)} cards). **Chapter 1: {len({e[0] for e in EDITS})} cards corrected and "
+R = ["# Draft — Tasheel chapter 2, redone; chapter 1 corrected (2026-12-25)", "", "Status: **approved by the user and built on 2026-12-25.**", "",
+     f"**Chapter 2: {len(ch2)} new notes, {sum(nc(x['card']) for x in ch2)} cards**, replacing {len(old2)} old notes "
+     f"({sum(nc(c) for c in old2)} cards). {len(stay)} old notes stay. **Chapter 1: {len({e[0] for e in EDITS})} cards corrected and "
      f"{len(NEW) - len(ch2)} added.**", ""]
 R += open("drafts/nahw_ch2_2026-12-25_notes.md").read().rstrip("\n").split("\n") + ["", "# Chapter 2", ""]
 for slug, title in SEC:
     R += [f"## {title}", ""] + [l for x in ch2 if x["slug"] == slug for l in line(x)] + [""]
+R += ["## Old cards that stay", ""] + [l for c in stay for l in line({"card": c, "mine": False, "big": "nahw-overview" in c["tags"]})] + [""]
 R += ["# Chapter 1", "", "## Corrected in place", ""]
 for cid in dict.fromkeys(e[0] for e in EDITS):
     c = by[cid]

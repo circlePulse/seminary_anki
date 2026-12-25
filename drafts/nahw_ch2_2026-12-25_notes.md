@@ -11,5 +11,5 @@
 1. **"Every ism in a sentence still has a state" has exceptions.** On the common view, isms with verb meanings, sound isms and ḍamīr al-faṣl have no place in iʿrāb. So the three questions stop at number two for them. The cards keep your wording.
 2. **Fam (mouth) takes letters only after its mīm drops:** فُوكَ, not فَمُكَ. Your notes list fam without that, so I added one card.
 3. **"The plural mirrors the gender of the singular"** is carded for the sound plural, as you settled in November.
-4. **Left out:** a few old cards whose content is no longer in your notes, such as the Arabic names for the ways an ism resembles a ḥarf, and some extra examples.
+4. **Old cards that stay:** at your word, the old cards the new set doesn't cover stay, moved to the matching new section. They include the Arabic names for the ways an ism resembles a ḥarf, the terms for the two sound plurals, and the extra practice words, such as رَمَضَان. They're listed at the end of chapter 2.
 5. **What I corrected from the old cards:** they said only هَاتَانِ writes out its alif, but هَاتَيْنِ does too. They also left out the muḍāriʿ with a nūn of emphasis when listing the mabnī verbs.
