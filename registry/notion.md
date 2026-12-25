@@ -81,7 +81,7 @@ toggles at the bottom, so "what's new" means comparing topics against the deck.
 letters, organs of speech, definition of sound, definition of a letter, al-jawf) with no dates,
 so new material is new toggles at the bottom. It opened with a note asking for diagrams; only
 the teeth one survived review. Carded in full on 2026-11-17 (page last edited 21:12 UTC). Added since: the ṣifāt of
-hamza and ha (2026-12-20, not carded), and nabr, from a photographed chart (2026-12-25, carded as hafs-079–099; the
+hamza and ha (2026-12-20, not carded), and nabr, from a photographed chart (2026-12-25, carded as hafs-079–100; the
 English chart is `drafts/hafs/nabr_chart_english.html`, with a PNG and PDF beside it).
 
 ## Conventions across all pages

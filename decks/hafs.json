@@ -3,7 +3,7 @@
  "topic": "hafs",
  "session": "nov17",
  "source": "Ḥafṣ ijāzah — class notes to 2026-11-17",
- "expected_count": 99,
+ "expected_count": 100,
  "cards": [
   {
    "type": "basic",
@@ -1336,6 +1336,20 @@
    "back": "It has qalqalah kubrā, the strongest qalqalah",
    "session": "nabr-dec25b",
    "id": "hafs-099"
+  },
+  {
+   "type": "basic",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "front": "When you join <bdi>ذَاقَا الشَّجَرَةَ</bdi>, “the two tasted the tree” (7:22), which letter takes the nabr?",
+   "back": "The shīn, because the lām of al- merges into it",
+   "session": "nabr-dec25b",
+   "id": "hafs-100"
   }
  ]
 }

@@ -1,4 +1,4 @@
-"""Ḥafṣ nabr: the two points left open on the chart, answered by the user on 2026-12-25 (hafs-098, 099)."""
+"""Ḥafṣ nabr: the points left open on the chart, answered by the user on 2026-12-25 (hafs-098 to 100)."""
 import json, sys
 sys.path.insert(0, "skill/scripts")
 from wrap_arabic import wrap_field
@@ -10,6 +10,8 @@ for i, (f, b) in enumerate([
      "The lām of al- (lām al-maʿrifah)"),
     ("Why doesn't the qāf of الحَقّ, “the truth”, take nabr when you stop on it?",
      "It has qalqalah kubrā, the strongest qalqalah"),
+    ("When you join ذَاقَا الشَّجَرَةَ, “the two tasted the tree” (7:22), which letter takes the nabr?",
+     "The shīn, because the lām of al- merges into it"),
 ], 98):
     C.append({**base, "front": wrap_field(f), "back": wrap_field(b), "session": S, "id": f"hafs-{i:03d}"})
 D["expected_count"] = len(C)
