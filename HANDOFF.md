@@ -216,7 +216,7 @@ once, and both times was objecting to files that had no reason to exist.
     take a wazn.
 
 - **Ḥafṣ nabr, 2026-12-25** (hafs-079–099), from the user's photographed chart. The user settled two points the chart
-  leaves open: the nabr in the dual verses is on the letter before the dropped alif (the lām of waqālā), and final qalqalah
+  leaves open: the nabr in the dual verses is on the lām of al- (lām al-maʿrifah), not on the letter before the dropped alif, and final qalqalah
   letters take none because they have qalqalah kubrā (hafs-098, 099). The ṣifāt of hamza and ha
   are on the Notion page but not carded.
 - **Ḥafṣ ijāzah (QRN-HAFS, deck `hafs`), new 2026-11-17.** The whole Notion page is carded

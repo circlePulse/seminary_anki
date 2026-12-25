@@ -7,7 +7,7 @@ assert not any(c.get("session") == S for c in C), "already written"
 base = {k: v for k, v in next(c for c in C if c["id"] == "hafs-095").items() if k not in ("id", "front", "back", "session")}
 for i, (f, b) in enumerate([
     ("When you join وَقَالَا الحَمْدُ, “the two said, ‘All praise…’” (27:15), which letter takes the nabr?",
-     "The lām, the letter right before the dropped alif"),
+     "The lām of al- (lām al-maʿrifah)"),
     ("Why doesn't the qāf of الحَقّ, “the truth”, take nabr when you stop on it?",
      "It has qalqalah kubrā, the strongest qalqalah"),
 ], 98):
