@@ -80,7 +80,9 @@ toggles at the bottom, so "what's new" means comparing topics against the deck.
 **Hafs Ijazah** sits outside both dashboards. It is one run of nested toggles by topic (Arabic
 letters, organs of speech, definition of sound, definition of a letter, al-jawf) with no dates,
 so new material is new toggles at the bottom. It opened with a note asking for diagrams; only
-the teeth one survived review. Carded in full on 2026-11-17 (page last edited 21:12 UTC).
+the teeth one survived review. Carded in full on 2026-11-17 (page last edited 21:12 UTC). Added since and not
+carded: the ṣifāt of hamza and ha (2026-12-20), and nabr, from a photographed chart (2026-12-25; the English chart is
+`drafts/hafs/nabr_chart_english.html`, with a PNG and PDF beside it).
 
 ## Conventions across all pages
 
