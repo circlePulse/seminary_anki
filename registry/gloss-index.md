@@ -56,6 +56,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | a legal maxim: a general principle derived from the primary sources | قَاعِدَة فِقْهِيَّة (qāʿidah fiqhiyyah) | a legal maxim: a general principle derived from the primary sources | HDT-201 | arbh-384 |
 | a leper | أَبْرَص | a leper | VOCAB | voc-118 |
 | a letter or ḥarakah which indicates the grammatical state | عَلَامَة الإِعْرَاب | a letter or ḥarakah which indicates the grammatical state | ARB-201 | srf-077 |
+| a madd letter followed by a letter with a shaddah in the same word | المَدّ اللازِم الكَلِمِيّ المُثَقَّل | a madd letter followed by a letter with a shaddah in the same word, as | QRN-HAFS | hafs-084 |
 | a mine | مَعْدِن | a mine, a source — of people, their stock: the metal they're made of | VOCAB | voc-421 |
 | a mithāl whose first root letter is a wāw | مِثَال وَاوِيّ (mithāl wāwī) | a mithāl whose first root letter is a wāw, such as وَعَدَ | ARB-201 | srf-358 |
 | a mithāl whose first root letter is a yāʾ | مِثَال يَائِيّ (mithāl yāʾī) | a mithāl whose first root letter is a yāʾ, such as يَقِنَ, the root of | ARB-201 | srf-372 |
@@ -248,6 +249,7 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | evenness | اِسْتِوَاء | evenness — two things being equal, level with each other | VOCAB | voc-258 |
 | excess | غُلُوّ | excess, going beyond bounds — above all in religion | VOCAB | voc-477 |
 | exclusive to | مُخْتَصّ بِـ | exclusive to, belonging to (one group) alone | VOCAB | voc-533 |
+| extra pressure on a syllable or a letter | النَّبْر | extra pressure on a syllable or a letter, so that it sounds slightly l | QRN-HAFS | hafs-079 |
 | fairness | إِنْصَاف | fairness, equity — giving someone their due | VOCAB | voc-280 |
 | falling short | تَقْصِير | falling short, negligence | VOCAB | voc-479 |
 | falling short in | إِخْلَال بِـ | falling short in, neglecting (a duty) | VOCAB | voc-577 |
@@ -700,6 +702,8 @@ Arabic word with two senses across sciences — see `skill/references/shared-ter
 | whatever | مَهْمَا | whatever, no matter what — a conditional word | VOCAB | voc-214 |
 | when (in the future) | إِذَا | when (in the future), or if | ARB-201 | nhw-486 |
 | when (in the past) | إِذْ | when (in the past) | ARB-201 | nhw-485 |
+| when joining a word to the next one | حال الوَصْل | when joining a word to the next one | QRN-HAFS | hafs-083 |
+| when stopping on a word | حال الوَقْف | when stopping on a word | QRN-HAFS | hafs-082 |
 | when? or | مَتَى | when? or, as a conditional, whenever | ARB-201 | nhw-487 |
 | when? usually about the future | أَيَّانَ | when? usually about the future | ARB-201 | nhw-488 |
 | where | حَيْثُ | where, followed by a sentence | ARB-201 | nhw-493 |

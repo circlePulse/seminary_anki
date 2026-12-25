@@ -96,6 +96,9 @@ None: the user dropped Riyāḍ maps on 2026-11-30 (riyad-049 retired). See `ski
 | hafs-076 | map (list) | The four articulation areas and their parts | The letters of each area as they are taught |
 | hafs-077 | map (table) | What produces a sākin letter, a voweled letter and a madd letter, and which has an approximate point | Stable |
 | hafs-078 | map (table) | The three madd letters side by side: the vowel before, the tongue, the jaw and lips | Stable |
+| hafs-086 | map (list) | The six places nabr happens, by stopping, joining or both | Stable |
+| hafs-087 | map (list) | Where nabr would be expected but there is none | Stable |
+| hafs-088 | take-apart (table) | Eight words: when each takes nabr, and why | More words as they come up |
 
 ## World Religions II (`wrel`)
 

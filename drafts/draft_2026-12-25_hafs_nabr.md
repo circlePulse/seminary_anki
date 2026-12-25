@@ -1,6 +1,6 @@
 # Draft: Ḥafṣ, nabr (2026-12-25)
 
-Status: **draft, awaiting approval.**
+Status: **approved by the user and built on 2026-12-25.**
 
 **19 notes, 42 cards**, from the English chart. The square brackets are blanks: one card each, with the rest showing.
 

@@ -3,7 +3,7 @@
  "topic": "hafs",
  "session": "nov17",
  "source": "Ḥafṣ ijāzah — class notes to 2026-11-17",
- "expected_count": 78,
+ "expected_count": 97,
  "cards": [
   {
    "type": "basic",
@@ -1039,6 +1039,275 @@
     "hafs-overview"
    ],
    "id": "hafs-078"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">النَّبْر</div>",
+   "meaning": "extra pressure on a syllable or a letter, so that it sounds slightly louder than the letters next to it",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-079"
+  },
+  {
+   "type": "basic",
+   "front": "In the language, before it was a tajwīd term, what does nabr mean?",
+   "back": "Raising the voice",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-080"
+  },
+  {
+   "type": "basic",
+   "front": "How is the word minbar connected to nabr?",
+   "back": "Both are about being raised: nabr raises the voice, and the minbar is raised high",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-081"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">حال الوَقْف</div>",
+   "meaning": "when stopping on a word",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-082"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">حال الوَصْل</div>",
+   "meaning": "when joining a word to the next one",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-083"
+  },
+  {
+   "type": "bidir",
+   "term": "<div class=\"arabic\">المَدّ اللازِم الكَلِمِيّ المُثَقَّل</div>",
+   "meaning": "a madd letter followed by a letter with a shaddah in the same word, as in <bdi>الضَّالِّين</bdi>",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-084"
+  },
+  {
+   "type": "basic",
+   "front": "Which phrase gathers the five qalqalah letters?",
+   "back": "قُطْبُ جَدٍّ",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-085"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Where nabr happens in the Qur'an:</div><ul style=\"padding-left: 1.3em\"><li>only when stopping:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c1::a letter with a shaddah at the end of the word}}: <bdi>مُسْتَقَرّ</bdi></li><li>{{c2::a hamzah at the end of the word, after a madd or līn letter}}: <bdi>السَّمَاء</bdi></li></ul></li><li>both stopping and joining:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c3::a wāw or yāʾ with a shaddah}}: <bdi>السَّيَّارَة</bdi></li><li>{{c4::madd lāzim kalimī muthaqqal}}: <bdi>الحَاقَّة</bdi></li></ul></li><li>only when joining:<ul style=\"display: block; padding-left: 1.1em\"><li>{{c5::a līn wāw merging into a voweled wāw}}: <bdi>اتَّقَوا وَّءَامَنُوا</bdi></li><li>{{c6::certain places where the alif of the dual drops}}: <bdi>وَقَالَا الحَمْدُ</bdi></li></ul></li></ul>",
+   "extra": "",
+   "science": "Ḥafṣ › Big picture",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr",
+    "hafs-overview"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-086"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Where nabr would be expected, but there is none:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::a final qalqalah letter with a shaddah, unless a madd lāzim comes before it}}: <bdi>الحَقّ</bdi></li><li>{{c2::a nūn or mīm with a shaddah, at the end of a word or after a madd letter}}: <bdi>لٰكِنّ</bdi></li><li>{{c3::a dual that can't be mistaken for the singular}}: <bdi>دَعَوَا اللَّهَ رَبَّهُمَا</bdi></li></ul>",
+   "extra": "",
+   "science": "Ḥafṣ › Big picture",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr",
+    "hafs-overview"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-087"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>When does each one take nabr?</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">nabr</th></tr><tr><th style=\"padding: 6px 8px\"><bdi>أَضَلّ</bdi></th><td style=\"padding: 6px 8px\">{{c1::only when stopping: a final shaddah}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>النَّبِيّ</bdi></th><td style=\"padding: 6px 8px\">{{c2::both: a yāʾ with a shaddah}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>الحَجّ</bdi></th><td style=\"padding: 6px 8px\">{{c3::never: a final qalqalah letter, with no madd lāzim before it}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>شَيْء</bdi></th><td style=\"padding: 6px 8px\">{{c4::only when stopping: a hamzah after a līn letter}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>الدَّوَابّ</bdi></th><td style=\"padding: 6px 8px\">{{c5::both: madd lāzim, so its qalqalah letter keeps the nabr}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>اليَمّ</bdi></th><td style=\"padding: 6px 8px\">{{c6::never: it has a ghunnah}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>ذَاقَا الشَّجَرَةَ</bdi></th><td style=\"padding: 6px 8px\">{{c7::only when joining: the alif of the dual drops}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>الضَّالِّين</bdi></th><td style=\"padding: 6px 8px\">{{c8::both: madd lāzim}}</td></tr></table>",
+   "extra": "",
+   "science": "Ḥafṣ › Big picture",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr",
+    "hafs-overview"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-088"
+  },
+  {
+   "type": "cloze",
+   "text": "Stopping on <bdi>مُسْتَقَرّ</bdi>, “settled”, you give its rāʾ nabr so that {{c1::no letter drops out of the recitation}}, and so the listener knows that {{c2::it would weigh two letters if you joined it on}}.",
+   "extra": "",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-089"
+  },
+  {
+   "type": "basic",
+   "front": "Why does the hamzah of <bdi>السَّمَاء</bdi>, “the sky”, need nabr when you stop on it?",
+   "back": "It could be lost after the mouth has been busy with the madd letter",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-090"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Why a wāw or yāʾ with a shaddah, as in <bdi>عَدُوّ</bdi>, “an enemy”, takes nabr:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::lengthening it would take the shaddah away, and so drop a letter}}</li><li>{{c2::it could be confused with a madd or līn letter}}</li><li>{{c3::the pressure shortens the letter's time, so the listener knows there is no madd}}</li></ul>",
+   "extra": "",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-091"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Why the lām of <bdi>الضَّالِّين</bdi>, “those astray”, takes nabr:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::its merged sākin letter could come out weak after the mouth has been busy with the madd}}</li><li>{{c2::the listener should know that it is really two letters}}</li></ul>",
+   "extra": "",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-092"
+  },
+  {
+   "type": "basic",
+   "front": "In <bdi>اتَّقَوا وَّءَامَنُوا</bdi> (5:93), what could happen if the merged wāw had no nabr?",
+   "back": "A stretched līn letter would appear",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-093"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Why there is nabr when you join <bdi>وَقَالَا الحَمْدُ</bdi>, “the two said, ‘All praise…’” (27:15):</div><ul style=\"padding-left: 1.3em\"><li>{{c1::without it, the pronoun would seem to refer to one person}}</li><li>it tells the listener that {{c2::the alif of the dual has dropped}}, to keep two sākin letters from meeting</li></ul>",
+   "extra": "",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-094"
+  },
+  {
+   "type": "basic",
+   "front": "Why doesn't a nūn or mīm with a shaddah need nabr?",
+   "back": "It has a ghunnah, and the ghunnah does the job of nabr",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-095"
+  },
+  {
+   "type": "basic",
+   "front": "In <bdi>الطَّامَّة</bdi>, “the great calamity”, what do you give the mīm instead of nabr?",
+   "back": "Its ghunnah at the fullest level",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-096"
+  },
+  {
+   "type": "basic",
+   "front": "The alif of the dual drops in <bdi>دَعَوَا اللَّهَ رَبَّهُمَا</bdi> (7:189). Why is there no nabr?",
+   "back": "This dual, <bdi>دَعَوَا</bdi>, can't be mistaken for its singular, <bdi>دَعَا</bdi>",
+   "science": "تَجْوِيد",
+   "tier": 1,
+   "session": "nabr-dec25",
+   "tags": [
+    "hafs",
+    "hafs-nabr"
+   ],
+   "source": "Ḥafṣ ijāzah — nabr chart, 2026-12-25",
+   "id": "hafs-097"
   }
  ]
 }
