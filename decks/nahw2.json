@@ -3,7 +3,7 @@
  "topic": "tasheel",
  "session": "redo-nov27",
  "source": "IOK Arabic — Tasheel al-Naḥw, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 436,
+ "expected_count": 443,
  "cards": [
   {
    "type": "bidir",
@@ -2267,6 +2267,21 @@
   },
   {
    "type": "basic",
+   "front": "A word's state gives you the vowel of its sign. What does its ending tell you?",
+   "back": "Only whether that vowel is visible or hidden",
+   "science": "Naḥw › 11 · Three questions for any word",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-questions",
+    "nahw-quiz"
+   ],
+   "tier": 1,
+   "session": "quiz-dec25",
+   "id": "nhw-615"
+  },
+  {
+   "type": "basic",
    "front": "What does Tasheel call the core of naḥw?",
    "back": "Al-muʿrab wa-l-mabnī: the words that change and the words that don't",
    "science": "Naḥw › 12 · Muʿrab and mabnī: states and signs",
@@ -2888,6 +2903,21 @@
   },
   {
    "type": "cloze",
+   "text": "The two types of visible pronoun (ḍamīr bāriz): {{c1::munfaṣil, standing alone}}, and {{c2::muttaṣil, attached to a word}}.",
+   "extra": "",
+   "science": "Naḥw › 16 · Mabnī isms: pronouns",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-damair",
+    "nahw-quiz"
+   ],
+   "tier": 1,
+   "session": "quiz-dec25",
+   "id": "nhw-616"
+  },
+  {
+   "type": "cloze",
    "text": "Where the subject pronoun is hidden: in the māḍī, {{c1::he and she}}; in the muḍāriʿ, {{c2::he, she, you (masculine singular), I and we}}; in the amr, {{c3::you (masculine singular)}}.",
    "extra": "",
    "science": "Naḥw › 16 · Mabnī isms: pronouns",
@@ -3264,6 +3294,21 @@
    "tier": 1,
    "session": "redo-dec25",
    "id": "nhw-448"
+  },
+  {
+   "type": "basic",
+   "front": "Why is <bdi>ذَانِكَ</bdi> written with a full alif, when <bdi>ذٰلِكَ</bdi> has only a dagger alif?",
+   "back": "Its alif is the dual's sign of rafʿ, and that is always written in full",
+   "science": "Naḥw › 18 · Mabnī isms: pointing isms",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-ishara",
+    "nahw-quiz"
+   ],
+   "tier": 1,
+   "session": "quiz-dec25",
+   "id": "nhw-617"
   },
   {
    "type": "basic",
@@ -5166,6 +5211,21 @@
    "id": "nhw-576"
   },
   {
+   "type": "basic",
+   "front": "How do you describe <bdi>الفَتَى</bdi> in <bdi>رَأَيْتُ الفَتَى</bdi>, “I saw the young man”?",
+   "back": "Manṣūb with a hidden fatḥah: an alif can't carry any vowel",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-quiz"
+   ],
+   "tier": 1,
+   "session": "quiz-dec25",
+   "id": "nhw-618"
+  },
+  {
    "type": "bidir",
    "term": "<bdi>الاِسْم المَنْقُوص</bdi> (al-ism al-manqūṣ), in Naḥw",
    "meaning": "an ism that ends in a yāʾ after a kasrah, such as <bdi>القَاضِي</bdi>",
@@ -5220,6 +5280,51 @@
    "tier": 1,
    "session": "redo-dec25",
    "id": "nhw-580"
+  },
+  {
+   "type": "basic",
+   "front": "How do you describe <bdi>القَاضِي</bdi> in <bdi>جَاءَ القَاضِي</bdi>, “the judge came”?",
+   "back": "Marfūʿ with a hidden ḍammah: it is too heavy on the yāʾ",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-quiz"
+   ],
+   "tier": 1,
+   "session": "quiz-dec25",
+   "id": "nhw-619"
+  },
+  {
+   "type": "basic",
+   "front": "How do you describe <bdi>القَاضِيَ</bdi> in <bdi>رَأَيْتُ القَاضِيَ</bdi>, “I saw the judge”?",
+   "back": "Manṣūb with a visible fatḥah: it is light enough for the yāʾ",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-quiz"
+   ],
+   "tier": 1,
+   "session": "quiz-dec25",
+   "id": "nhw-620"
+  },
+  {
+   "type": "basic",
+   "front": "How do you describe <bdi>قَاضٍ</bdi> in <bdi>مَرَرْتُ بِقَاضٍ</bdi>, “I passed by a judge”?",
+   "back": "Majrūr with a hidden kasrah, on the yāʾ that dropped. The kasrah you see belongs to the ḍād: it is there in <bdi>جَاءَ قَاضٍ</bdi> too",
+   "science": "Naḥw › 23 · How each muʿrab ism shows its state",
+   "tags": [
+    "nahw",
+    "nahw-ch2",
+    "nahw-endings",
+    "nahw-quiz"
+   ],
+   "tier": 1,
+   "session": "quiz-dec25",
+   "id": "nhw-621"
   },
   {
    "type": "cloze",

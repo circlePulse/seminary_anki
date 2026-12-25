@@ -37,7 +37,7 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **3,491 notes across 10 decks.**
+Current state: **3,498 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
@@ -46,7 +46,7 @@ Current state: **3,491 notes across 10 decks.**
 | arbaeen_ahadith | 520 | HDT-201 |
 | sarf2 | 399 | ARB-201 |
 | wrel | 360 | RELSTD-5B |
-| nahw2 | 436 | ARB-201 |
+| nahw2 | 443 | ARB-201 |
 | pyth | 296 | ICS-H32 |
 | hafs | 78 | QRN-HAFS |
 | arbaeen | 74 | HDT-201 |
@@ -182,6 +182,10 @@ once, and both times was objecting to files that had no reason to exist.
   chapter 2 cards were retired from the deck and the lock, and sent in a package that tags them `delete-me`. Chapter 1:
   six cards corrected, nhw-613–614 added. Table 2.11 is no longer missing (nhw-560). Script and record:
   `drafts/nahw_ch2_2026-12-25.py`, `drafts/draft_2026-12-25_nahw_ch2.md`.
+- **Seven cards came from the user's chapter 2 quiz on 2026-12-25** (nhw-615–621, tag `nahw-quiz`): bāriz splitting into
+  munfaṣil and muttaṣil, the full alif of dhānika, and naming the hidden or visible vowel on a maqṣūr and a manqūṣ. All 74
+  questions were checked against the notes and cards; the first was the only concept missing from both, and it and the
+  kasrah on qāḍin were added to Notion. Script: `drafts/nahw_quiz_2026-12-25.py`.
 - **`--dry-run` skips the card checks** (REVIEW, BIDI, REVERSED). Before calling a draft clean, build it for real into a
   scratch folder. Batches from 2026-12-02 to 12-15 were only dry-run; their flags were read on 2026-12-25, and two
   vague fronts fixed (riyad-113, riyad-156).
