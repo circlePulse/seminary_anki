@@ -3,7 +3,7 @@
  "topic": "sarf",
  "session": "redo-nov27",
  "source": "IOK Arabic — Ṣarf, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 449,
+ "expected_count": 451,
  "cards": [
   {
    "type": "basic",
@@ -5090,6 +5090,32 @@
    "id": "srf-385"
   },
   {
+   "type": "cloze",
+   "text": "<div>The māḍī majhūl of <bdi>بَاعَ</bdi>, “it was sold” and so on:</div><table dir=\"rtl\" style=\"color: inherit; font-size: .8em\"><tr><th style=\"padding: 4px 7px\"></th><th style=\"padding: 4px 7px\">singular</th><th style=\"padding: 4px 7px\">dual</th><th style=\"padding: 4px 7px\">plural</th></tr><tr><th style=\"padding: 4px 7px\">he, they</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>بِيعَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>بِيعَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>بِيعُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">she, they (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>بِيعَتْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>بِيعَتَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>بِعْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>بِعْتَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>بِعْتُمَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>بِعْتُمْ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>بِعْتِ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>بِعْتُمَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>بِعْتُنَّ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">I, we</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c5::<bdi>بِعْتُ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\" colspan=2>{{c5::<bdi>بِعْنَا</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27b",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-459"
+  },
+  {
+   "type": "basic",
+   "front": "From <bdi>هُنَّ</bdi> onward, how does the māḍī majhūl of <bdi>بَاعَ</bdi>, “he sold”, compare with its active?",
+   "back": "They look the same: <bdi>بِعْنَ</bdi> is “they (f) sold” or “they (f) were sold”",
+   "tier": 1,
+   "session": "redo-dec27b",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-460"
+  },
+  {
    "type": "basic",
    "front": "What does the weak letter become in the muḍāriʿ majhūl of an ajwaf?",
    "back": "An alif: <bdi>يُقَالُ</bdi>, <bdi>يُبَاعُ</bdi>",
@@ -5248,7 +5274,7 @@
   },
   {
    "type": "cloze",
-   "text": "<div>Ajwaf words that are two ṣiyagh at once:</div><ul style=\"padding-left: 1.3em\"><li><bdi>نَامُوا</bdi>: {{c1::“they slept”, or “sleep!” to a group}}</li><li><bdi>نَامَا</bdi>: {{c2::“they two slept”, or “sleep!” to two}}</li><li><bdi>قِسْنَ</bdi>: {{c3::“they (f) measured”, or “measure!” to women}}</li><li><bdi>قُلْنَ</bdi>: {{c4::“they (f) said”, or “say!” to women}}</li></ul>",
+   "text": "<div>Ajwaf words that are more than one ṣīghah:</div><ul style=\"padding-left: 1.3em\"><li><bdi>نَامُوا</bdi>: {{c1::“they slept”, or “sleep!” to a group}}</li><li><bdi>نَامَا</bdi>: {{c2::“they two slept”, or “sleep!” to two}}</li><li><bdi>قِسْنَ</bdi>: {{c3::“they (f) measured”, “they (f) were measured”, or “measure!” to women}}</li><li><bdi>قُلْنَ</bdi>: {{c4::“they (f) said”, or “say!” to women}}</li></ul>",
    "extra": "",
    "tier": 1,
    "session": "redo-dec27",
@@ -5314,7 +5340,7 @@
   },
   {
    "type": "cloze",
-   "text": "<div>The ajwaf, form by form:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">from</th><th style=\"padding: 6px 8px\">to</th><th style=\"padding: 6px 8px\">by</th></tr><tr><th style=\"padding: 6px 8px\">māḍī</th><td style=\"padding: 6px 8px\"><bdi>قَوَلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَالَ</bdi></td><td style=\"padding: 6px 8px\">{{c1::qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī, <bdi>هُنَّ</bdi> on</th><td style=\"padding: 6px 8px\"><bdi>قَوَلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c3::qalb, then ḥadhf, then the vowel fix}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī majhūl</th><td style=\"padding: 6px 8px\"><bdi>قُوِلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قِيلَ</bdi></td><td style=\"padding: 6px 8px\">{{c5::naql, then qalb into a yāʾ}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, naṣara or ḍaraba</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُولُ</bdi></td><td style=\"padding: 6px 8px\">{{c2::naql}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, samiʿa</th><td style=\"padding: 6px 8px\"><bdi>يَخْوَفُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَخَافُ</bdi></td><td style=\"padding: 6px 8px\">{{c7::naql, then qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, feminine plural</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ majhūl</th><td style=\"padding: 6px 8px\"><bdi>يُقْوَلُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يُقَالُ</bdi></td><td style=\"padding: 6px 8px\">{{c7::naql, then qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">amr</th><td style=\"padding: 6px 8px\"><bdi>اُقْوُلْ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قُلْ</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-fāʿil</th><td style=\"padding: 6px 8px\"><bdi>قَاوِل</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَائِل</bdi></td><td style=\"padding: 6px 8px\">{{c6::qalb, into a hamzah}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-mafʿūl</th><td style=\"padding: 6px 8px\"><bdi>مَقْوُول</bdi></td><td style=\"padding: 6px 8px\"><bdi>مَقُول</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr></table>",
+   "text": "<div>The ajwaf, form by form:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">from</th><th style=\"padding: 6px 8px\">to</th><th style=\"padding: 6px 8px\">by</th></tr><tr><th style=\"padding: 6px 8px\">māḍī</th><td style=\"padding: 6px 8px\"><bdi>قَوَلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَالَ</bdi></td><td style=\"padding: 6px 8px\">{{c1::qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī, <bdi>هُنَّ</bdi> on</th><td style=\"padding: 6px 8px\"><bdi>قَوَلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c3::qalb, then ḥadhf, then the vowel fix}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī majhūl</th><td style=\"padding: 6px 8px\"><bdi>قُوِلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قِيلَ</bdi></td><td style=\"padding: 6px 8px\">{{c5::naql, then qalb into a yāʾ}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī majhūl, <bdi>هُنَّ</bdi> on, of a yāʾī</th><td style=\"padding: 6px 8px\"><bdi>بُيِعْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>بِعْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, naṣara or ḍaraba</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُولُ</bdi></td><td style=\"padding: 6px 8px\">{{c2::naql}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, samiʿa</th><td style=\"padding: 6px 8px\"><bdi>يَخْوَفُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَخَافُ</bdi></td><td style=\"padding: 6px 8px\">{{c7::naql, then qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, feminine plural</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ majhūl</th><td style=\"padding: 6px 8px\"><bdi>يُقْوَلُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يُقَالُ</bdi></td><td style=\"padding: 6px 8px\">{{c7::naql, then qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">amr</th><td style=\"padding: 6px 8px\"><bdi>اُقْوُلْ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قُلْ</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-fāʿil</th><td style=\"padding: 6px 8px\"><bdi>قَاوِل</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَائِل</bdi></td><td style=\"padding: 6px 8px\">{{c6::qalb, into a hamzah}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-mafʿūl</th><td style=\"padding: 6px 8px\"><bdi>مَقْوُول</bdi></td><td style=\"padding: 6px 8px\"><bdi>مَقُول</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr></table>",
    "extra": "",
    "tier": 1,
    "session": "nov10",
