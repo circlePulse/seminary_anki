@@ -3,7 +3,7 @@
  "topic": "sarf",
  "session": "redo-nov27",
  "source": "IOK Arabic — Ṣarf, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 451,
+ "expected_count": 456,
  "cards": [
   {
    "type": "basic",
@@ -1627,6 +1627,20 @@
   },
   {
    "type": "basic",
+   "front": "A muḍāriʿ starts with a ḍammah. How do you tell whether it is maʿlūm or majhūl?",
+   "back": "By the vowel before the last root letter: a kasrah is maʿlūm, as in <bdi>يُعَلِّمُ</bdi>, and a fatḥah is majhūl, as in <bdi>يُعَلَّمُ</bdi>",
+   "tier": 1,
+   "session": "final-dec27",
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul",
+    "sarf-final"
+   ],
+   "id": "srf-461"
+  },
+  {
+   "type": "basic",
    "front": "Of the verb's tenses, which one is muʿrab?",
    "back": "The muḍāriʿ",
    "tier": 1,
@@ -2741,6 +2755,20 @@
     "sarf-mazid"
    ],
    "id": "srf-415"
+  },
+  {
+   "type": "basic",
+   "front": "Why do <bdi>مَدَّ</bdi>, “he stretched”, and <bdi>قُلْ</bdi>, “say”, still have three root letters?",
+   "back": "<bdi>مَدَّ</bdi> doubles its last one (<bdi>م د د</bdi>), and <bdi>قُلْ</bdi> has dropped its wāw (<bdi>ق و ل</bdi>)",
+   "tier": 1,
+   "session": "final-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid",
+    "sarf-final"
+   ],
+   "id": "srf-462"
   },
   {
    "type": "bidir",
@@ -5117,6 +5145,34 @@
   },
   {
    "type": "basic",
+   "front": "How do you recognise the māḍī majhūl of an ajwaf?",
+   "back": "It has a yāʾ where the active has an alif: <bdi>قِيلَ</bdi>, <bdi>أُجِيبَ</bdi>",
+   "tier": 1,
+   "session": "final-dec27",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf",
+    "sarf-final"
+   ],
+   "id": "srf-463"
+  },
+  {
+   "type": "basic",
+   "front": "The weak letter in <bdi>سِيقَ</bdi>, “he was driven”, looks like a yāʾ. How do you find the real root letter?",
+   "back": "From the muḍāriʿ: <bdi>يَسُوقُ</bdi> shows that it is a wāw",
+   "tier": 1,
+   "session": "final-dec27",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf",
+    "sarf-final"
+   ],
+   "id": "srf-464"
+  },
+  {
+   "type": "basic",
    "front": "What does the weak letter become in the muḍāriʿ majhūl of an ajwaf?",
    "back": "An alif: <bdi>يُقَالُ</bdi>, <bdi>يُبَاعُ</bdi>",
    "tier": 1,
@@ -5206,6 +5262,20 @@
     "sarf-overview"
    ],
    "id": "srf-442"
+  },
+  {
+   "type": "basic",
+   "front": "What shows the voice of <bdi>تُجِيبُ</bdi> and <bdi>تُجَابُ</bdi>?",
+   "back": "The weak letter: with a yāʾ it is maʿlūm, and with an alif it is majhūl",
+   "tier": 1,
+   "session": "final-dec27",
+   "science": "Ṣarf › 17.1 · The ajwaf in the mazīd families",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf-mazid",
+    "sarf-final"
+   ],
+   "id": "srf-465"
   },
   {
    "type": "basic",

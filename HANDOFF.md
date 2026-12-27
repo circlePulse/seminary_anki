@@ -37,14 +37,14 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **3,572 notes across 10 decks.**
+Current state: **3,577 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
 | vocab | 578 | VOCAB |
 | quduri | 551 | HDT-201 |
 | arbaeen_ahadith | 520 | HDT-201 |
-| sarf2 | 451 | ARB-201 |
+| sarf2 | 456 | ARB-201 |
 | wrel | 360 | RELSTD-5B |
 | nahw2 | 443 | ARB-201 |
 | pyth | 296 | ICS-H32 |
@@ -192,7 +192,9 @@ once, and both times was objecting to files that had no reason to exist.
   words, so the user can still test themselves with it. Eleven edits were made to the Ṣarf notes in Notion.
   The user's class says biʿna, not buʿna, in the māḍī majhūl of an ajwaf yāʾī from hunna on: the same as the active
   (srf-459–460, `drafts/sarf_bina_2026-12-27.py`). The same forms of a wāwī verb (qulna or qilna) are not settled, so
-  no card gives them. Script and record: `drafts/sarf_redo_2026-12-27.py`, `drafts/draft_2026-12-27_sarf.md`.
+  no card gives them. The user's own answers to the final then gave five more (srf-461–465, tag `sarf-final`): telling the
+  voice apart, the real root letter, and why there are always three. Their two main habits to fix: not starting from the
+  original form, and misreading the voice. Script and record: `drafts/sarf_redo_2026-12-27.py`, `drafts/draft_2026-12-27_sarf.md`.
 - **`--dry-run` skips the card checks** (REVIEW, BIDI, REVERSED). Before calling a draft clean, build it for real into a
   scratch folder. Batches from 2026-12-02 to 12-15 were only dry-run; their flags were read on 2026-12-25, and two
   vague fronts fixed (riyad-113, riyad-156).
