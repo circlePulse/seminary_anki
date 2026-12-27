@@ -37,14 +37,14 @@ Turning class notes into Anki decks. Two institutions — IOK Seminary (Arabic,
 location, and which domain packs to read. `registry/notion.md` maps the Notion pages
 themselves: page ids, how each page is laid out, and what is still uncarded.
 
-Current state: **3,520 notes across 10 decks.**
+Current state: **3,570 notes across 10 decks.**
 
 | deck | notes | course |
 |---|---|---|
 | vocab | 578 | VOCAB |
 | quduri | 551 | HDT-201 |
 | arbaeen_ahadith | 520 | HDT-201 |
-| sarf2 | 399 | ARB-201 |
+| sarf2 | 449 | ARB-201 |
 | wrel | 360 | RELSTD-5B |
 | nahw2 | 443 | ARB-201 |
 | pyth | 296 | ICS-H32 |
@@ -186,6 +186,12 @@ once, and both times was objecting to files that had no reason to exist.
   munfaṣil and muttaṣil, the full alif of dhānika, and naming the hidden or visible vowel on a maqṣūr and a manqūṣ. All 74
   questions were checked against the notes and cards; the first was the only concept missing from both, and it and the
   kasrah on qāḍin were added to Notion. Script: `drafts/nahw_quiz_2026-12-25.py`.
+- **Ṣarf was matched to the user's restructured notes and two tests on 2026-12-27** (the Fall 2026 final and the oral test):
+  srf-400–458 added, eight cards corrected or extended in place, nine retired (sent in a `delete-me` package). Sections
+  whose notes didn't change kept their cards. The practice words (srf-449–458) follow the final's format but avoid its own
+  words, so the user can still test themselves with it. Eleven edits were made to the Ṣarf notes in Notion.
+  **Open:** the māḍī majhūl of an ajwaf from hunna on (biʿna or buʿna) waits for the user's class; the oral test asks for
+  the whole table of bīʿa. Script and record: `drafts/sarf_redo_2026-12-27.py`, `drafts/draft_2026-12-27_sarf.md`.
 - **`--dry-run` skips the card checks** (REVIEW, BIDI, REVERSED). Before calling a draft clean, build it for real into a
   scratch folder. Batches from 2026-12-02 to 12-15 were only dry-run; their flags were read on 2026-12-25, and two
   vague fronts fixed (riyad-113, riyad-156).

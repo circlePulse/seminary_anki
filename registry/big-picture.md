@@ -31,8 +31,19 @@ since `drafts/bigpicture_2026-11-27.py`). A new course gets its first set with i
 | srf-295 | take-apart | The phrase لَا تُكْرِمُوا (don't honour) | Stable |
 | srf-318 | map (table) | The families of verbs: three or four root letters, with or without added letters | Any further abwāb taught, such as IX or more rubāʿī mazīd abwāb |
 | srf-331 | map (tree) | Verbs by their root letters: ṣaḥīḥ, mahmūz, muḍāʿaf and the five kinds of muʿtall, with wāwī and yāʾī examples for the mithāl and the ajwaf (added 2026-11-27) | Wāwī and yāʾī examples for the nāqiṣ and lafīf as they are taught |
-| srf-396 | map (table) | The ajwaf, form by form on قَالَ: which change (qalb, naql, ḥadhf) makes each form | Rows for the muḍāriʿ majhūl, the amr and the majzūm when class covers them |
+| srf-396 | map (table) | The ajwaf, form by form on قَالَ and خَافَ: which changes make each form (extended 2026-12-27) | A row for the māḍī majhūl from hunna on, once the user's class settles it |
 | srf-397 | link | The ajwaf's ḥadhf has the same cause as nūn al-tawkīd's: iltiqāʾ al-sākinayn | Stable |
+| srf-400 | map (list) | The five steps for taking any verb apart | Stable |
+| srf-401 | map (table) | The five things that name a ṣīghah | Stable |
+| srf-403 | map (list) | Spellings that are more than one ṣīghah in every verb | Stable |
+| srf-425 | map (table) | What each mazīd bāb adds to the root, 2 to 10 | Stable |
+| srf-426 | map (table) | What can happen to the wāw of a mithāl wāwī, and where | Stable |
+| srf-432 | map (list) | The tools that change an ajwaf, in order | The nāqiṣ, if it uses the same tools |
+| srf-434 | map (list) | Where the weak letter of an ajwaf drops | Stable |
+| srf-435 | map (table) | The new vowel on the first letter of the ajwaf's māḍī, by bāb | Stable |
+| srf-442 | map (table) | The ajwaf in families 4, 7, 8 and 10 | Stable |
+| srf-448 | map (list) | Ajwaf words that are two ṣiyagh at once | More look-alikes, including the majhūl once settled |
+| srf-449–458 | take-apart | Ten ajwaf words in the final's format | Words from the next irregular types as they are taught |
 
 ## Tasheel al-Naḥw (`nahw2`)
 

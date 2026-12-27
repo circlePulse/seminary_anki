@@ -3,7 +3,7 @@
  "topic": "sarf",
  "session": "redo-nov27",
  "source": "IOK Arabic — Ṣarf, class notes to 2026-11-27 (rebuilt deck)",
- "expected_count": 399,
+ "expected_count": 449,
  "cards": [
   {
    "type": "basic",
@@ -29,6 +29,47 @@
     "sarf-overview"
    ],
    "id": "srf-002"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Taking apart any verb, step by step:</div><ol><li>{{c1::find its root and its bāb}}</li><li>{{c2::name its ṣīghah}}</li><li>{{c3::put the root on the wazn, to get the original form}}</li><li>{{c4::explain the changes from the original form to the word you see}}</li><li>{{c5::ask what else it could be}}</li></ol>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-method",
+    "sarf-overview"
+   ],
+   "id": "srf-400"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The five things that name a ṣīghah:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">say its</th><th style=\"padding: 6px 8px\">choices</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::table}}</th><td style=\"padding: 6px 8px\">māḍī, muḍāriʿ, amr or nahy</td></tr><tr><th style=\"padding: 6px 8px\">{{c2::voice}}</th><td style=\"padding: 6px 8px\">maʿlūm or majhūl</td></tr><tr><th style=\"padding: 6px 8px\">{{c3::person}}</th><td style=\"padding: 6px 8px\">ghāʾib, mukhāṭab or mutakallim</td></tr><tr><th style=\"padding: 6px 8px\">{{c4::gender}}</th><td style=\"padding: 6px 8px\">mudhakkar or muʾannath</td></tr><tr><th style=\"padding: 6px 8px\">{{c5::number}}</th><td style=\"padding: 6px 8px\">wāḥid, tathniyah or jamʿ</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-method",
+    "sarf-overview"
+   ],
+   "id": "srf-401"
+  },
+  {
+   "type": "basic",
+   "front": "What do you take off a verb to find its root?",
+   "back": "Its prefixes, its suffixes and its added letters",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 0 · How to take apart any verb",
+   "tags": [
+    "sarf",
+    "sarf-method"
+   ],
+   "id": "srf-402"
   },
   {
    "type": "cloze",
@@ -296,7 +337,7 @@
   },
   {
    "type": "basic",
-   "front": "In which two <bdi>صِيَغ</bdi> is the pronoun <bdi>مُسْتَتِر</bdi>?",
+   "front": "In the māḍī, which two <bdi>صِيَغ</bdi> have a pronoun that is <bdi>مُسْتَتِر</bdi>?",
    "back": "<bdi>هُوَ</bdi> and <bdi>هِيَ</bdi>",
    "tier": 1,
    "science": "Ṣarf › 2 · The verb's parts: fiʿl and ḍamīr",
@@ -1125,7 +1166,7 @@
   },
   {
    "type": "basic",
-   "front": "Which five muḍāriʿ forms carry no pronoun suffix?",
+   "front": "Which five muḍāriʿ forms carry no pronoun suffix, so that their pronoun is <bdi>مُسْتَتِر</bdi>?",
    "back": "<div class=\"arabic\">هُوَ، هِيَ، أَنْتَ، أَنَا، نَحْنُ</div>",
    "tier": 1,
    "science": "Ṣarf › 4 · The muḍāriʿ",
@@ -1182,6 +1223,20 @@
     "sarf-mudari"
    ],
    "id": "srf-098"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>One spelling, more than one ṣīghah:</div><ul style=\"padding-left: 1.3em\"><li><bdi>تَفْعَلُ</bdi>: {{c1::she, or you (m/s)}}</li><li><bdi>تَفْعَلَانِ</bdi>: {{c2::they two (f), you two (m), or you two (f)}}</li><li><bdi>فَعَلْتُمَا</bdi>: {{c3::you two (m), or you two (f)}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-mudari",
+    "sarf-overview"
+   ],
+   "id": "srf-403"
   },
   {
    "type": "bidir",
@@ -1245,7 +1300,7 @@
   },
   {
    "type": "cloze",
-   "text": "The six <bdi>أَبْوَاب</bdi> of <bdi>ثُلَاثِي مُجَرَّد</bdi>, in order of commonality: (1) {{c1::<bdi>نَصَرَ يَنْصُرُ</bdi>}} (2) {{c2::<bdi>ضَرَبَ يَضْرِبُ</bdi>}} (3) {{c3::<bdi>فَتَحَ يَفْتَحُ</bdi>}} (4) {{c4::<bdi>سَمِعَ يَسْمَعُ</bdi>}} (5) {{c5::<bdi>كَرُمَ يَكْرُمُ</bdi>}} (6) {{c6::<bdi>حَسِبَ يَحْسِبُ</bdi>}}",
+   "text": "The six <bdi>أَبْوَاب</bdi> of <bdi>ثُلَاثِي مُجَرَّد</bdi>, in order of commonality: (1a) {{c1::<bdi>نَصَرَ يَنْصُرُ</bdi>}} (1b) {{c2::<bdi>ضَرَبَ يَضْرِبُ</bdi>}} (1c) {{c3::<bdi>فَتَحَ يَفْتَحُ</bdi>}} (1d) {{c4::<bdi>سَمِعَ يَسْمَعُ</bdi>}} (1e) {{c5::<bdi>كَرُمَ يَكْرُمُ</bdi>}} (1f) {{c6::<bdi>حَسِبَ يَحْسِبُ</bdi>}}",
    "extra": "",
    "tier": 1,
    "science": "Ṣarf › 5 · The six abwāb of family one",
@@ -1290,6 +1345,19 @@
     "sarf-abwab"
    ],
    "id": "srf-107"
+  },
+  {
+   "type": "basic",
+   "front": "What does a verb of bāb <bdi>فَتَحَ يَفْتَحُ</bdi> need among its root letters?",
+   "back": "A throat letter, as the second or third: <bdi>ذَهَبَ</bdi>, <bdi>فَتَحَ</bdi>",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 5 · The six abwāb of family one",
+   "tags": [
+    "sarf",
+    "sarf-abwab"
+   ],
+   "id": "srf-404"
   },
   {
    "type": "basic",
@@ -1532,6 +1600,32 @@
    "id": "srf-127"
   },
   {
+   "type": "cloze",
+   "text": "<div>The muḍāriʿ majhūl of <bdi>فَتَحَ</bdi>, “he is opened” and so on:</div><table dir=\"rtl\" style=\"color: inherit; font-size: .8em\"><tr><th style=\"padding: 4px 7px\"></th><th style=\"padding: 4px 7px\">singular</th><th style=\"padding: 4px 7px\">dual</th><th style=\"padding: 4px 7px\">plural</th></tr><tr><th style=\"padding: 4px 7px\">he, they</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>يُفْتَحُ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>يُفْتَحَانِ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>يُفْتَحُونَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">she, they (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>تُفْتَحُ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>تُفْتَحَانِ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>يُفْتَحْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>تُفْتَحُ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>تُفْتَحَانِ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>تُفْتَحُونَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>تُفْتَحِينَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>تُفْتَحَانِ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>تُفْتَحْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">I, we</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c5::<bdi>أُفْتَحُ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\" colspan=2>{{c5::<bdi>نُفْتَحُ</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-405"
+  },
+  {
+   "type": "basic",
+   "front": "The majhūl of <bdi>شَاهَدَ</bdi>, “he watched”, is <bdi>شُوهِدَ</bdi>. Where does its wāw come from?",
+   "back": "The alif: it can't follow a ḍammah, so it becomes a wāw",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 6 · Active and passive",
+   "tags": [
+    "sarf",
+    "sarf-majhul"
+   ],
+   "id": "srf-406"
+  },
+  {
    "type": "basic",
    "front": "Of the verb's tenses, which one is muʿrab?",
    "back": "The muḍāriʿ",
@@ -1738,7 +1832,7 @@
   },
   {
    "type": "cloze",
-   "text": "Negating the <bdi>مُضَارِع</bdi> — time: {{c1::<bdi>لَمْ</bdi>}} gives a past meaning, {{c2::<bdi>لَا</bdi>}} a future meaning, and {{c3::<bdi>لَنْ</bdi>}} an emphatic future negation",
+   "text": "Negating the <bdi>مُضَارِع</bdi> — time: {{c1::<bdi>لَمْ</bdi>}} gives a past meaning, {{c2::<bdi>لَا</bdi>}} a present or future meaning, and {{c3::<bdi>لَنْ</bdi>}} an emphatic future negation",
    "extra": "",
    "tier": 1,
    "science": "Ṣarf › 8 · Negation",
@@ -1822,6 +1916,19 @@
   },
   {
    "type": "basic",
+   "front": "When does an <bdi>أَمْر</bdi> need a <bdi>هَمْزَة الوَصْل</bdi> at all?",
+   "back": "When dropping the prefix leaves a sākin letter at the start, as in <bdi>اِفْتَحْ</bdi>. If not, it needs none, as in <bdi>عَلِّمْ</bdi> and <bdi>صِلْ</bdi>",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-407"
+  },
+  {
+   "type": "basic",
    "front": "How is a command given to a third person: “let him …”?",
    "back": "With lām al-amr before the muḍāriʿ: <bdi>لِيَنْصُرْ</bdi>, “let him help”",
    "tier": 1,
@@ -1881,6 +1988,19 @@
    "id": "srf-156"
   },
   {
+   "type": "cloze",
+   "text": "<div>The amr and nahy of <bdi>فَتَحَ</bdi>:</div><table dir=\"rtl\" style=\"color: inherit; font-size: .8em\"><tr><th style=\"padding: 4px 7px\"></th><th style=\"padding: 4px 7px\">singular</th><th style=\"padding: 4px 7px\">dual</th><th style=\"padding: 4px 7px\">plural</th></tr><tr><th style=\"padding: 4px 7px\">amr (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>اِفْتَحْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>اِفْتَحَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>اِفْتَحُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">amr (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>اِفْتَحِي</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>اِفْتَحَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>اِفْتَحْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">nahy (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَا تَفْتَحْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَا تَفْتَحَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَا تَفْتَحُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">nahy (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَا تَفْتَحِي</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَا تَفْتَحَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَا تَفْتَحْنَ</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 9 · Command and prohibition",
+   "tags": [
+    "sarf",
+    "sarf-amr"
+   ],
+   "id": "srf-408"
+  },
+  {
    "type": "basic",
    "front": "What do you call a <bdi>لَا</bdi> that makes the muḍāriʿ majzūm, as a prohibition?",
    "back": "<div class=\"arabic\">لَا النَّاهِيَة</div>",
@@ -1918,7 +2038,7 @@
   },
   {
    "type": "cloze",
-   "text": "<div>What each particle does to the muḍāriʿ:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">meaning</th><th style=\"padding: 6px 8px\">the muḍāriʿ becomes</th></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَمْ</bdi></th><td style=\"padding: 6px 8px\">“did not”</td><td style=\"padding: 6px 8px\">{{c1::majzūm}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَنْ</bdi></th><td style=\"padding: 6px 8px\">“will never”</td><td style=\"padding: 6px 8px\">{{c2::manṣūb}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَا النَّافِيَة</bdi></th><td style=\"padding: 6px 8px\">“will not”</td><td style=\"padding: 6px 8px\">{{c3::unchanged: marfūʿ}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَا النَّاهِيَة</bdi></th><td style=\"padding: 6px 8px\">“don't!”</td><td style=\"padding: 6px 8px\">{{c1::majzūm}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَام الأَمْر</bdi></th><td style=\"padding: 6px 8px\">“let him …”</td><td style=\"padding: 6px 8px\">{{c1::majzūm}}</td></tr></table>",
+   "text": "<div>What each particle does to the muḍāriʿ:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">meaning</th><th style=\"padding: 6px 8px\">the muḍāriʿ becomes</th></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَمْ</bdi></th><td style=\"padding: 6px 8px\">“did not”</td><td style=\"padding: 6px 8px\">{{c1::majzūm}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَنْ</bdi></th><td style=\"padding: 6px 8px\">“will never”</td><td style=\"padding: 6px 8px\">{{c2::manṣūb}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَا النَّافِيَة</bdi></th><td style=\"padding: 6px 8px\">“does not”, “will not”</td><td style=\"padding: 6px 8px\">{{c3::unchanged: marfūʿ}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَا النَّاهِيَة</bdi></th><td style=\"padding: 6px 8px\">“don't!”</td><td style=\"padding: 6px 8px\">{{c1::majzūm}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>لَام الأَمْر</bdi></th><td style=\"padding: 6px 8px\">“let him …”</td><td style=\"padding: 6px 8px\">{{c1::majzūm}}</td></tr></table>",
    "extra": "",
    "tier": 1,
    "science": "Ṣarf › Big picture",
@@ -2026,6 +2146,19 @@
     "sarf-mushtaqq"
    ],
    "id": "srf-168"
+  },
+  {
+   "type": "cloze",
+   "text": "In family one, the ism al-fāʿil is on the pattern {{c1::<bdi>فَاعِلٌ</bdi>}}, and the ism al-mafʿūl is on {{c2::<bdi>مَفْعُولٌ</bdi>}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 10 · Derived nouns",
+   "tags": [
+    "sarf",
+    "sarf-mushtaqq"
+   ],
+   "id": "srf-409"
   },
   {
    "type": "basic",
@@ -2413,6 +2546,19 @@
   },
   {
    "type": "basic",
+   "front": "Why can't the light nūn of emphasis go on the duals and the feminine plurals?",
+   "back": "It is sākin, and it would come right after a sākin alif",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-410"
+  },
+  {
+   "type": "basic",
    "front": "What problem does <bdi>نُون التَّوْكِيد</bdi> cause in pronunciation?",
    "back": "<bdi>اِلْتِقَاء السَّاكِنَيْن</bdi> — two sukūns meeting",
    "tier": 1,
@@ -2497,7 +2643,7 @@
   },
   {
    "type": "cloze",
-   "text": "<div class=\"arabic\">يَفْتَحُ ← {{c1::يَفْتَحَنَّ}}<br>يَفْتَحَانِ ← {{c2::يَفْتَحَانِّ}}<br>يَفْتَحُونَ ← {{c3::يَفْتَحُنَّ}}<br>تَفْتَحِينَ ← {{c4::تَفْتَحِنَّ}}<br>يَفْتَحْنَ ← {{c5::يَفْتَحْنَانِّ}}</div>",
+   "text": "<div>With the heavy nūn of emphasis:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">before</th><th style=\"padding: 6px 8px\">after</th><th style=\"padding: 6px 8px\">what changed</th></tr><tr><th style=\"padding: 6px 8px\"><bdi>يَفْتَحُ</bdi></th><td style=\"padding: 6px 8px\">{{c1::<bdi>يَفْتَحَنَّ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c6::the last root letter's ḍammah becomes a fatḥah}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>يَفْتَحَانِ</bdi></th><td style=\"padding: 6px 8px\">{{c2::<bdi>يَفْتَحَانِّ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c7::the nūn of iʿrāb drops, but the alif stays}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>يَفْتَحُونَ</bdi></th><td style=\"padding: 6px 8px\">{{c3::<bdi>يَفْتَحُنَّ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c8::the nūn of iʿrāb and the wāw drop; the ḍammah stays}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>تَفْتَحِينَ</bdi></th><td style=\"padding: 6px 8px\">{{c4::<bdi>تَفْتَحِنَّ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c9::the nūn of iʿrāb and the yāʾ drop; the kasrah stays}}</td></tr><tr><th style=\"padding: 6px 8px\"><bdi>يَفْتَحْنَ</bdi></th><td style=\"padding: 6px 8px\">{{c5::<bdi>يَفْتَحْنَانِّ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c10::its nūn stays, and an alif comes between the two nūns}}</td></tr></table>",
    "extra": "",
    "tier": 1,
    "science": "Ṣarf › 11 · Nūn al-tawkīd",
@@ -2506,6 +2652,58 @@
     "sarf-tawkid"
    ],
    "id": "srf-208"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The vowel before the heavy nūn of emphasis tells you the form:</div><ul style=\"padding-left: 1.3em\"><li>a fatḥah: {{c1::one with no suffix, such as “he”}}</li><li>a ḍammah: {{c2::the masculine plural}}</li><li>a kasrah: {{c3::“you”, feminine singular}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-411"
+  },
+  {
+   "type": "basic",
+   "front": "Make <bdi>تَكْتُبُ</bdi> emphatic with the heavy nūn, and translate it.",
+   "back": "<bdi>لَتَكْتُبَنَّ</bdi>: “she will certainly write”, or “you (m/s) will certainly write”",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-412"
+  },
+  {
+   "type": "basic",
+   "front": "Make <bdi>يَكْتُبْنَ</bdi> emphatic with the heavy nūn, and translate it.",
+   "back": "<bdi>لَيَكْتُبْنَانِّ</bdi>: “they (f/p) will certainly write”",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-413"
+  },
+  {
+   "type": "basic",
+   "front": "Make <bdi>تَكْتُبِينَ</bdi> emphatic with the heavy nūn, and translate it.",
+   "back": "<bdi>لَتَكْتُبِنَّ</bdi>: “you (f/s) will certainly write”",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 11 · Nūn al-tawkīd",
+   "tags": [
+    "sarf",
+    "sarf-tawkid"
+   ],
+   "id": "srf-414"
   },
   {
    "type": "bidir",
@@ -2530,6 +2728,19 @@
     "sarf-mazid"
    ],
    "id": "srf-210"
+  },
+  {
+   "type": "basic",
+   "front": "How many root letters can an Arabic verb have?",
+   "back": "Three, which is most verbs, or four, which is rare",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-415"
   },
   {
    "type": "bidir",
@@ -2568,16 +2779,135 @@
    "id": "srf-213"
   },
   {
-   "type": "cloze",
-   "text": "The mazīd abwāb taught, by number: II {{c1::<bdi>بَاب التَّفْعِيل</bdi>}}, III {{c2::<bdi>بَاب المُفَاعَلَة</bdi>}}, IV {{c3::<bdi>بَاب الإِفْعَال</bdi>}}, V {{c4::<bdi>بَاب التَّفَعُّل</bdi>}}, VI {{c5::<bdi>بَاب التَّفَاعُل</bdi>}}, VII {{c6::<bdi>بَاب الاِنْفِعَال</bdi>}}, VIII {{c7::<bdi>بَاب الاِفْتِعَال</bdi>}} and X {{c8::<bdi>بَاب الاِسْتِفْعَال</bdi>}}.",
-   "extra": "",
+   "type": "bidir",
+   "term": "بَاب التَّفْعِيل",
+   "meaning": "bāb number 2",
    "tier": 1,
+   "session": "redo-dec27",
    "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
    "tags": [
     "sarf",
     "sarf-mazid"
    ],
-   "id": "srf-214"
+   "id": "srf-416"
+  },
+  {
+   "type": "bidir",
+   "term": "بَاب المُفَاعَلَة",
+   "meaning": "bāb number 3",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-417"
+  },
+  {
+   "type": "bidir",
+   "term": "بَاب الإِفْعَال",
+   "meaning": "bāb number 4",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-418"
+  },
+  {
+   "type": "bidir",
+   "term": "بَاب التَّفَعُّل",
+   "meaning": "bāb number 5",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-419"
+  },
+  {
+   "type": "bidir",
+   "term": "بَاب التَّفَاعُل",
+   "meaning": "bāb number 6",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-420"
+  },
+  {
+   "type": "bidir",
+   "term": "بَاب الاِنْفِعَال",
+   "meaning": "bāb number 7",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-421"
+  },
+  {
+   "type": "bidir",
+   "term": "بَاب الاِفْتِعَال",
+   "meaning": "bāb number 8",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-422"
+  },
+  {
+   "type": "bidir",
+   "term": "بَاب الاِفْعِلَال",
+   "meaning": "bāb number 9",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-423"
+  },
+  {
+   "type": "bidir",
+   "term": "بَاب الاِسْتِفْعَال",
+   "meaning": "bāb number 10",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 12.0 · Mazīd fīh: the overview",
+   "tags": [
+    "sarf",
+    "sarf-mazid"
+   ],
+   "id": "srf-424"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>What each mazīd bāb adds to the root:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">“he” forms</th><th style=\"padding: 6px 8px\">added</th></tr><tr><th style=\"padding: 6px 8px\">2</th><td style=\"padding: 6px 8px\"><bdi>عَلَّمَ</bdi><br><bdi>يُعَلِّمُ</bdi></td><td style=\"padding: 6px 8px\">{{c1::a shaddah on the ʿayn}}</td></tr><tr><th style=\"padding: 6px 8px\">3</th><td style=\"padding: 6px 8px\"><bdi>شَاهَدَ</bdi><br><bdi>يُشَاهِدُ</bdi></td><td style=\"padding: 6px 8px\">{{c2::an alif after the fāʾ}}</td></tr><tr><th style=\"padding: 6px 8px\">4</th><td style=\"padding: 6px 8px\"><bdi>أَكْرَمَ</bdi><br><bdi>يُكْرِمُ</bdi></td><td style=\"padding: 6px 8px\">{{c3::a hamzah at the start}}</td></tr><tr><th style=\"padding: 6px 8px\">5</th><td style=\"padding: 6px 8px\"><bdi>تَعَلَّمَ</bdi><br><bdi>يَتَعَلَّمُ</bdi></td><td style=\"padding: 6px 8px\">{{c4::a tāʾ, and a shaddah on the ʿayn}}</td></tr><tr><th style=\"padding: 6px 8px\">6</th><td style=\"padding: 6px 8px\"><bdi>تَبَادَلَ</bdi><br><bdi>يَتَبَادَلُ</bdi></td><td style=\"padding: 6px 8px\">{{c5::a tāʾ, and an alif after the fāʾ}}</td></tr><tr><th style=\"padding: 6px 8px\">7</th><td style=\"padding: 6px 8px\"><bdi>اِنْكَسَرَ</bdi><br><bdi>يَنْكَسِرُ</bdi></td><td style=\"padding: 6px 8px\">{{c6::hamzat al-waṣl and a nūn}}</td></tr><tr><th style=\"padding: 6px 8px\">8</th><td style=\"padding: 6px 8px\"><bdi>اِكْتَسَبَ</bdi><br><bdi>يَكْتَسِبُ</bdi></td><td style=\"padding: 6px 8px\">{{c7::hamzat al-waṣl, and a tāʾ after the fāʾ}}</td></tr><tr><th style=\"padding: 6px 8px\">9</th><td style=\"padding: 6px 8px\"><bdi>اِحْمَرَّ</bdi><br><bdi>يَحْمَرُّ</bdi></td><td style=\"padding: 6px 8px\">{{c8::hamzat al-waṣl, and a doubled lām}}</td></tr><tr><th style=\"padding: 6px 8px\">10</th><td style=\"padding: 6px 8px\"><bdi>اِسْتَخْدَمَ</bdi><br><bdi>يَسْتَخْدِمُ</bdi></td><td style=\"padding: 6px 8px\">{{c9::hamzat al-waṣl, a sīn and a tāʾ}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-mazid",
+    "sarf-overview"
+   ],
+   "id": "srf-425"
   },
   {
    "type": "basic",
@@ -4313,18 +4643,6 @@
    "id": "srf-358"
   },
   {
-   "type": "cloze",
-   "text": "Three things can happen to the wāw of a mithāl wāwī: {{c1::ḥadhf}}, {{c2::qalb}} and {{c3::idghām}}.",
-   "extra": "",
-   "tier": 1,
-   "science": "Ṣarf › 16 · The mithāl wāwī",
-   "tags": [
-    "sarf",
-    "sarf-mithal"
-   ],
-   "id": "srf-359"
-  },
-  {
    "type": "bidir",
    "term": "<bdi>قَلْب</bdi> (qalb)",
    "meaning": "changing one letter into another",
@@ -4347,6 +4665,20 @@
     "sarf-mithal"
    ],
    "id": "srf-361"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>What can happen to the wāw of a mithāl wāwī:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">change</th><th style=\"padding: 6px 8px\">where</th><th style=\"padding: 6px 8px\">example</th></tr><tr><th style=\"padding: 6px 8px\">{{c1::ḥadhf}}</th><td style=\"padding: 6px 8px\">{{c2::the active muḍāriʿ, when the ʿayn has a kasrah}}</td><td style=\"padding: 6px 8px\"><bdi>يَعِدُ</bdi>, from <bdi>يَوْعِدُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c1::ḥadhf}}</th><td style=\"padding: 6px 8px\">{{c3::the active muḍāriʿ of bāb fataḥa or samiʿa, with a throat letter as the ʿayn or lām}}</td><td style=\"padding: 6px 8px\"><bdi>يَضَعُ</bdi>, from <bdi>يَوْضَعُ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c1::ḥadhf}}</th><td style=\"padding: 6px 8px\">{{c4::some maṣdars, where a tāʾ marbūṭah replaces it}}</td><td style=\"padding: 6px 8px\"><bdi>صِلَةٌ</bdi>, from <bdi>وَصْلٌ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c5::qalb, into a yāʾ}}</th><td style=\"padding: 6px 8px\">where it is sākin after a kasrah</td><td style=\"padding: 6px 8px\"><bdi>اِيجَلْ</bdi>, from <bdi>اِوْجَلْ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">{{c6::idghām, into the tāʾ}}</th><td style=\"padding: 6px 8px\">in bāb al-iftiʿāl</td><td style=\"padding: 6px 8px\"><bdi>اِتَّسَعَ</bdi>, from <bdi>اِوْتَسَعَ</bdi></td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-mithal",
+    "sarf-overview"
+   ],
+   "id": "srf-426"
   },
   {
    "type": "basic",
@@ -4383,6 +4715,71 @@
     "sarf-mithal"
    ],
    "id": "srf-364"
+  },
+  {
+   "type": "basic",
+   "front": "The wāw of <bdi>وَعَدَ</bdi>, “he promised”, drops in <bdi>يَعِدُ</bdi>. Why does the majhūl, <bdi>يُوعَدُ</bdi>, keep it?",
+   "back": "Its ʿayn has a fatḥah there, not a kasrah",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-427"
+  },
+  {
+   "type": "basic",
+   "front": "Which forms of a mithāl wāwī lose their wāw, and which table keeps it?",
+   "back": "The active muḍāriʿ and what is built from it, the amr and the nahy, lose it. The māḍī keeps it",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-428"
+  },
+  {
+   "type": "basic",
+   "front": "Why is the amr of <bdi>وَصَلَ</bdi>, “he arrived”, just <bdi>صِلْ</bdi>?",
+   "back": "The amr is built from the muḍāriʿ, <bdi>يَصِلُ</bdi>, where the wāw has already dropped",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-429"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The muḍāriʿ of <bdi>وَصَلَ</bdi>, “he arrived”, after <bdi>لَنْ</bdi>:</div><table dir=\"rtl\" style=\"color: inherit; font-size: .8em\"><tr><th style=\"padding: 4px 7px\"></th><th style=\"padding: 4px 7px\">singular</th><th style=\"padding: 4px 7px\">dual</th><th style=\"padding: 4px 7px\">plural</th></tr><tr><th style=\"padding: 4px 7px\">he, they</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>لَنْ يَصِلَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>لَنْ يَصِلَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>لَنْ يَصِلُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">she, they (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>لَنْ تَصِلَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>لَنْ تَصِلَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>لَنْ يَصِلْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَنْ تَصِلَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَنْ تَصِلَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَنْ تَصِلُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَنْ تَصِلِي</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَنْ تَصِلَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَنْ تَصِلْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">I, we</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c5::<bdi>لَنْ أَصِلَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\" colspan=2>{{c5::<bdi>لَنْ نَصِلَ</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-430"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The amr and nahy of <bdi>وَهَبَ يَهَبُ</bdi>, “to grant”:</div><table dir=\"rtl\" style=\"color: inherit; font-size: .8em\"><tr><th style=\"padding: 4px 7px\"></th><th style=\"padding: 4px 7px\">singular</th><th style=\"padding: 4px 7px\">dual</th><th style=\"padding: 4px 7px\">plural</th></tr><tr><th style=\"padding: 4px 7px\">amr (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>هَبْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>هَبَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>هَبُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">amr (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>هَبِي</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>هَبَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>هَبْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">nahy (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَا تَهَبْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَا تَهَبَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَا تَهَبُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">nahy (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَا تَهَبِي</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَا تَهَبَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَا تَهَبْنَ</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 16 · The mithāl wāwī",
+   "tags": [
+    "sarf",
+    "sarf-mithal"
+   ],
+   "id": "srf-431"
   },
   {
    "type": "bidir",
@@ -4534,19 +4931,6 @@
    "id": "srf-376"
   },
   {
-   "type": "cloze",
-   "text": "The three changes to the weak letter of an ajwaf: {{c1::<bdi>قَلْب</bdi>}}, {{c2::<bdi>نَقْل</bdi>}} and {{c3::<bdi>حَذْف</bdi>}}.",
-   "extra": "",
-   "tier": 1,
-   "session": "nov10",
-   "science": "Ṣarf › 17 · The ajwaf",
-   "tags": [
-    "sarf",
-    "sarf-ajwaf"
-   ],
-   "id": "srf-377"
-  },
-  {
    "type": "bidir",
    "term": "<bdi>إِبْدَال</bdi> (ibdāl)",
    "meaning": "another name for qalb: changing one letter into another",
@@ -4586,6 +4970,47 @@
    "id": "srf-380"
   },
   {
+   "type": "cloze",
+   "text": "<div>The tools that change an ajwaf, in the order you use them:</div><ol><li>{{c1::naql}}: the weak letter gives its vowel to the letter before it; <bdi>يَقُولُ</bdi>, from <bdi>يَقْوُلُ</bdi></li><li>{{c2::qalb}}: the weak letter turns into the one that matches the vowel before it; <bdi>قَالَ</bdi>, from <bdi>قَوَلَ</bdi></li><li>{{c3::ḥadhf}}: two sākin letters meet, so the weak one drops; <bdi>لَمْ يَقُلْ</bdi>, from <bdi>يَقُولْ</bdi></li><li>{{c4::the vowel fix}}: after a drop in the māḍī, the first letter shows what is missing; <bdi>قُلْتُ</bdi>, from <bdi>قَلْتُ</bdi></li></ol>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf",
+    "sarf-overview"
+   ],
+   "id": "srf-432"
+  },
+  {
+   "type": "basic",
+   "front": "What makes the weak letter of an ajwaf drop?",
+   "back": "A sukūn on the last root letter, which makes two sākin letters meet",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-433"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Where the weak letter of an ajwaf drops:</div><ul style=\"padding-left: 1.3em\"><li>{{c1::the māḍī, from <bdi>هُنَّ</bdi> onward}}: <bdi>زُرْنَ</bdi></li><li>{{c2::the two feminine plurals of the muḍāriʿ}}: <bdi>يَزُرْنَ</bdi></li><li>{{c3::the no-suffix forms of the majzūm}}: <bdi>لَمْ يَزُرْ</bdi></li><li>{{c4::the amr of <bdi>أَنْتَ</bdi> and <bdi>أَنْتُنَّ</bdi>}}: <bdi>زُرْ</bdi></li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf",
+    "sarf-overview"
+   ],
+   "id": "srf-434"
+  },
+  {
    "type": "basic",
    "front": "When does the weak letter of an ajwaf become an alif?",
    "back": "When it has a vowel and a fatḥah comes before it: <bdi>قَوَلَ</bdi> becomes <bdi>قَالَ</bdi>, and <bdi>بَيَعَ</bdi> becomes <bdi>بَاعَ</bdi>",
@@ -4600,16 +5025,43 @@
   },
   {
    "type": "cloze",
-   "text": "In the muḍāriʿ, naql turns <bdi>يَقْوُلُ</bdi> into {{c1::<bdi>يَقُولُ</bdi>}}, and <bdi>يَبْيِعُ</bdi> into {{c2::<bdi>يَبِيعُ</bdi>}}.",
+   "text": "<div>When the weak letter drops from the māḍī, the first letter takes a new vowel:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\">bāb</th><th style=\"padding: 6px 8px\">vowel</th><th style=\"padding: 6px 8px\">it shows</th><th style=\"padding: 6px 8px\">example</th></tr><tr><th style=\"padding: 6px 8px\">naṣara</th><td style=\"padding: 6px 8px\">{{c1::ḍammah}}</td><td style=\"padding: 6px 8px\">{{c4::the missing wāw}}</td><td style=\"padding: 6px 8px\"><bdi>زُرْتُ</bdi>, I visited</td></tr><tr><th style=\"padding: 6px 8px\">ḍaraba</th><td style=\"padding: 6px 8px\">{{c2::kasrah}}</td><td style=\"padding: 6px 8px\">{{c5::the missing yāʾ}}</td><td style=\"padding: 6px 8px\"><bdi>قِسْتُ</bdi>, I measured</td></tr><tr><th style=\"padding: 6px 8px\">samiʿa</th><td style=\"padding: 6px 8px\">{{c3::kasrah}}</td><td style=\"padding: 6px 8px\">{{c6::the kasrah that was on the ʿayn}}</td><td style=\"padding: 6px 8px\"><bdi>نِمْتُ</bdi>, I slept</td></tr></table>",
    "extra": "",
    "tier": 1,
-   "session": "nov10",
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf",
+    "sarf-overview"
+   ],
+   "id": "srf-435"
+  },
+  {
+   "type": "cloze",
+   "text": "How <bdi>قَوَلْتُ</bdi> becomes “I said”, step by step: by qalb {{c1::<bdi>قَالْتُ</bdi>}}, then by ḥadhf {{c2::<bdi>قَلْتُ</bdi>}}, then by the vowel fix {{c3::<bdi>قُلْتُ</bdi>}}.",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
    "science": "Ṣarf › 17 · The ajwaf",
    "tags": [
     "sarf",
     "sarf-ajwaf"
    ],
-   "id": "srf-382"
+   "id": "srf-436"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The māḍī of <bdi>زَارَ</bdi>, “he visited”:</div><table dir=\"rtl\" style=\"color: inherit; font-size: .8em\"><tr><th style=\"padding: 4px 7px\"></th><th style=\"padding: 4px 7px\">singular</th><th style=\"padding: 4px 7px\">dual</th><th style=\"padding: 4px 7px\">plural</th></tr><tr><th style=\"padding: 4px 7px\">he, they</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>زَارَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>زَارَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>زَارُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">she, they (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>زَارَتْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>زَارَتَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>زُرْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>زُرْتَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>زُرْتُمَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>زُرْتُمْ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>زُرْتِ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>زُرْتُمَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>زُرْتُنَّ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">I, we</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c5::<bdi>زُرْتُ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\" colspan=2>{{c5::<bdi>زُرْنَا</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-437"
   },
   {
    "type": "basic",
@@ -4625,22 +5077,9 @@
    "id": "srf-383"
   },
   {
-   "type": "cloze",
-   "text": "In bāb samiʿa, qalb follows the naql: <bdi>يَخْوَفُ</bdi>, then by naql {{c1::<bdi>يَخَوْفُ</bdi>}}, then by qalb {{c2::<bdi>يَخَافُ</bdi>}}.",
-   "extra": "",
-   "tier": 1,
-   "session": "nov10",
-   "science": "Ṣarf › 17 · The ajwaf",
-   "tags": [
-    "sarf",
-    "sarf-ajwaf"
-   ],
-   "id": "srf-384"
-  },
-  {
    "type": "basic",
    "front": "In the māḍī majhūl of an ajwaf, what happens to the weak letter and the fāʾ?",
-   "back": "The weak letter becomes a yāʾ, and the fāʾ takes a kasrah: <bdi>قُوِلَ</bdi> becomes <bdi>قِيلَ</bdi>, and <bdi>بُيِعَ</bdi> becomes <bdi>بِيعَ</bdi>",
+   "back": "The weak letter's kasrah moves to the fāʾ, and a wāw then becomes a yāʾ: <bdi>قُوِلَ</bdi> becomes <bdi>قِيلَ</bdi>, and <bdi>بُيِعَ</bdi> becomes <bdi>بِيعَ</bdi>",
    "tier": 1,
    "session": "nov10",
    "science": "Ṣarf › 17 · The ajwaf",
@@ -4717,42 +5156,109 @@
   },
   {
    "type": "basic",
-   "front": "In which forms of the māḍī does the weak letter of an ajwaf drop?",
-   "back": "From <bdi>هُنَّ</bdi> on, where the lām is sākin: <bdi>قُلْنَ</bdi>, <bdi>قُلْتَ</bdi>, <bdi>قُلْتُ</bdi>",
+   "front": "What happens to a weak ʿayn in families 2, 3, 5 and 6?",
+   "back": "Nothing: it acts like a strong letter, as in <bdi>صَوَّرَ</bdi>, “he formed”, and <bdi>حَاوَلَ</bdi>, “he tried”",
    "tier": 1,
-   "session": "nov10",
-   "science": "Ṣarf › 17 · The ajwaf",
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17.1 · The ajwaf in the mazīd families",
    "tags": [
     "sarf",
-    "sarf-ajwaf"
+    "sarf-ajwaf-mazid"
    ],
-   "id": "srf-391"
+   "id": "srf-441"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The ajwaf in the mazīd families that change:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">family 4</th><th style=\"padding: 6px 8px\">family 7</th><th style=\"padding: 6px 8px\">family 8</th><th style=\"padding: 6px 8px\">family 10</th></tr><tr><th style=\"padding: 6px 8px\">he did</th><td style=\"padding: 6px 8px\"><bdi>أَجَابَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>اِنْقَادَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>اِغْتَابَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>اِسْتَفَادَ</bdi></td></tr><tr><th style=\"padding: 6px 8px\">I did</th><td style=\"padding: 6px 8px\">{{c1::<bdi>أَجَبْتُ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c2::<bdi>اِنْقَدْتُ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c3::<bdi>اِغْتَبْتُ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c4::<bdi>اِسْتَفَدْتُ</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">he does</th><td style=\"padding: 6px 8px\">{{c1::<bdi>يُجِيبُ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c2::<bdi>يَنْقَادُ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c3::<bdi>يَغْتَابُ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c4::<bdi>يَسْتَفِيدُ</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">it was done</th><td style=\"padding: 6px 8px\">{{c1::<bdi>أُجِيبَ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c2::none}}</td><td style=\"padding: 6px 8px\">{{c3::<bdi>اُغْتِيبَ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c4::<bdi>اُسْتُفِيدَ</bdi>}}</td></tr><tr><th style=\"padding: 6px 8px\">it is done</th><td style=\"padding: 6px 8px\">{{c1::<bdi>يُجَابُ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c2::none}}</td><td style=\"padding: 6px 8px\">{{c3::<bdi>يُغْتَابُ</bdi>}}</td><td style=\"padding: 6px 8px\">{{c4::<bdi>يُسْتَفَادُ</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf-mazid",
+    "sarf-overview"
+   ],
+   "id": "srf-442"
   },
   {
    "type": "basic",
-   "front": "When the weak letter drops from the māḍī of an ajwaf, when does the fāʾ take a ḍammah?",
-   "back": "When the verb is wāwī from bāb naṣara: <bdi>قُلْتُ</bdi>. Otherwise it takes a kasrah: <bdi>بِعْتُ</bdi>, <bdi>خِفْتُ</bdi>",
+   "front": "In an ajwaf, families 4 and 10 begin with naql, but families 7 and 8 go straight to qalb. Why?",
+   "back": "In 4 and 10 the letter before is sākin: <bdi>أَجْوَبَ</bdi>. In 7 and 8 it already has a fatḥah: <bdi>اِغْتَيَبَ</bdi>",
    "tier": 1,
-   "session": "nov10",
-   "science": "Ṣarf › 17 · The ajwaf",
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17.1 · The ajwaf in the mazīd families",
    "tags": [
     "sarf",
-    "sarf-ajwaf"
+    "sarf-ajwaf-mazid"
    ],
-   "id": "srf-392"
+   "id": "srf-443"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The māḍī of <bdi>أَجَابَ</bdi>, “he answered”, family 4:</div><table dir=\"rtl\" style=\"color: inherit; font-size: .8em\"><tr><th style=\"padding: 4px 7px\"></th><th style=\"padding: 4px 7px\">singular</th><th style=\"padding: 4px 7px\">dual</th><th style=\"padding: 4px 7px\">plural</th></tr><tr><th style=\"padding: 4px 7px\">he, they</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>أَجَابَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>أَجَابَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>أَجَابُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">she, they (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>أَجَابَتْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>أَجَابَتَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>أَجَبْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>أَجَبْتَ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>أَجَبْتُمَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>أَجَبْتُمْ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>أَجَبْتِ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>أَجَبْتُمَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>أَجَبْتُنَّ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">I, we</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c5::<bdi>أَجَبْتُ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\" colspan=2>{{c5::<bdi>أَجَبْنَا</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17.1 · The ajwaf in the mazīd families",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf-mazid"
+   ],
+   "id": "srf-444"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The muḍāriʿ of <bdi>اِغْتَابَ</bdi>, “he backbit”, family 8, after <bdi>لَمْ</bdi>:</div><table dir=\"rtl\" style=\"color: inherit; font-size: .8em\"><tr><th style=\"padding: 4px 7px\"></th><th style=\"padding: 4px 7px\">singular</th><th style=\"padding: 4px 7px\">dual</th><th style=\"padding: 4px 7px\">plural</th></tr><tr><th style=\"padding: 4px 7px\">he, they</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>لَمْ يَغْتَبْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>لَمْ يَغْتَابَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>لَمْ يَغْتَابُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">she, they (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>لَمْ تَغْتَبْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>لَمْ تَغْتَابَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>لَمْ يَغْتَبْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَمْ تَغْتَبْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَمْ تَغْتَابَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَمْ تَغْتَابُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">you (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَمْ تَغْتَابِي</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَمْ تَغْتَابَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَمْ تَغْتَبْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">I, we</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c5::<bdi>لَمْ أَغْتَبْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\" colspan=2>{{c5::<bdi>لَمْ نَغْتَبْ</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17.1 · The ajwaf in the mazīd families",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf-mazid"
+   ],
+   "id": "srf-445"
   },
   {
    "type": "basic",
-   "front": "In which two forms of the muḍāriʿ does the weak letter of an ajwaf drop?",
-   "back": "The feminine plurals: <bdi>يَقُلْنَ</bdi> for <bdi>هُنَّ</bdi>, and <bdi>تَقُلْنَ</bdi> for <bdi>أَنْتُنَّ</bdi>",
+   "front": "What changes in the maṣdar of an ajwaf in families 4 and 10?",
+   "back": "An alif drops, and a tāʾ marbūṭah replaces it: <bdi>إِجَابَة</bdi>, <bdi>اِسْتِفَادَة</bdi>",
    "tier": 1,
-   "session": "nov10",
-   "science": "Ṣarf › 17 · The ajwaf",
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17.1 · The ajwaf in the mazīd families",
    "tags": [
     "sarf",
-    "sarf-ajwaf"
+    "sarf-ajwaf-mazid"
    ],
-   "id": "srf-393"
+   "id": "srf-446"
+  },
+  {
+   "type": "basic",
+   "front": "In families 7 and 8, an ajwaf's ism al-fāʿil and ism al-mafʿūl are both <bdi>مُغْتَاب</bdi>. What separates them?",
+   "back": "Only the original vowel: <bdi>مُغْتَيِب</bdi> for the doer, <bdi>مُغْتَيَب</bdi> for the one it is done to",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17.1 · The ajwaf in the mazīd families",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf-mazid"
+   ],
+   "id": "srf-447"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Ajwaf words that are two ṣiyagh at once:</div><ul style=\"padding-left: 1.3em\"><li><bdi>نَامُوا</bdi>: {{c1::“they slept”, or “sleep!” to a group}}</li><li><bdi>نَامَا</bdi>: {{c2::“they two slept”, or “sleep!” to two}}</li><li><bdi>قِسْنَ</bdi>: {{c3::“they (f) measured”, or “measure!” to women}}</li><li><bdi>قُلْنَ</bdi>: {{c4::“they (f) said”, or “say!” to women}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf-mazid",
+    "sarf-overview"
+   ],
+   "id": "srf-448"
   },
   {
    "type": "cloze",
@@ -4768,21 +5274,47 @@
    "id": "srf-394"
   },
   {
-   "type": "basic",
-   "front": "Give the amr of <bdi>قَالَ يَقُولُ</bdi>.",
-   "back": "<bdi>قُلْ</bdi>: with the lām sākin, the wāw drops",
+   "type": "cloze",
+   "text": "The amr of <bdi>زَارَ</bdi>, “he visited”, step by step: <bdi>اُزْوُرْ</bdi>, by naql {{c1::<bdi>اُزُورْ</bdi>}}, then without the hamzah it no longer needs {{c2::<bdi>زُورْ</bdi>}}, then by ḥadhf {{c3::<bdi>زُرْ</bdi>}}.",
+   "extra": "",
    "tier": 1,
-   "session": "nov10",
+   "session": "redo-dec27",
    "science": "Ṣarf › 17 · The ajwaf",
    "tags": [
     "sarf",
     "sarf-ajwaf"
    ],
-   "id": "srf-395"
+   "id": "srf-438"
+  },
+  {
+   "type": "basic",
+   "front": "The amr <bdi>زُرْ</bdi>, “visit”, has lost its wāw. Why does <bdi>زُورُوا</bdi> still have it?",
+   "back": "Its last root letter has a vowel, so two sākin letters don't meet",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-439"
   },
   {
    "type": "cloze",
-   "text": "<div>The ajwaf, form by form:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">from</th><th style=\"padding: 6px 8px\">to</th><th style=\"padding: 6px 8px\">by</th></tr><tr><th style=\"padding: 6px 8px\">māḍī</th><td style=\"padding: 6px 8px\"><bdi>قَوَلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَالَ</bdi></td><td style=\"padding: 6px 8px\">{{c1::qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُولُ</bdi></td><td style=\"padding: 6px 8px\">{{c2::naql}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī, <bdi>هُنَّ</bdi> on</th><td style=\"padding: 6px 8px\"><bdi>قَوَلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c3::qalb, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, feminine plural</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī majhūl</th><td style=\"padding: 6px 8px\"><bdi>قُوِلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قِيلَ</bdi></td><td style=\"padding: 6px 8px\">{{c5::qalb, into a yāʾ}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-fāʿil</th><td style=\"padding: 6px 8px\"><bdi>قَاوِل</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَائِل</bdi></td><td style=\"padding: 6px 8px\">{{c6::qalb, into a hamzah}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-mafʿūl</th><td style=\"padding: 6px 8px\"><bdi>مَقْوُول</bdi></td><td style=\"padding: 6px 8px\"><bdi>مَقُول</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr></table>",
+   "text": "<div>The amr and nahy of <bdi>نَامَ</bdi>, “he slept”:</div><table dir=\"rtl\" style=\"color: inherit; font-size: .8em\"><tr><th style=\"padding: 4px 7px\"></th><th style=\"padding: 4px 7px\">singular</th><th style=\"padding: 4px 7px\">dual</th><th style=\"padding: 4px 7px\">plural</th></tr><tr><th style=\"padding: 4px 7px\">amr (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>نَمْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>نَامَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c1::<bdi>نَامُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">amr (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>نَامِي</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>نَامَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c2::<bdi>نَمْنَ</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">nahy (m)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَا تَنَمْ</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَا تَنَامَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c3::<bdi>لَا تَنَامُوا</bdi>}}</td></tr><tr><th style=\"padding: 4px 7px\">nahy (f)</th><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَا تَنَامِي</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَا تَنَامَا</bdi>}}</td><td class=\"arabic\" style=\"padding: 4px 7px; font-size: 1.25em\">{{c4::<bdi>لَا تَنَمْنَ</bdi>}}</td></tr></table>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › 17 · The ajwaf",
+   "tags": [
+    "sarf",
+    "sarf-ajwaf"
+   ],
+   "id": "srf-440"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>The ajwaf, form by form:</div><table style=\"color: inherit; font-size: .85em\"><tr><th style=\"padding: 6px 8px\"></th><th style=\"padding: 6px 8px\">from</th><th style=\"padding: 6px 8px\">to</th><th style=\"padding: 6px 8px\">by</th></tr><tr><th style=\"padding: 6px 8px\">māḍī</th><td style=\"padding: 6px 8px\"><bdi>قَوَلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَالَ</bdi></td><td style=\"padding: 6px 8px\">{{c1::qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī, <bdi>هُنَّ</bdi> on</th><td style=\"padding: 6px 8px\"><bdi>قَوَلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c3::qalb, then ḥadhf, then the vowel fix}}</td></tr><tr><th style=\"padding: 6px 8px\">māḍī majhūl</th><td style=\"padding: 6px 8px\"><bdi>قُوِلَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قِيلَ</bdi></td><td style=\"padding: 6px 8px\">{{c5::naql, then qalb into a yāʾ}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, naṣara or ḍaraba</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُولُ</bdi></td><td style=\"padding: 6px 8px\">{{c2::naql}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, samiʿa</th><td style=\"padding: 6px 8px\"><bdi>يَخْوَفُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَخَافُ</bdi></td><td style=\"padding: 6px 8px\">{{c7::naql, then qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ, feminine plural</th><td style=\"padding: 6px 8px\"><bdi>يَقْوُلْنَ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يَقُلْنَ</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">muḍāriʿ majhūl</th><td style=\"padding: 6px 8px\"><bdi>يُقْوَلُ</bdi></td><td style=\"padding: 6px 8px\"><bdi>يُقَالُ</bdi></td><td style=\"padding: 6px 8px\">{{c7::naql, then qalb}}</td></tr><tr><th style=\"padding: 6px 8px\">amr</th><td style=\"padding: 6px 8px\"><bdi>اُقْوُلْ</bdi></td><td style=\"padding: 6px 8px\"><bdi>قُلْ</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-fāʿil</th><td style=\"padding: 6px 8px\"><bdi>قَاوِل</bdi></td><td style=\"padding: 6px 8px\"><bdi>قَائِل</bdi></td><td style=\"padding: 6px 8px\">{{c6::qalb, into a hamzah}}</td></tr><tr><th style=\"padding: 6px 8px\">ism al-mafʿūl</th><td style=\"padding: 6px 8px\"><bdi>مَقْوُول</bdi></td><td style=\"padding: 6px 8px\"><bdi>مَقُول</bdi></td><td style=\"padding: 6px 8px\">{{c4::naql, then ḥadhf}}</td></tr></table>",
    "extra": "",
    "tier": 1,
    "session": "nov10",
@@ -4833,6 +5365,146 @@
    ],
    "science": "Ṣarf › 17 · The ajwaf",
    "id": "srf-399"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>نَامُوا</bdi>, which has two readings:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>ن و م</bdi>, samiʿa}}</li><li>first reading: {{c2::māḍī maʿlūm, 3rd person masculine plural: “they slept”}}<ul style=\"display: block; padding-left: 1.1em\"><li>from {{c3::<bdi>نَوِمُوا</bdi>, by qalb}}</li></ul></li><li>second reading: {{c4::amr, 2nd person masculine plural: “sleep!”}}<ul style=\"display: block; padding-left: 1.1em\"><li>from {{c5::<bdi>اِنْوَمُوا</bdi>, by naql, then qalb, and the hamzah goes}}</li></ul></li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-449"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>تُزَرْنَ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>ز و ر</bdi>, naṣara}}</li><li>ṣīghah: {{c2::muḍāriʿ majhūl, 2nd person feminine plural: “you are visited”}}</li><li>original form: {{c3::<bdi>تُزْوَرْنَ</bdi>, on <bdi>تُفْعَلْنَ</bdi>}}</li><li>changes: {{c4::by naql <bdi>تُزَوْرْنَ</bdi>, by qalb <bdi>تُزَارْنَ</bdi>, by ḥadhf <bdi>تُزَرْنَ</bdi>}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-450"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>قِسْ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>ق ي س</bdi>, ḍaraba}}</li><li>ṣīghah: {{c2::amr, 2nd person masculine singular: “measure!”}}</li><li>original form: {{c3::<bdi>اِقْيِسْ</bdi>, on <bdi>اِفْعِلْ</bdi>}}</li><li>changes: {{c4::by naql <bdi>اِقِيسْ</bdi>, without the hamzah <bdi>قِيسْ</bdi>, by ḥadhf <bdi>قِسْ</bdi>}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-451"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>تُحَاوِلُونَ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>ح و ل</bdi>, family 3}}</li><li>ṣīghah: {{c2::muḍāriʿ maʿlūm, 2nd person masculine plural: “you try”}}</li><li>original form: {{c3::the same, on <bdi>تُفَاعِلُونَ</bdi>}}</li><li>changes: {{c4::none: in family 3 the weak letter acts like a strong one}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-452"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>أَجَبْتِ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>ج و ب</bdi>, family 4}}</li><li>ṣīghah: {{c2::māḍī maʿlūm, 2nd person feminine singular: “you answered”}}</li><li>original form: {{c3::<bdi>أَجْوَبْتِ</bdi>, on <bdi>أَفْعَلْتِ</bdi>}}</li><li>changes: {{c4::by naql <bdi>أَجَوْبْتِ</bdi>, by qalb <bdi>أَجَابْتِ</bdi>, by ḥadhf <bdi>أَجَبْتِ</bdi>}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-453"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>تُجَابُ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>ج و ب</bdi>, family 4}}</li><li>ṣīghah: {{c2::muḍāriʿ majhūl, singular: “she is answered”, or “you (m) are answered”}}</li><li>original form: {{c3::<bdi>تُجْوَبُ</bdi>, on <bdi>تُفْعَلُ</bdi>}}</li><li>changes: {{c4::by naql <bdi>تُجَوْبُ</bdi>, by qalb <bdi>تُجَابُ</bdi>}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-454"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>زِيرَ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>ز و ر</bdi>, naṣara}}</li><li>ṣīghah: {{c2::māḍī majhūl, 3rd person masculine singular: “he was visited”}}</li><li>original form: {{c3::<bdi>زُوِرَ</bdi>, on <bdi>فُعِلَ</bdi>}}</li><li>changes: {{c4::by naql <bdi>زِوْرَ</bdi>, by qalb <bdi>زِيرَ</bdi>}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-455"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>اُغْتِيبَ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>غ ي ب</bdi>, family 8}}</li><li>ṣīghah: {{c2::māḍī majhūl, 3rd person masculine singular: “he was backbitten”}}</li><li>original form: {{c3::<bdi>اُغْتُيِبَ</bdi>, on <bdi>اُفْتُعِلَ</bdi>}}</li><li>changes: {{c4::naql only: the kasrah moves to the tāʾ, and the yāʾ already matches it}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-456"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>يَسْتَجِبْنَ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>ج و ب</bdi>, family 10}}</li><li>ṣīghah: {{c2::muḍāriʿ maʿlūm, 3rd person feminine plural: “they respond”}}</li><li>original form: {{c3::<bdi>يَسْتَجْوِبْنَ</bdi>, on <bdi>يَسْتَفْعِلْنَ</bdi>}}</li><li>changes: {{c4::by naql <bdi>يَسْتَجِوْبْنَ</bdi>, by qalb <bdi>يَسْتَجِيبْنَ</bdi>, by ḥadhf <bdi>يَسْتَجِبْنَ</bdi>}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-457"
+  },
+  {
+   "type": "cloze",
+   "text": "<div>Take apart <bdi>أُجِبْنَ</bdi>:</div><ul style=\"padding-left: 1.3em\"><li>root and bāb: {{c1::<bdi>ج و ب</bdi>, family 4}}</li><li>ṣīghah: {{c2::māḍī majhūl, 3rd person feminine plural: “they were answered”}}</li><li>original form: {{c3::<bdi>أُجْوِبْنَ</bdi>, on <bdi>أُفْعِلْنَ</bdi>}}</li><li>changes: {{c4::by naql <bdi>أُجِوْبْنَ</bdi>, by qalb <bdi>أُجِيبْنَ</bdi>, by ḥadhf <bdi>أُجِبْنَ</bdi>}}</li></ul>",
+   "extra": "",
+   "tier": 1,
+   "session": "redo-dec27",
+   "science": "Ṣarf › Big picture",
+   "tags": [
+    "sarf",
+    "sarf-practice",
+    "sarf-overview"
+   ],
+   "id": "srf-458"
   }
  ]
 }

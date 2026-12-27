@@ -1,6 +1,6 @@
 # Draft: Ṣarf, matched to the restructured notes and the two tests (2026-12-27)
 
-Status: **draft, awaiting approval.** Nothing is built, and nothing in Notion has been edited.
+Status: **approved by the user on 2026-12-27; built, and the Notion edits made.**
 
 **NNOTES new notes (NCARDS cards), 8 corrected or extended in place, 9 retired.** The rest of the deck stays as it is, with its history.
 *(mine)* marks a card that goes beyond your notes: mostly full tables and practice words that the tests ask for.
@@ -10,7 +10,7 @@ Square brackets are blanks. In a conjugation table, one card asks a whole row.
 
 The māḍī majhūl of an ajwaf from هُنَّ onward (the oral test asks for بِيعَ in full). Your notes say books differ: بِعْنَ, or بُعْنَ.
 
-## Proposed Notion edits (Ṣarf)
+## Notion edits (Ṣarf)
 
 **Corrections**
 
